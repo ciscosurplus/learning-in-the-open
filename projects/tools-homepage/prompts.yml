@@ -1,0 +1,21 @@
+# Prompts recorded in ~/Downloads/Toolbox-preview/Artwork.md. The note says
+# "the built-in image generator" made both images but does not name the tool
+# or model, so tools is left empty.
+
+- id: th-alpine-day
+  title: Day banner for the launcher
+  date: 2026-12-12
+  tools: []
+  prompt: |
+    Create a wide panoramic scenic illustration, ratio 3:1 or wider, intended to span edge-to-edge as a shallow landscape banner. Artwork only, no lettering, no UI or typography. A sunny morning vista over a pristine alpine lake, in the style of a premium modern National Parks travel poster, layered graphic screenprint shapes with fine paper grain and delicate painterly texture [...]. On the far LEFT, a striking rugged snow-capped alpine mountain [...]. On the far RIGHT at 88% across, a beautifully detailed small classic timber fire lookout tower with a vermilion roof, windows and cross-braced stilts perched on a rocky outcrop among dark pine trees [...]. Important: keep the CENTRAL 55% of the frame uncluttered and very bright, almost entirely pale sky and distant luminous mist, as text will be added separately; concentrate the mountains and tower in the outer left and right quarters only. The horizon is low, at 80% down in the middle. Tower roof and top of highest peak are at about 32% from top, no cutoff. No people, no words, no sun disc, no frame, no border. The image is a single majestic horizontal scene.
+  notes: The prompt plans for the page layout, not just the picture. It keeps the middle 55 per cent clear for the heading and search box and fixes where the horizon, peak and tower sit, so the banner can be cropped on a phone without losing either landmark. The result was converted to WebP at its original 2172 by 724 pixels.
+  media: [th-launcher-day]
+
+- id: th-alpine-night
+  title: Night banner, made as an edit of the day banner
+  date: 2026-12-12
+  tools: []
+  prompt: |
+    Create the night-time counterpart of this wide panoramic illustration. Preserve the exact same composition, aspect ratio 3:1, layered landscape and precise position of mountain, tower, trees, frame and horizon, but change the lighting and colours to a beautiful deep blue moonlit summer NIGHT. The sky behind the empty centre needs to be rich dark navy blue so white text can be overlaid separately with high contrast. Deep rich indigo, midnight blue and dark teal, with stars scattered across the sky and hints of glowing soft periwinkle on horizon, delicate silver moonlight on the snow peak and the lake, and inviting warm golden light through the windows of the lookout cabin on the right, a slim crescent moon in the right corner above the tower. Keep the gorgeous painterly screenprinted travel poster style. Artwork only, no words, no people, no UI, no border.
+  notes: The day image was given as the reference, so the mountain, trees, tower and horizon stay in place and the banner does not jump when the theme changes. The prompt asks for a dark centre so white text keeps its contrast in dark mode.
+  media: [th-launcher-night]

@@ -1,0 +1,125 @@
+- date: 2026-12-14
+  title: Characters drift between shots, so check every take against a fixed list
+  kind: failed
+  body: >-
+    In the first dance Chippy came out shorter than Tinker, and the first goodbye inherited it. The fix was to
+    keep everything up to the gift, redo the dance, then base the goodbye on the corrected dance.
+  tools: [higgsfield]
+  ref: media/chippy-and-tinker/original-folder/PROJECT_HANDOVER.md
+
+- date: 2026-12-14
+  title: Watch costumes through every turn and every move closer
+  kind: failed
+  body: >-
+    In one dance take Tinker's skirt vanished mid-spin, and the cut built on it looks to have had the skirt
+    patched back in. The next take kept it, and that is the dance in the film.
+  tools: [higgsfield]
+  ref: productions/chippy-and-tinker/takes.md
+
+- date: 2026-12-14
+  title: Use the last frame of the kept take as the next reference
+  kind: worked
+  body: >-
+    Farewell-v3 is exactly the last frame of the corrected dance, and the goodbye made from it kept the heights
+    and the skirt. If a shot changes, make its last frame again before making anything that starts from it.
+  tools: [higgsfield]
+  ref: productions/chippy-and-tinker/shots.md
+
+- date: 2026-12-14
+  title: Same references, same order, every time
+  kind: worked
+  body: >-
+    The two doll photos went first as images 1 and 2 and the place or previous frame last, with a check that
+    the thumbnails matched the @image tags. Every prompt said to use only the dolls and ignore the bathroom
+    tiles behind them.
+  tools: [higgsfield]
+  ref: productions/chippy-and-tinker/prompts.md
+
+- date: 2026-12-14
+  title: Compare heights at the feet, not the hats
+  kind: worked
+  body: >-
+    Put the feet on the same level and compare shoulders and eyes, never the tips of the hats, which mislead.
+  tools: [higgsfield]
+  ref: productions/chippy-and-tinker/shots.md
+
+- date: 2026-12-14
+  title: Put a costume change in a cut
+  kind: worked
+  body: >-
+    The gift shot closes on the silver snowflake and the dance opens on the same snowflake, so the skirt
+    appears without a dressing scene the model would struggle with.
+  tools: [higgsfield]
+  ref: media/chippy-and-tinker/original-folder/Tinkers-Snowflake-Skirt.html
+
+- date: 2026-12-14
+  title: Video models repeat frames
+  kind: failed
+  body: >-
+    The friends take repeats its starting picture as frame 0, so it and the next two shots go into the edit
+    from frame 1. The gift take repeats one frame in four, which is why that shot stutters slightly in the film.
+  tools: [higgsfield]
+  ref: productions/chippy-and-tinker/takes.md
+
+- date: 2026-12-14
+  title: Keep a timeline from the first shot
+  kind: next
+  body: >-
+    The film was finished without one, so it had to be rebuilt later by matching every frame to the takes.
+    There are still no separate music and voice tracks, and the opening cannot be rebuilt by plain cuts.
+  tools: [ffmpeg]
+  ref: productions/chippy-and-tinker/edit.txt
+
+- date: 2026-12-14
+  title: A file that opens is not a file that is right
+  kind: failed
+  body: >-
+    A QuickTime export reported 22.56 seconds for 15 seconds of pictures. Check every export with ffprobe and a
+    full decode before trusting it for timing, and do not promise playback on a device nobody has tried.
+  tools: [ffmpeg]
+  ref: productions/chippy-and-tinker/handover.md
+
+- date: 2026-12-14
+  title: Draft in an unlimited model and check the price with everything attached
+  kind: cost
+  body: >-
+    A five second Seedance 2.5 draft at 480p with Unlimited on was quoted at zero credits before the pictures
+    were attached, and the plan said to check again once they were. No cost was recorded for any take.
+  tools: [higgsfield]
+  ref: media/chippy-and-tinker/original-folder/Home-for-Christmas/Prompts.txt
+
+- date: 2026-12-14
+  title: Keep names out of files and pass them in at render time
+  kind: worked
+  body: >-
+    The complete edition uses two variables that default to "[child 1]" and "[child 2]". The real names live in
+    a private file outside the project and are supplied only when it renders.
+  tools: [hyperframes]
+  ref: media/chippy-and-tinker/complete-film/render.sh
+
+- date: 2026-12-14
+  title: Have a fallback ready for voices
+  kind: next
+  body: >-
+    If the voices or names come out wrong, turn sound off, have each elf wave in turn and record the three lines
+    separately to lay over the picture.
+  tools: [higgsfield]
+  ref: productions/chippy-and-tinker/prompts.md
+
+- date: 2026-12-14
+  title: Simplify the action before changing the character
+  kind: worked
+  body: >-
+    If faces swap in flight, keep the two elves in separate lanes. If a hug tangles, isolate one pair. The
+    characters stay as they are.
+  tools: [higgsfield]
+  ref: media/chippy-and-tinker/original-folder/PROJECT_HANDOVER.md
+
+- date: 2026-12-14
+  title: The complete edition cost nothing but needs its music credit
+  kind: cost
+  body: >-
+    It was made on the Mac with HyperFrames, no generation and no credits. The two Kevin MacLeod pieces are CC
+    BY 4.0, so the music card must stay in the credits.
+  tools: [hyperframes]
+  ref: productions/chippy-and-tinker/handover.md

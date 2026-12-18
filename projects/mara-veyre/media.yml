@@ -1,0 +1,281 @@
+- id: mv-mara-anchor
+  title: Mara Veyre, the identity anchor
+  kind: image
+  file: media/mara-veyre/mv-mara-anchor.jpg
+  thumb: media/mara-veyre/mv-mara-anchor-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/character/MDL_CR_Mara_hero_v01.png
+  date: 2026-09-24
+  tools: [codex]
+  model: Built-in image generation, model not reported by the tool
+  caption: Generated from a written description only, with no photograph or real person as a reference, and attached to every Mara image since.
+  width: 1024
+  height: 1536
+  featured: true
+
+- id: mv-mara-turnaround
+  title: Turnaround in the office capsule
+  kind: image
+  file: media/mara-veyre/mv-mara-turnaround.jpg
+  thumb: media/mara-veyre/mv-mara-turnaround-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/character/MDL_CR_Mara_turnaround_v01.png
+  date: 2026-09-24
+  tools: [codex]
+  model: Built-in image generation, model not reported by the tool
+  caption: Five views made with the anchor attached; the second attempt, after one correction to the direction of the three-quarter views.
+  width: 1536
+  height: 1024
+
+- id: mv-mara-vertical
+  title: Vertical talking-to-camera reference
+  kind: image
+  file: media/mara-veyre/mv-mara-vertical.jpg
+  thumb: media/mara-veyre/mv-mara-vertical-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/character/MDL_CR_Mara_vertical_v01.png
+  date: 2026-09-24
+  tools: [codex]
+  model: Built-in image generation, model not reported by the tool
+  caption: The 9:16 reference sent alongside the anchor for every vertical Mara still.
+  width: 900
+  height: 1600
+
+- id: mv-theo-sheet
+  title: Theo, Mara's younger brother
+  kind: image
+  file: media/mara-veyre/mv-theo-sheet.jpg
+  thumb: media/mara-veyre/mv-theo-sheet-thumb.jpg
+  original: ciscosurplus/mara-veyre/02_Character/MDL_CR_Theo_sheet_v01.png
+  date: 2026-10-17
+  tools: [codex]
+  model: GPT Image through Codex built-in image generation
+  caption: A text-only character sheet made at no credit cost and approved by Gray the same day.
+  width: 1600
+  height: 666
+
+- id: mv-lucie-anchor
+  title: Lucie Borel, the architect
+  kind: image
+  file: media/mara-veyre/mv-lucie-anchor.jpg
+  thumb: media/mara-veyre/mv-lucie-anchor-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/character/MDL_CR_Lucie_hero_v01.png
+  date: 2026-12-15
+  tools: [higgsfield, nano-banana]
+  model: Nano Banana Pro, 2K 9:16 (the job record reported Nano Banana 2 at completion)
+  caption: Her own text-only anchor, locked before her first scene in Episode 5.
+  width: 894
+  height: 1600
+
+- id: mv-elise-anchor
+  title: Elise Doret, the neighbouring winegrower
+  kind: image
+  file: media/mara-veyre/mv-elise-anchor.jpg
+  thumb: media/mara-veyre/mv-elise-anchor-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/character/MDL_CR_Elise_hero_v01.png
+  date: 2026-12-17
+  tools: [higgsfield, nano-banana]
+  model: Nano Banana Pro, 2K 9:16 (the job record reported Nano Banana 2 at completion)
+  caption: One generation from a written description, selected before her scene on the lane in Episode 8.
+  width: 894
+  height: 1600
+
+- id: mv-ep01-desk
+  title: Episode 1, Mara at her London desk
+  kind: image
+  file: media/mara-veyre/mv-ep01-desk.jpg
+  thumb: media/mara-veyre/mv-ep01-desk-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep01/stills/MDL_CR_Ep01_Mdesk_v01.png
+  date: 2026-10-04
+  tools: [elevenlabs, nano-banana]
+  model: Nano Banana Pro on ElevenLabs Creative, 9:16, 2K
+  caption: Option C of three, with the anchor and vertical reference attached; it became the HeyGen base for the desk scenes in Episodes 1 to 3.
+  width: 894
+  height: 1600
+
+- id: mv-ep02-loft-ms
+  title: Loft test on Marketing Studio Image
+  kind: image
+  file: media/mara-veyre/mv-ep02-loft-ms.jpg
+  thumb: media/mara-veyre/mv-ep02-loft-ms-thumb.jpg
+  original: ciscosurplus/mara-veyre/05_Episodes/ep02/stills/MDL_CR_Ep02_test_loft_ms_v01.png
+  date: 2026-10-17
+  tools: [higgsfield]
+  model: Marketing Studio Image (Higgsfield API), 9:16, 2K
+  caption: On model, but the blue card folder reads as a stiff board.
+  width: 904
+  height: 1600
+
+- id: mv-ep02-loft-flare
+  title: Loft test on GPT Image 2.5 Flare, the one Gray picked
+  kind: image
+  file: media/mara-veyre/mv-ep02-loft-flare.jpg
+  thumb: media/mara-veyre/mv-ep02-loft-flare-thumb.jpg
+  original: ciscosurplus/mara-veyre/05_Episodes/ep02/stills/MDL_CR_Ep02_test_loft_flare_v01.png
+  date: 2026-10-17
+  tools: [higgsfield]
+  model: GPT Image 2.5 Flare (Higgsfield API), 9:16, 2K
+  caption: Same prompt and references as the other test; cleaner hands and a watch closer to the wardrobe sheet.
+  width: 904
+  height: 1600
+  featured: true
+
+- id: mv-ep03-flat
+  title: Episode 3, Mara in the rented flat on La Côte
+  kind: image
+  file: media/mara-veyre/mv-ep03-flat.jpg
+  thumb: media/mara-veyre/mv-ep03-flat-thumb.jpg
+  original: ciscosurplus/mara-veyre/05_Episodes/ep03/stills/MDL_CR_Ep03_Mflat_v01.png
+  date: 2026-10-25
+  tools: [higgsfield]
+  model: GPT Image 2.5 Flare (Higgsfield API), 9:16, 2K
+  caption: One call with the anchor, the vertical reference and the loft still attached; it passed first time and drove the lip-sync for Episodes 3 and 4.
+  width: 904
+  height: 1600
+
+- id: mv-ep03-vines-nov
+  title: The vineyard lane in November
+  kind: image
+  file: media/mara-veyre/mv-ep03-vines-nov.jpg
+  thumb: media/mara-veyre/mv-ep03-vines-nov-thumb.jpg
+  original: ciscosurplus/mara-veyre/05_Episodes/ep03/stills/MDL_CR_Ep03_P-vines-Nov_v01.png
+  date: 2026-10-25
+  tools: [codex]
+  model: GPT Image through Codex built-in image generation
+  caption: A faceless plate made at no credit cost, later used as the camera reference for the December lane.
+  width: 900
+  height: 1600
+
+- id: mv-ep04-vines-dec
+  title: The same lane in December
+  kind: image
+  file: media/mara-veyre/mv-ep04-vines-dec.jpg
+  thumb: media/mara-veyre/mv-ep04-vines-dec-thumb.jpg
+  original: ciscosurplus/mara-veyre/05_Episodes/ep04/stills/MDL_CR_Ep04_P-vines-Dec_v01.png
+  date: 2026-11-01
+  tools: [codex]
+  model: GPT Image through Codex built-in image generation
+  caption: Made with the November plate attached; bare canes, no leaves or grapes, and no mountain in view.
+  width: 900
+  height: 1600
+
+- id: mv-ep04-lane-clip
+  title: Mara walks up the winter lane
+  kind: video
+  file: media/mara-veyre/mv-ep04-lane-clip.mp4
+  thumb: media/mara-veyre/mv-ep04-lane-clip-poster.jpg
+  original: ciscosurplus/mara-veyre/05_Episodes/ep04/clips/MDL_CR_Ep04_CLIP_M-lane-Dec_v01.mp4
+  date: 2026-11-01
+  tools: [higgsfield, codex]
+  model: Seedance 2.5 image-to-video, 720p, 5 s, from a Codex still
+  caption: A Seedance clip from a still of Mara seen from behind; she never turns, so her face never has to be checked.
+  width: 720
+  height: 1280
+  duration: 5.0
+
+- id: mv-ep04-avatar-iv-frame
+  title: Episode 4 talking take, HeyGen Avatar IV
+  kind: image
+  file: media/mara-veyre/mv-ep04-avatar-iv-frame.jpg
+  thumb: media/mara-veyre/mv-ep04-avatar-iv-frame-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep04/_work/heygen/MDL_CR_Ep04_lipsync_s9_10c_v01.mp4
+  date: 2026-11-01
+  tools: [heygen]
+  model: HeyGen Avatar IV, expressiveness medium, 1080p
+  caption: A frame at 8 s from one of five section takes driven by the Episode 3 flat still.
+  width: 900
+  height: 1600
+
+- id: mv-ep05-tractor-wide
+  title: Tractor from behind, discarded
+  kind: image
+  file: media/mara-veyre/mv-ep05-tractor-wide.jpg
+  thumb: media/mara-veyre/mv-ep05-tractor-wide-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep05/_work/MDL_CR_Ep05_Tractor_v01.png
+  date: 2026-12-15
+  tools: [higgsfield, nano-banana]
+  model: Nano Banana Pro, 2K 9:16 (the job record reported Nano Banana 2 at completion)
+  caption: The first attempt at the farm-access shot, discarded for markings on the cab.
+  width: 894
+  height: 1600
+
+- id: mv-ep05-tyre
+  title: Tractor tyre on the lane, used in the edit
+  kind: image
+  file: media/mara-veyre/mv-ep05-tyre.jpg
+  thumb: media/mara-veyre/mv-ep05-tyre-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep05/stills/MDL_CR_Ep05_Lane_v01.png
+  date: 2026-12-15
+  tools: [higgsfield, nano-banana]
+  model: Nano Banana Pro, 2K 9:16 (the job record reported Nano Banana 2 at completion)
+  caption: The cab is kept out of frame entirely, so there is no badge, plate or driver to check.
+  width: 894
+  height: 1600
+
+- id: mv-ep05-avatar6-frame
+  title: Episode 5 talking take, HeyGen Avatar 6 Turbo
+  kind: image
+  file: media/mara-veyre/mv-ep05-avatar6-frame.jpg
+  thumb: media/mara-veyre/mv-ep05-avatar6-frame-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep05/clips/MDL_CR_Ep05_Mara_v01.mp4
+  date: 2026-12-15
+  tools: [heygen]
+  model: HeyGen Avatar 6 Turbo, motion expressiveness less, 1080p
+  caption: A frame at 40 s from one continuous take driven by frame 0 of an original Episode 4 take.
+  width: 900
+  height: 1600
+
+- id: mv-ep05-cover
+  title: Episode 5 cover, Who gets the view?
+  kind: image
+  file: media/mara-veyre/mv-ep05-cover.jpg
+  thumb: media/mara-veyre/mv-ep05-cover-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep05/final/MDL_CR_Ep05_Reel_Cover_v01.jpg
+  date: 2026-12-15
+  tools: [heygen]
+  model: HeyGen Avatar 6 Turbo frame with lettering added in the edit
+  caption: Taken from the clean talking take at 42.88 s, with the title set in type, never generated.
+  width: 900
+  height: 1600
+  featured: true
+
+- id: mv-ep01-reel-open
+  title: Episode 1 opening, This house doesn't exist
+  kind: video
+  file: media/mara-veyre/mv-ep01-reel-open.mp4
+  thumb: media/mara-veyre/mv-ep01-reel-open-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep01/final/MDL_CR_Ep01_Reel_v01.mp4
+  date: 2026-10-04
+  tools: [elevenlabs, nano-banana, heygen, ffmpeg]
+  model: Nano Banana Pro, Seedance 2.5, HeyGen Avatar IV, eleven_v3, eleven_music_v2_5
+  caption: The first 16 s of the Instagram Reel, where Mara says she is an AI character and the house does not exist.
+  width: 720
+  height: 1280
+  duration: 16.0
+  featured: true
+
+- id: mv-ep05-reel-architects
+  title: Episode 5, three architects and a Tuesday morning
+  kind: video
+  file: media/mara-veyre/mv-ep05-reel-architects.mp4
+  thumb: media/mara-veyre/mv-ep05-reel-architects-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep05/final/MDL_CR_Ep05_Reel_v01.mp4
+  date: 2026-12-15
+  tools: [higgsfield, nano-banana, heygen, elevenlabs]
+  model: Nano Banana Pro, Seedance 2.5, HeyGen Avatar 6 Turbo, eleven_v3
+  caption: Seconds 7 to 21 of the Reel, from the empty plot to Lucie's question about a Tuesday morning.
+  width: 720
+  height: 1280
+  duration: 14.0
+  featured: true
+
+- id: mv-ep08-reel-elise
+  title: Episode 8, Where will your lorries turn?
+  kind: video
+  file: media/mara-veyre/mv-ep08-reel-elise.mp4
+  thumb: media/mara-veyre/mv-ep08-reel-elise-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep08/final/MDL_CR_Ep08_Reel_v01.mp4
+  date: 2026-12-17
+  tools: [higgsfield, nano-banana, elevenlabs]
+  model: Nano Banana Pro, Seedance 2.5, eleven_v3
+  caption: Seconds 20 to 32 of the Reel, where Elise's tractor turns the access question into a design problem.
+  width: 720
+  height: 1280
+  duration: 11.8

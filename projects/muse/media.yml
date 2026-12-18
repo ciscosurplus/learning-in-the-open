@@ -1,0 +1,30 @@
+- id: muse-warehouse-rave-still
+  title: Nineties warehouse rave, poster frame
+  kind: image
+  file: media/muse/muse-warehouse-rave-still.jpg
+  thumb: media/muse/muse-warehouse-rave-still-thumb.jpg
+  original: ~/Pictures/Photos Library.photoslibrary/resources/derivatives/masters/D/D056D598-5679-45F9-A983-B47E36E07947_4_5005_c.jpeg
+  date: 2026-12-17
+  tools: [muse]
+  caption: Poster frame from the first 20-second Muse DJ set, a man at the decks beside the Muse avatar in a warehouse.
+  width: 326
+  height: 580
+  featured: true
+  approval: needed
+  approval_reason: Shows a real person's likeness, the man at the decks (likely Gray)
+
+- id: muse-ibiza-sunset-still
+  title: Ibiza sunset DJ set, poster frame
+  kind: image
+  file: media/muse/muse-ibiza-sunset-still.jpg
+  thumb: media/muse/muse-ibiza-sunset-still-thumb.jpg
+  original: ~/Pictures/Photos Library.photoslibrary/resources/derivatives/masters/5/5126CDC0-20CB-495A-834D-2E32EB486B72_4_5005_c.jpeg
+  date: 2026-12-18
+  tools: [muse]
+  model: Muse Spark
+  caption: Poster frame from the follow-up set, the crowd facing the sea at sunset in Ibiza.
+  width: 640
+  height: 360
+  featured: true
+  approval: needed
+  approval_reason: Still from a video that shows Gray's likeness at the decks

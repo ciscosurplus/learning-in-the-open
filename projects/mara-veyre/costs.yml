@@ -1,0 +1,202 @@
+- date: 2026-10-04
+  tools: [elevenlabs]
+  amount: 81000
+  unit: credits
+  what: About 81,000 for Episode 1 through ElevenLabs Creative (stills 22,400, three clips 50,400, music 5,100, voice 2,900), plus the voice design round
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep01/MDL_CR_Ep01_production_notes_v01.md
+
+- date: 2026-10-04
+  tools: [heygen]
+  amount: 72
+  unit: credits
+  what: Episode 1 lip-sync, three 7 s voice tests and one 80 s take
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep01/MDL_CR_Ep01_production_notes_v01.md
+
+- date: 2026-10-17
+  tools: [higgsfield]
+  amount: 36.98
+  unit: credits
+  what: Episode 2 folder clip, one 5 s Seedance 2.5 clip at 720p, API estimate at list price (about 26 after discount; real figure to confirm in the Console)
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep02/MDL_CR_Ep02_generation_log_v01.md
+
+- date: 2026-10-17
+  tools: [higgsfield]
+  amount: 4.536
+  unit: credits
+  what: Episode 2 loft test on Marketing Studio Image (API estimate); the GPT Image 2.5 Flare test was token-priced, about 5 to 9, not confirmed
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep02/MDL_CR_Ep02_generation_log_v01.md
+
+- date: 2026-10-17
+  tools: [elevenlabs]
+  amount: 1346
+  unit: credits
+  what: Episode 2 voice, one main take (1,263) and the comment line (83)
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep02/MDL_CR_Ep02_generation_log_v01.md
+
+- date: 2026-10-17
+  tools: [heygen]
+  amount: 22
+  unit: credits
+  what: Episode 2 lip-sync, three section takes (52 estimated)
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep02/MDL_CR_Ep02_generation_log_v01.md
+
+- date: 2026-10-17
+  tools: [elevenlabs]
+  amount: 321
+  unit: credits
+  what: Episode 2 "You asked" reply, one voice take
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep02/MDL_CR_Ep02_generation_log_v01.md
+
+- date: 2026-10-17
+  tools: [heygen]
+  amount: 7
+  unit: credits
+  what: Episode 2 "You asked" reply, one 21.5 s lip-sync take (17 estimated)
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep02/MDL_CR_Ep02_generation_log_v01.md
+
+- date: 2026-10-25
+  tools: [elevenlabs]
+  amount: 1854
+  unit: credits
+  what: Episode 3 voice, one take and two pickup lines in two options each; the Theo voice design round is not itemised
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep03/MDL_CR_Ep03_generation_log_v01.md
+
+- date: 2026-10-25
+  tools: [heygen]
+  amount: 27
+  unit: credits
+  what: Episode 3 lip-sync, four section takes
+  ref: ciscosurplus/mara-veyre/memory/pipelines.md
+
+- date: 2026-11-01
+  tools: [higgsfield]
+  amount: 110.94
+  unit: credits
+  what: Episode 4, three 5 s Seedance 2.5 clips at 36.98 each at list price (about 78 after discount; real figure to confirm in the Console)
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep04/MDL_CR_Ep04_generation_log_v01.md
+
+- date: 2026-11-01
+  tools: [elevenlabs]
+  amount: 1687
+  unit: credits
+  what: Episode 4 voice, one take of 1,687 characters, no pickups
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep04/MDL_CR_Ep04_generation_log_v01.md
+
+- date: 2026-11-01
+  tools: [heygen]
+  amount: 19
+  unit: credits
+  what: Episode 4 lip-sync, five section takes (30 to 70 approved)
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep04/MDL_CR_Ep04_generation_log_v01.md
+
+- date: 2026-12-15
+  tools: [elevenlabs]
+  amount: 488
+  unit: credits
+  what: Episode 5 voice, one eleven_v3 take, from the job receipt
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep05/final/MDL_CR_Ep05_production_notes_v01.md
+
+- date: 2026-12-15
+  tools: [higgsfield]
+  amount: 24
+  unit: credits
+  what: Episode 5, twelve 2K Nano Banana Pro stills at the quoted 2 each including one discard (calculated, not invoiced)
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep05/final/MDL_CR_Ep05_production_notes_v01.md
+
+- date: 2026-12-15
+  tools: [higgsfield]
+  amount: 2.647
+  unit: USD
+  what: Episode 5, two 5 s Seedance 2.5 clips at 720p through the API at USD 0.2647 per second (calculated)
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep05/final/MDL_CR_Ep05_production_notes_v01.md
+
+- date: 2026-12-15
+  tools: [heygen]
+  amount: 21
+  unit: credits
+  what: Episode 5, one 62.88 s Avatar 6 Turbo take, about 21 at 20 per minute (calculated)
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep05/final/MDL_CR_Ep05_production_notes_v01.md
+
+- date: 2026-12-15
+  tools: [elevenlabs]
+  amount: 111
+  unit: credits
+  what: Relaunch trailer, one voice session
+  ref: ~/Downloads/maison-du-lac/10_Creator/instagram/relaunch/README.md
+
+- date: 2026-12-15
+  tools: [heygen]
+  amount: 2
+  unit: credits
+  what: Relaunch trailer, a six-second Avatar 6 Turbo insert, about 2 at the prior account rate (no receipt)
+  ref: ~/Downloads/maison-du-lac/10_Creator/instagram/relaunch/README.md
+
+- date: 2026-12-16
+  tools: [elevenlabs]
+  amount: 433
+  unit: credits
+  what: Episode 6 voice, one eleven_v3 generation, from the job receipt
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep06/final/MDL_CR_Ep06_production_notes_v01.md
+
+- date: 2026-12-16
+  tools: [heygen]
+  amount: 22
+  unit: credits
+  what: Episode 6, one 1080p Avatar 6 Turbo take, approximate from the published rate
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep06/final/MDL_CR_Ep06_production_notes_v01.md
+
+- date: 2026-12-17
+  tools: [elevenlabs]
+  amount: 404.5
+  unit: credits
+  what: Episode 7 voice, one eleven_v3 receipt
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep07/final/MDL_CR_Ep07_production_notes_v01.md
+
+- date: 2026-12-17
+  tools: [heygen]
+  amount: 21
+  unit: credits
+  what: Episode 7, one Avatar 6 Turbo take, from the fall in the plan balance
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep07/final/MDL_CR_Ep07_production_notes_v01.md
+
+- date: 2026-12-17
+  tools: [elevenlabs]
+  amount: 383
+  unit: credits
+  what: Episode 8 voice, one eleven_v3 reading, itemised
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep08/final/MDL_CR_Ep08_production_notes_v01.md
+
+- date: 2026-12-17
+  tools: [heygen]
+  amount: 21
+  unit: credits
+  what: Episode 8, one Avatar 6 Turbo take, balance 1,226 to 1,205
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep08/final/MDL_CR_Ep08_production_notes_v01.md
+
+- date: 2026-12-17
+  tools: [higgsfield]
+  amount: 4
+  unit: credits
+  what: Episode 8, two 2K stills (Elise and the winter slope) at the quoted 2 each (calculated)
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep08/final/MDL_CR_Ep08_production_notes_v01.md
+
+- date: 2026-12-17
+  tools: [higgsfield]
+  amount: 1.3235
+  unit: USD
+  what: Episode 8, one 5 s Seedance 2.5 clip through the API at USD 0.2647 per second (calculated)
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep08/final/MDL_CR_Ep08_production_notes_v01.md
+
+- date: 2026-12-17
+  tools: [elevenlabs]
+  amount: 382
+  unit: credits
+  what: Episode 9 voice, one 764-character take
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep09/final/MDL_CR_Ep09_production_notes_v01.md
+
+- date: 2026-12-17
+  tools: [heygen]
+  amount: 21
+  unit: credits
+  what: Episode 9, one Avatar 6 Turbo take, balance 1,205 to 1,184
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep09/final/MDL_CR_Ep09_production_notes_v01.md

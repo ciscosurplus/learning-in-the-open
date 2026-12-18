@@ -1,0 +1,29 @@
+# The two banner illustrations from the site's own public/ folder.
+# ~/Downloads/Toolbox-preview/Artwork.md says an image generator made them but
+# does not name the tool or model, so tools is left empty.
+
+- id: th-launcher-day
+  title: The launcher banner by day
+  kind: image
+  file: media/tools-homepage/th-launcher-day.jpg
+  thumb: media/tools-homepage/th-launcher-day-thumb.jpg
+  original: ~/Downloads/tools-homepage/public/alpine-day.webp
+  date: 2026-12-12
+  tools: []
+  caption: The wide alpine banner behind the search box in light mode, with the middle left clear for the heading.
+  width: 1600
+  height: 534
+  featured: true
+
+- id: th-launcher-night
+  title: The launcher banner by night
+  kind: image
+  file: media/tools-homepage/th-launcher-night.jpg
+  thumb: media/tools-homepage/th-launcher-night-thumb.jpg
+  original: ~/Downloads/tools-homepage/public/alpine-night.webp
+  date: 2026-12-12
+  tools: []
+  caption: The dark-mode banner, made by editing the day image so every landmark stays in the same place.
+  width: 1600
+  height: 534
+  featured: true

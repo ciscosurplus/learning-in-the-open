@@ -1,0 +1,20 @@
+slug: film-studio
+title: Film Studio
+summary: >-
+  A private toolkit, built with Claude Code over two days, that takes an idea to a finished photo or short film
+  cut for each network: a text timeline, automatic join checks, four social shapes, title starters, and locks
+  on spending and posting. It grew out of everything that slowed the elf film down. This page also holds the
+  other short AI films made in the same days.
+kind: tools
+status: in-progress
+started: 2026-12-14
+updated: 2026-12-15
+order: 3
+source:
+  - ~/Downloads/film-studio
+  - ~/Downloads (loose Higgsfield downloads from 14 and 15 December 2026)
+repo: ciscosurplus/film-studio
+tools: [claude-code, ffmpeg, hyperframes, remotion, higgsfield, postiz, whisper]
+cover: fs-four-shapes
+approval: none
+approval_reason: ""

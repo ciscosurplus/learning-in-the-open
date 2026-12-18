@@ -1,0 +1,23 @@
+slug: chippy-and-tinker
+title: Chippy and Tinker, Home for Christmas
+summary: >-
+  A 44 second family Christmas film in which two elf dolls fly home to their snowy village, made shot by shot
+  in Higgsfield from two phone photos of the dolls, then a two minute complete edition with titles and credits
+  built in HyperFrames. It taught continuity the hard way: an elf who shrank, a skirt that vanished and no
+  timeline to go back to.
+kind: film
+status: done
+started: 2026-12-14
+updated: 2026-12-14
+order: 2
+source:
+  - ~/Downloads/film-studio/productions/chippy-and-tinker
+  - ~/Downloads/film-studio/media/chippy-and-tinker
+  - ~/Downloads/film-studio/exports/chippy-and-tinker
+repo: ciscosurplus/film-studio
+tools: [higgsfield, chatgpt, codex, hyperframes, real-esrgan, ffmpeg, claude-code]
+cover: ct-farewell-v3
+approval: needed
+approval_reason: >-
+  A family film made for Gray's children. The studio keeps it on hold for posting until Gray says otherwise,
+  because the full film and the complete edition say or show the children's names. Nothing here contains them.

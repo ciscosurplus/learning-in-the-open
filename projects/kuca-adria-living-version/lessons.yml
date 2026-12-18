@@ -1,0 +1,118 @@
+- date: 2026-12-14
+  title: Approve the geometry on clay before making a single picture
+  kind: worked
+  body: "Gate A was passed on measured plans, a section and clay views only, so the 30 new pictures and every film were made once, on a plan Gray had already approved. The measured d09 total (446.9 m²) landed within 1 m² of the block-plan estimate (447.9 m²), inside the 3 m² tolerance the plan set."
+  tools: [blender, claude-code]
+  ref: 11_Research/KA_RES_LV_runlog_v01.md
+
+- date: 2026-12-14
+  title: A same-camera clay pair makes a redesign easy to judge
+  kind: worked
+  body: "The Gate A paper put the d08 and d09 clay passes side by side from the same aerial and pool cameras. Rendering the old and new model from identical cameras showed the shorter pavilion and the solid west end of the plinth at a glance, with no picture-making noise in the way."
+  tools: [blender]
+  ref: 01_Brief/KA_LV_GateA_v01.md
+
+- date: 2026-12-14
+  title: Check old pictures against the new model before remaking them
+  kind: worked
+  body: "Six d08 pictures (the living-room hero, entrance hall, cloakroom and three details) passed a check against their new d09 clay passes and were kept, each marked 'kept from d08, checked against d09'. Four main-room views the plan had expected to keep were reframed to clear visibility faults and remade instead."
+  tools: [chatgpt]
+  ref: 04_Renders/KA_LV_v01
+
+- date: 2026-12-14
+  title: One image tool could not fix a horizon that another fixed in one edit
+  kind: failed
+  body: "Four ChatGPT Images attempts at the terrace view were set aside because the distant land and water did not match the clay. A single Nano Banana 3 edit through Antigravity changed only the distant ground and was accepted as an interpretative study, not a verified site view; the tool did not report its exact model id."
+  tools: [chatgpt, nano-banana, antigravity]
+  ref: 11_Research/KA_REV_LV_terrace_astra_v01.md
+
+- date: 2026-12-14
+  title: Generated plans changed facts, so plans are drawn by script
+  kind: failed
+  body: "Two AI-generated presentation plans were held out after review: one turned a planted terrace bed into timber, the other made the cistern read as a second swimming pool and paved solid ground. Deterministic oak and limestone plans drawn from the bible replaced them."
+  tools: [chatgpt, codex]
+  ref: 11_Research/KA_REV_LV_drawings_astra_v01.md
+
+- date: 2026-12-14
+  title: Draft every paid clip at 480p before finishing at 1080p
+  kind: cost
+  body: "Thirteen Happy Wan shots cost about US$21 on the Higgsfield API (US$12.75 for the tour, US$8.25 for the feature) against a US$100 ceiling, with each 480p draft at US$0.05 a second reviewed before its 1080p finish at US$0.20 a second. All 26 jobs completed and none was redone."
+  tools: [higgsfield]
+  ref: 11_Research/KA_RES_LV_runlog_v01.md
+
+- date: 2026-12-14
+  title: Record only the lines that change, but splices can be heard
+  kind: cost
+  body: "Re-voicing only the new tour and description lines used 687.5 ElevenLabs credits against a 4,000 ceiling. One spliced line on the lower floor has an audible change of cadence; a fresh take of that short line would remove it."
+  tools: [elevenlabs]
+  ref: 06_Film/KA_LV_Tour_v01/README.md
+
+- date: 2026-12-14
+  title: A textured model walk looks like a weak photograph beside AI stills
+  kind: failed
+  body: "The first 66-second walk, ray-traced from the model with procedural oak, stone and water, went public on 14 December and was replaced in issue 07 by a white card-model render of the same route, cuts and soundtrack. As a model study it stopped competing with the photoreal stills."
+  tools: [blender]
+  ref: 06_Film/KA_LV_Walk_v02/README.md
+
+- date: 2026-12-14
+  title: Four independent reviewers agreed the site had no idea of its own
+  kind: worked
+  body: "Astra, Neon, Opus and Grok each judged the first public site separately and reached the same verdict: excellent but invisible engineering inside a conventional property brochure. That agreement justified the 'Measured, then imagined' rebuild, where each picture can be switched to its line drawing and white model."
+  tools: [claude-code, codex, antigravity, grok]
+  ref: 11_Research/KA_REV_LV_site_awards_v01.md
+
+- date: 2026-12-14
+  title: Model layers can disclose more of the site than the pictures do
+  kind: failed
+  body: "Astra found that line and clay passes showed the computed coast more exactly than the public pictures. Of 36 views, 18 kept their layers as rendered, 7 had the landscape masked, 5 were rendered again with the landscape invisible and 6 were ruled out."
+  tools: [codex, blender]
+  ref: 09_Website/KA_site_notes_v07.md
+
+- date: 2026-12-14
+  title: State where a picture departs from the model
+  kind: worked
+  body: "Issue 07 named one departure on the site: the garage picture draws the door in panels where the model has one flush face. Naming the difference was preferred to hiding it."
+  tools: [chatgpt]
+  ref: 09_Website/KA_site_notes_v07.md
+
+- date: 2026-12-14
+  title: Multi-model runs lose time to tool friction
+  kind: failed
+  body: "In work package 0 the first Fable request hit its context limit and worked when rescoped, Neon could not use a shell in non-interactive mode so its tasks ran from supplied data, and Grok did not return its planted tests, so a separate Codex agent wrote them."
+  tools: [claude-code, antigravity, grok, codex]
+  ref: 11_Research/KA_RES_LV_runlog_v01.md
+
+- date: 2026-12-14
+  title: Review films by file path, not by attachment
+  kind: worked
+  body: "Codex takes still images only as attachments, so Astra was given each film's path and pulled frames and the soundtrack out with FFmpeg itself. It heard the complete proof soundtrack of the tour, which was also transcribed locally as a cross-check."
+  tools: [codex, ffmpeg]
+  ref: 11_Research/KA_RES_LV_astra_media_test_v01.md
+
+- date: 2026-12-14
+  title: Local enlargement competes with local rendering
+  kind: cost
+  body: "The SwinIR 2x upscaler competed with the 3D walk render for the Mac, so new pictures were enlarged with Lanczos and back-projection under the same edge and colour tests. 35 copies passed; the pool view stayed at its own size because its edge score fell by 0.0213 against a 0.010 tolerance."
+  tools: [ffmpeg]
+  ref: 11_Research/KA_RES_LV_runlog_v01.md
+
+- date: 2026-12-15
+  title: Show the second version on its own terms
+  kind: next
+  body: "Issue 07 told the story of the reduction with a full-width curtain between the old outline and the new plan; by issue 09 Gray chose to drop the earlier plan, comparison slider and reduction figures. For a client proposal the before and after belongs in the working record, not on the showcase."
+  tools: [claude-code]
+  ref: 09_Website/KA_site_notes_v09.md
+
+- date: 2026-12-15
+  title: A whole second version fitted into about sixteen hours
+  kind: worked
+  body: "The commits run from the copy at 13:49 on 14 December to issue 10 going live at 06:06 on 15 December: plan, measured bible, model, 36 pictures, the tours and cinema films, public and private brochures and four public website issues. Reusing the first version's pipeline, cameras and checks is what made that pace possible."
+  tools: [claude-code]
+  ref: AGENTS.md
+
+- date: 2026-12-14
+  title: Ask the client the questions the plan could only guess at
+  kind: next
+  body: "The plan recorded four open questions for the client: what the request about wardrobes meant, which cars the garage must hold, whether the guest bedrooms should grow and whether the sauna is wanted if it takes about 15 per cent of the wellness room. The 2.4 m study also suits one person only: a 1.40 m desk leaves 855 mm beside it, a 1.80 m desk only 455 mm."
+  tools: [claude-code]
+  ref: KA_Change_Plan_v03.md

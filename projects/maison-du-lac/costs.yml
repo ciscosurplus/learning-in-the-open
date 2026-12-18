@@ -1,0 +1,68 @@
+- date: 2026-09-24
+  tools: [higgsfield]
+  amount: 1248
+  unit: credits
+  what: >-
+    Twelve Seedance 2.5 clips at 1080p, about 12 credits a second, net of 204 credits refunded for two flagged
+    first attempts (1,140 first runs, 204 resubmits, 108 for one retry).
+  ref: 06_Film/clips/jobs_v01.txt
+
+- date: 2026-09-24
+  tools: [higgsfield, nano-banana]
+  amount: 52.75
+  unit: credits
+  what: >-
+    Hero render fixes at native 4K: 13 generations, ten Nano Banana Pro at 4.00 and three GPT Image 2.5 at 4.25,
+    against a 350 credit budget.
+  ref: 04_Renders/final/MDL_RND_log_C_v02.md
+
+- date: 2026-09-24
+  tools: [higgsfield, nano-banana]
+  amount: 12.25
+  unit: credits
+  what: S13 section perspective, three attempts (two Nano Banana Pro, one GPT Image 2.5), within a 30 credit budget.
+  ref: 04_Renders/final/MDL_RND_log_C_v02.md
+
+- date: 2026-12-17
+  tools: [higgsfield, kling]
+  amount: 1.38
+  unit: USD
+  what: Estimate for one 7-second 1080p Kling 4.5 Preview aerial take through the Higgsfield API.
+  ref: 06_Film/drone_sweep_v01/README.md
+
+- date: 2026-12-17
+  tools: [higgsfield]
+  amount: 1.40
+  unit: USD
+  what: Estimate for one 7-second 1080p Happy Wan aerial take through the Higgsfield API.
+  ref: 06_Film/drone_sweep_v01/README.md
+
+- date: 2026-12-17
+  tools: [higgsfield]
+  amount: 4.56
+  unit: USD
+  what: Estimate for one 7-second 1080p Seedance 2.5 aerial take through the Higgsfield API.
+  ref: 06_Film/drone_sweep_v01/README.md
+
+- date: 2026-12-17
+  tools: [higgsfield]
+  amount: 7
+  unit: credits
+  what: One 7-second Muse Video 2.0 aerial take at 720p through the Higgsfield MCP.
+  ref: 06_Film/drone_sweep_v01/README.md
+
+- date: 2026-12-17
+  tools: [higgsfield]
+  amount: 45.5
+  unit: credits
+  what: Quoted for two earlier connector submissions of the aerial sweep; neither job was used in the comparison.
+  ref: 06_Film/drone_sweep_v01/README.md
+
+- date: 2026-12-17
+  tools: [higgsfield]
+  amount: 67
+  unit: credits
+  what: >-
+    Nine Muse Video 2.0 shots for Above the vines at 5 to 10 credits each. The nine matching Seedance 2.5 480p
+    drafts and the vineyard reveal draft ran on the unlimited setting at 0 credits.
+  ref: 06_Film/social_sweep_v02/Edit.json

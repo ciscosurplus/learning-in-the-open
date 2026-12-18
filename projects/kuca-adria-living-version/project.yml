@@ -1,0 +1,16 @@
+slug: kuca-adria-living-version
+title: Kuća Adria, Living Version
+summary: A second, smaller version of the Kuća Adria client concept house, reworked from the client's feedback to 446.9 m² from 556.4 m², with the model, drawings, 36 pictures, films and a new website all remade to match in about sixteen hours of commits. It showed how a measured model carried over from the first version makes a redesign quick to check and cheap to picture.
+kind: concept-house
+status: live
+started: 2026-12-14
+updated: 2026-12-15
+order: 5
+live_url: https://adria-living.ngnc.net
+source:
+  - ~/Downloads/kuca-adria-living-version
+repo: ciscosurplus/kuca-adria-living-version
+tools: [claude-code, codex, antigravity, grok, chatgpt, nano-banana, blender, higgsfield, elevenlabs, ffmpeg, coolify]
+cover: kalv-air-sw-d09
+approval: needed
+approval_reason: "Client work: Gray must approve before any public release."

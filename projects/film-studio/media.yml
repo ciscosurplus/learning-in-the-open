@@ -1,0 +1,190 @@
+- id: fs-four-shapes
+  title: One frame in all four social shapes
+  kind: image
+  file: media/film-studio/fs-four-shapes.jpg
+  thumb: media/film-studio/fs-four-shapes-thumb.jpg
+  original: ~/Downloads/film-studio/exports/chippy-and-tinker/four-shapes.jpg
+  date: 2026-12-14
+  tools: [ffmpeg]
+  caption: The elf film's goodbye at 16:9, 9:16, 1:1 and 4:5, each on a blurred copy of itself so no face is lost.
+  width: 1600
+  height: 380
+  featured: true
+
+- id: fs-takes-sheet
+  title: Takes sheet for the elf film
+  kind: image
+  file: media/film-studio/fs-takes-sheet.jpg
+  thumb: media/film-studio/fs-takes-sheet-thumb.jpg
+  original: ~/Downloads/film-studio/exports/chippy-and-tinker/chippy-and-tinker_takes_sheet.jpg
+  date: 2026-12-14
+  tools: [ffmpeg]
+  caption: Every take on one page, which shows the vanished skirt and the short Chippy at a glance.
+  width: 1292
+  height: 1600
+  featured: true
+
+- id: fs-joins-sheet
+  title: Join check for the rebuilt cut
+  kind: image
+  file: media/film-studio/fs-joins-sheet.jpg
+  thumb: media/film-studio/fs-joins-sheet-thumb.jpg
+  original: ~/Downloads/film-studio/exports/chippy-and-tinker/chippy-and-tinker_cut_v01_joins.jpg
+  date: 2026-12-14
+  tools: [ffmpeg]
+  caption: The frames either side of all six joins in the elf film, rebuilt from its text timeline.
+  width: 1600
+  height: 860
+
+- id: fs-bad-join
+  title: A deliberately bad join
+  kind: image
+  file: media/film-studio/fs-bad-join.jpg
+  thumb: media/film-studio/fs-bad-join-thumb.jpg
+  original: ~/Downloads/film-studio/exports/tests/chippy-and-tinker_bad-join_v01_joins.jpg
+  date: 2026-12-14
+  tools: [ffmpeg]
+  caption: A test cut built to fail the check; the frames either side of its first join look the same.
+  width: 1600
+  height: 290
+
+- id: fs-clean-join
+  title: Three takes joined cleanly
+  kind: image
+  file: media/film-studio/fs-clean-join.jpg
+  thumb: media/film-studio/fs-clean-join-thumb.jpg
+  original: ~/Downloads/film-studio/exports/tests/chippy-and-tinker_three-takes_v01_joins.jpg
+  date: 2026-12-14
+  tools: [ffmpeg]
+  caption: Three real takes from the elf film joined by the studio, with both joins passing the check.
+  width: 1600
+  height: 290
+
+- id: fs-916-crop
+  title: Goodbye cropped straight to 9:16
+  kind: image
+  file: media/film-studio/fs-916-crop.jpg
+  thumb: media/film-studio/fs-916-crop-thumb.jpg
+  original: ~/Downloads/film-studio/exports/tests/Chippy-and-Tinker-Home-for-Christmas_9x16_crop.mp4, at 40 s
+  date: 2026-12-14
+  tools: [ffmpeg]
+  caption: A plain crop of the very wide film cuts both elves' faces in half.
+  width: 900
+  height: 1600
+
+- id: fs-916-blur
+  title: Goodbye at 9:16 on a blurred background
+  kind: image
+  file: media/film-studio/fs-916-blur.jpg
+  thumb: media/film-studio/fs-916-blur-thumb.jpg
+  original: ~/Downloads/film-studio/exports/chippy-and-tinker/Chippy-and-Tinker-Home-for-Christmas_9x16_blur.mp4, at 40 s
+  date: 2026-12-14
+  tools: [ffmpeg]
+  caption: The whole frame kept, centred on a blurred, enlarged copy of itself.
+  width: 900
+  height: 1600
+
+- id: fs-endcard-starter
+  title: HyperFrames end card starter
+  kind: video
+  file: media/film-studio/fs-endcard-starter.mp4
+  thumb: media/film-studio/fs-endcard-starter-poster.jpg
+  original: ~/Downloads/film-studio/exports/starters/endcard.mp4
+  date: 2026-12-14
+  tools: [hyperframes]
+  caption: A four second end card with the title and credit passed in as variables, free to render on the Mac.
+  width: 1280
+  height: 720
+  duration: 4.0
+
+- id: fs-title-starter
+  title: Remotion opening title starter
+  kind: video
+  file: media/film-studio/fs-title-starter.mp4
+  thumb: media/film-studio/fs-title-starter-poster.jpg
+  original: ~/Downloads/film-studio/exports/starters/title_9x16.mp4
+  date: 2026-12-14
+  tools: [remotion]
+  caption: The three second opening title in its 9:16 shape, one of four made from the same React code.
+  width: 720
+  height: 1280
+  duration: 3.0
+
+- id: fs-musical-card-dog
+  title: New Year musical card, the dog and the cheese
+  kind: image
+  file: media/film-studio/fs-musical-card-dog.jpg
+  thumb: media/film-studio/fs-musical-card-dog-thumb.jpg
+  original: ~/Downloads/hf_893507cc-85a7-4b94-818f-5f62506ca84c.mp4, at 1 s
+  date: 2026-12-14
+  tools: [higgsfield]
+  caption: The opening of a 32 second vertical card that ends on a Higgsfield Musical Cards card.
+  width: 900
+  height: 1600
+  approval: needed
+  approval_reason: >-
+    From a family card whose other frames show stylised likenesses of Gray and family and whose lyrics name
+    them. This still shows only the dog.
+
+- id: fs-plaza-orbit
+  title: Orbit round a man on a plaza
+  kind: video
+  file: media/film-studio/fs-plaza-orbit.mp4
+  thumb: media/film-studio/fs-plaza-orbit-poster.jpg
+  original: ~/Downloads/hf_20261215_091048_e14cc314-41d3-4fe9-99a7-cf28fe9ea46b.mp4
+  date: 2026-12-15
+  tools: [higgsfield]
+  caption: The camera circles a man in a dark coat between steel buildings and ends close on his face.
+  width: 1280
+  height: 720
+  duration: 10.0
+  approval: needed
+  approval_reason: Shows a realistic likeness of a real-looking adult, and no notes say who it is.
+
+- id: fs-geese-fisheye
+  title: Fisheye shot with geese
+  kind: video
+  file: media/film-studio/fs-geese-fisheye.mp4
+  thumb: media/film-studio/fs-geese-fisheye-poster.jpg
+  original: ~/Downloads/hf_20261215_092059_51861469-8881-4e1c-8b76-ae933f6bcf07.mp4
+  date: 2026-12-15
+  tools: [higgsfield]
+  caption: The same man leaps above two geese among office workers, seen through a fisheye lens.
+  width: 1280
+  height: 548
+  duration: 8.1
+  approval: needed
+  approval_reason: Shows a realistic likeness of a real-looking adult among realistic bystanders, and no notes say who.
+
+- id: fs-neon-city
+  title: Neon city short, the middle 15 seconds
+  kind: video
+  file: media/film-studio/fs-neon-city.mp4
+  thumb: media/film-studio/fs-neon-city-poster.jpg
+  original: ~/Downloads/hf_20261215_131133_548c866f-63c9-4637-8ae3-3759bd509f46.mp4
+  date: 2026-12-15
+  tools: [higgsfield]
+  caption: A giant woman picks a tiny man up off a neon street at night and holds him over the rooftops.
+  width: 1280
+  height: 720
+  duration: 15.0
+  featured: true
+  approval: needed
+  approval_reason: Shows realistic likenesses of two real-looking adults and no notes say who they are.
+
+- id: fs-goodbye-short
+  title: Goodbye at the door
+  kind: video
+  file: media/film-studio/fs-goodbye-short.mp4
+  thumb: media/film-studio/fs-goodbye-short-poster.jpg
+  original: ~/Downloads/goodbye_mouth_final.mp4
+  date: 2026-12-15
+  tools: [higgsfield]
+  caption: A man with a suitcase says goodbye at the front door, cut in the elf film's very wide frame.
+  width: 1280
+  height: 558
+  duration: 21.1
+  approval: needed
+  approval_reason: >-
+    Shows realistic likenesses of two real-looking adults in a personal scene with a kiss and spoken lines.
+    No notes say who they are.

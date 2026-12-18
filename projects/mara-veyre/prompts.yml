@@ -1,0 +1,156 @@
+- id: mv-anchor
+  title: Mara's identity anchor, text only
+  date: 2026-09-24
+  tools: [codex]
+  model: Built-in image generation, model not reported by the tool
+  prompt: |
+    Use case: photorealistic-natural.
+    Subject: Mara Veyre, an original fictional adult woman aged 35, an openly AI fictional creator. Invent her appearance solely from this description. No real person's name, photograph, celebrity or public-figure likeness is a reference. Do not imitate any recognisable real person.
+    Identity invariants: softly rectangular face, broad cheeks, gently hooded hazel eyes, rounded nose tip, slightly uneven smile, fair neutral-undertone skin with scattered freckles, visible pores, fine expression lines beside the eyes and natural under-eye texture. Medium-brown hair with a muted copper cast, collarbone length, off-centre parting, an unruly bend near her left temple. Natural facial asymmetry. Preserve age 35 and these proportions.
+    Style: photorealistic natural documentary photography, soft daylight, realistic skin and fabric, ordinary human proportions, anatomically correct hands and fingers, professional non-sexualised styling. No beauty retouching or glamour aesthetic.
+    [...]
+    Absolute constraints: no text, letters, numbers, labels, logos, signatures or watermarks anywhere in the image, including clothes, watch, notebook, plans and backgrounds. No in-image disclosure or caption.
+    Asset: identity anchor portrait for the character reference set.
+    Composition: a single head-and-shoulders portrait at a three-quarter angle, looking just off camera with a warm, slightly amused expression. Wear a warm-white poplin shirt and small brushed-silver hoops. Collarbone-length hair fully visible. Plain warm-white wall, soft window light. Quiet, candid, evenly detailed face, natural freckle distribution. Portrait orientation. No other people or props.
+  notes: >-
+    Accepted first time at 1024 x 1536 with no reference image. The identity invariants paragraph
+    was then pasted word for word into every later Mara prompt.
+  media: [mv-mara-anchor]
+
+- id: mv-turnaround-fix
+  title: Turnaround, the targeted correction
+  date: 2026-09-24
+  tools: [codex]
+  model: Built-in image generation, model not reported by the tool
+  prompt: |
+    [...] Input image 1: MDL_CR_Mara_hero_v01.png, the generated fictional identity anchor, not a real person's photograph. Use it as an identity reference. Preserve exactly the same face, facial proportions, freckles, hairline, colour, age and natural asymmetry in every depiction. Do not substitute a similar-looking woman. [...]
+    Targeted correction: the second and fourth figures MUST face in OPPOSITE directions. From left to right: figure 1 straight front; figure 2 three-quarter view with face and nose pointing towards the LEFT EDGE OF THE IMAGE; figure 3 exact side profile with nose pointing towards LEFT EDGE OF IMAGE; figure 4 three-quarter view with nose pointing towards RIGHT EDGE OF IMAGE; figure 5 straight back. Do not repeat the same three-quarter view. Lock the face to attached anchor. Keep the five bodies fully visible with correct relaxed hands.
+  notes: >-
+    Added after the first attempt returned both three-quarter views facing image right. The retry
+    was selected; the first attempt was not kept in the project.
+  media: [mv-mara-turnaround]
+
+- id: mv-loft-test
+  title: Mara in the loft, same prompt to two models
+  date: 2026-10-17
+  tools: [higgsfield]
+  model: Marketing Studio Image and GPT Image 2.5 Flare, 9:16, 2K, quality high
+  prompt: |
+    Image 1 is the identity anchor and Image 2 is the vertical reference: both show Mara Veyre, an original fictional adult woman aged 35. Invent nothing new about her face: keep exactly the woman in Images 1 and 2. [...]
+    Scene: photorealistic natural documentary photograph, vertical 9:16, medium close-up from mid-torso up, eye-level camera. Mara stands in a cramped English terraced-house loft: sloping timber rafters close above her, pale insulation between joists, plain cardboard boxes with blank labels stacked behind her, softly out of focus. Warm light from a bare bulb above and a soft torch beam from the side, fine dust motes in the air. Her hair is gathered in a loose low knot, a few strands and the unruly bend escaping at her left temple. She wears an ecru cotton knit jumper, small brushed-silver hoop earrings and a plain analogue watch with a blank unlettered dial. She holds a closed, faded pale-blue card folder flat against her chest with both hands, fingers relaxed, five fingers on each hand. She looks straight into the camera lens, mouth relaxed and closed, calm and quietly curious, natural neutral expression suitable for lip-sync. [...]
+    Absolute constraint: no text, letters, numbers, labels, logos or watermarks anywhere, including the folder, boxes, jumper and watch. No other people. No children.
+  notes: >-
+    Both held the face. Marketing Studio made the folder read as a stiff board; Flare gave the
+    best hands and a watch on a brown strap closer to the wardrobe sheet, and Gray picked it.
+  media: [mv-ep02-loft-ms, mv-ep02-loft-flare]
+
+- id: mv-theo-sheet
+  title: Theo's character sheet
+  date: 2026-10-17
+  tools: [codex]
+  model: GPT Image through Codex built-in image generation
+  prompt: |
+    Photoreal character sheet on a plain warm-white background, landscape layout: front view, three-quarter view, profile view, and two expression close-ups (deadpan; kind, tired amusement). Head and shoulders in every panel, same person, same lighting, evenly spaced.
+    An original fictional man aged 31. Invent his appearance solely from this description. No real person's name, photograph, celebrity or public-figure likeness is a reference. Do not imitate any recognisable real person.
+    He is the younger brother of a fair, freckled woman with medium-brown copper-cast hair: give him a longer jaw, broad cheeks, lighter scattered freckles, grey-green eyes, short medium-brown hair with a muted copper cast, round thin wire-rimmed glasses, a two-day shadow. Fair skin with a neutral undertone, visible pores, natural facial asymmetry. Navy crew-neck jumper over a checked cotton shirt (collar showing). The kind, amused, slightly tired look of a primary-school teacher.
+    Visible skin texture, no retouching, natural documentary photographic light. Adult only.
+    Absolute constraint: no text, letters, numbers, labels, captions, logos or watermarks anywhere on the sheet.
+  notes: >-
+    Text only, no reference image, at no credit cost. Gray approved it the same day and it became
+    the identity reference for Theo's loft shot.
+  media: [mv-theo-sheet]
+
+- id: mv-folder-clip
+  title: The blue folder lifted from the shelf
+  date: 2026-10-17
+  tools: [higgsfield]
+  model: Seedance 2.5 image-to-video, 720p, 5 s, no audio
+  prompt: |
+    The hand slowly lifts the faded pale-blue folder clear of the shelf and draws it a little towards the camera; dust drifts through the torch beam; the bare bulb glows steadily; the camera holds still. Slow, small, natural movement. No music. No text. No faces. No other people.
+  notes: >-
+    The only paid picture job in the afternoon session. Picked first time: five fingers throughout
+    and the folder stayed plain.
+
+- id: mv-flat-still
+  title: Mara in the rented flat
+  date: 2026-10-25
+  tools: [higgsfield]
+  model: GPT Image 2.5 Flare, 9:16, 2K, quality high
+  prompt: |
+    Image 1 is the identity anchor and Image 2 is the vertical reference: both show Mara Veyre, an original fictional adult woman aged 35. Image 3 shows her approved lake look (ecru knit, loose low knot, hoops, watch). Invent nothing new about her face: keep exactly the woman in Images 1 and 2. [...]
+    Scene: photorealistic natural documentary photograph, vertical 9:16, medium close-up from mid-torso up, eye-level camera, locked off. Mara stands in a small, simply furnished rented flat on a hillside: white walls, a pale oak floor edge, one large plain window with thin white frames behind her, slightly out of focus. Through the window: a vineyard slope falling away, a wide calm steel-blue lake, the far shore about fifteen kilometres away with a long low dark ridge, and one very distant snow-covered summit dome just above the ridge, tiny and low, a small pale bump. [...]
+    No castle, harbour, island, church tower or other landmark in the view; no close or dramatic mountains; no pink sky.
+    Absolute constraint: no text, letters, numbers, labels, logos or watermarks anywhere, including the jumper, the watch and the window. No other people. No children.
+  notes: >-
+    One call, passed first time, and became the HeyGen base for Episodes 3 and 4. A frame from the
+    Episode 4 take later stood in for it when the file went missing.
+  media: [mv-ep03-flat]
+
+- id: mv-lane-clip
+  title: Mara walks away up the winter lane
+  date: 2026-11-01
+  tools: [higgsfield]
+  model: Seedance 2.5 image-to-video, 720p, 5 s, no audio
+  prompt: |
+    The woman walks slowly and naturally away from the camera up the concrete vineyard lane, steady relaxed steps, the canvas tote swinging slightly; she never turns round and her face is never seen. The camera stays steady and locked off. Bare winter vines stay still, low grey cloud drifts very slightly, the grey lake is calm. No other people, no new objects, no text. No music.
+  notes: >-
+    Started from a Codex still of Mara from behind. Passed the frame check first time: she never
+    turned, and the knot, shell, tote and trousers held.
+  media: [mv-ep04-lane-clip]
+
+- id: mv-lucie-anchor
+  title: Lucie Borel's identity anchor
+  date: 2026-12-15
+  tools: [higgsfield, nano-banana]
+  model: Nano Banana Pro, 2K 9:16 (the job record reported Nano Banana 2 at completion)
+  prompt: |
+    Invent an original fictional adult woman from this description alone. Portrait of an architect in her late forties. Long oval face, warm olive complexion, fine lines at the outer eyes, dark brown eyes, strong straight brows with her right one slightly higher, long straight nose. Short, blunt, chin-length charcoal bob tucked behind both ears, one distinct silver streak above her right temple. Plain ink-blue cotton overshirt over an off-white crew neck. Upright, attentive and unhurried. Neutral mouth at rest, direct gaze. Head and shoulders straight on, both ears and full hairline visible. Eye-level 85 mm portrait, light from camera left, plain warm-white wall. Hands outside frame. No accessories or props. [...] No minors, real likenesses or bystanders. [...]
+  notes: >-
+    One generation, selected before the studio scene was made, then attached as image 1 for her
+    studio still.
+  media: [mv-lucie-anchor]
+
+- id: mv-tractor-wide
+  title: Tractor from behind, discarded
+  date: 2026-12-15
+  tools: [higgsfield, nano-banana]
+  model: Nano Banana Pro, 2K 9:16 (the job record reported Nano Banana 2 at completion)
+  prompt: |
+    Candid atmospheric telephoto magazine photo from directly behind a single small faded-red vineyard tractor on a narrow wet pale concrete vineyard lane between meticulously pruned dormant bare winter grape canes in Switzerland. Tractor has a closed cab with dark rear glass and no visible driver, no lettering, no numbers or plates. Strong centred composition with big chunky muddy tyre treads, fog beyond, overcast in January. No buildings. [...]
+  notes: >-
+    Discarded for markings on the cab. The next prompt kept the cab out of frame altogether.
+  media: [mv-ep05-tractor-wide]
+
+- id: mv-tyre
+  title: Tractor tyre on the lane, kept
+  date: 2026-12-15
+  tools: [higgsfield, nano-banana]
+  model: Nano Banana Pro, 2K 9:16 (the job record reported Nano Banana 2 at completion)
+  prompt: |
+    A cinematic close-up photograph of only the huge mud-caked herringbone rubber tyre at the rear of a faded red farm tractor on a very narrow vineyard lane. The wheel on the left fills half the image, with a close splash of faded red wheel arch at top left. View along lane from almost ground level looking past wheel at orderly rows of dormant bare grape canes on the right, Swiss winter lake in distant mist. Wet ground, diffused silver sunlight. Tractor body and cab entirely outside frame, no panels, tags, labels, letters, licence plates or driver, no people. Vertical 9:16 documentary photograph. [...]
+  notes: >-
+    Used in the edit for the farm-access joke, with no badge or driver to check.
+  media: [mv-ep05-tyre]
+
+- id: mv-heygen-motion
+  title: HeyGen motion direction for Episode 5
+  date: 2026-12-15
+  tools: [heygen]
+  model: HeyGen Avatar 6 Turbo, motion expressiveness less, 1080p
+  prompt: |
+    Warm British conversational storyteller confiding in a friend across the table. Warm understated self-deprecating half smile. Calm direct eye contact, tiny natural changes of expression and quiet blinks. Keep hands low. No big nods or emphatic gestures. Fixed camera. No changes to the room.
+  notes: >-
+    Sent with the final 63 s voice and the recovered flat portrait. One pass returned 62.88 s with
+    zero measured audio offset.
+  media: [mv-ep05-avatar6-frame]
+
+- id: mv-elise-anchor
+  title: Elise Doret's identity anchor
+  date: 2026-12-17
+  tools: [higgsfield, nano-banana]
+  model: Nano Banana Pro, 2K 9:16 (the job record reported Nano Banana 2 at completion)
+  prompt: |
+    Invent an original fictional adult woman from description alone. Unposed portrait of a working winegrower in her forties, dark curls pinned back with a silver streak at the temple, lined olive canvas work jacket, charcoal wool layer, faded blue shirt collar, steady curious gaze just off camera, soft overcast December daylight, plain wall, natural skin, documentary 9:16, no branding or lettering. Close chest-up portrait in soft outdoor light beside an unadorned pale limestone wall, eye-level 70 mm lens. Deep brown eyes, lightly freckled cheeks, wind-rouged skin and smile creases. Lips resting together with the trace of a wry smile. Natural proportions and real skin texture. Full head and pinned curls in frame. No accessories, hats or props. Hands outside frame. No retouching or fashion styling. No celebrities or real likenesses. No text, logos, signs, numbers, borders or watermark. One clean colour photograph.
+  notes: >-
+    Selected before her scene on the lane and kept as the continuity reference through Episode 10.
+  media: [mv-elise-anchor]

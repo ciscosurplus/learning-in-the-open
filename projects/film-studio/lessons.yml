@@ -1,0 +1,99 @@
+- date: 2026-12-14
+  title: A text timeline means the film can always be rebuilt
+  kind: worked
+  body: >-
+    The edit list names each shot, file, in and out point and kind of join. Rebuilding the elf film from it
+    matched the finished film frame for frame, and every new cut gets a new number instead of overwriting.
+  tools: [ffmpeg]
+  ref: exports/version-1-report.md
+
+- date: 2026-12-14
+  title: Check every join automatically, then still watch with sound
+  kind: worked
+  body: >-
+    The join check looks for repeated frames, replayed frames and sound jumps either side of each cut. Three
+    real takes passed and a deliberately bad join failed. A passing check does not replace watching the film.
+  tools: [ffmpeg]
+  ref: AGENTS.md
+
+- date: 2026-12-14
+  title: A wide film does not survive a straight 9:16 crop
+  kind: failed
+  body: >-
+    Cropping the 44 second film to 9:16 cut both faces in the goodbye. The export now uses a blurred background
+    unless a crop loses 8% or less of the picture.
+  tools: [ffmpeg]
+  ref: exports/version-1-report.md
+
+- date: 2026-12-14
+  title: Nothing is spent or posted without a limit and a yes
+  kind: worked
+  body: >-
+    Each film keeps its own limit with Gray's words and date, each paid shot needs approval on the storyboard,
+    and each post needs approval of that exact post. With a fake key the Higgsfield and Postiz scripts refused.
+  tools: [higgsfield, postiz]
+  ref: AGENTS.md
+
+- date: 2026-12-14
+  title: Spend free routes first, then expiring credits, then cash
+  kind: cost
+  body: >-
+    Local scripts, HyperFrames and Remotion cost nothing. Subscription credits that expire soonest come next and
+    paid API calls last. The Higgsfield API balance is shared with another project, so spending here leaves
+    less for it.
+  tools: [higgsfield, hyperframes, remotion]
+  ref: docs/higgsfield-api.md
+
+- date: 2026-12-14
+  title: GitHub is not a backup of the films
+  kind: next
+  body: >-
+    Git holds plans, prompts, scripts and logs. Takes, exports and private files stay on the Mac and need to
+    be in the normal backup.
+  tools: [claude-code]
+  ref: README.md
+
+- date: 2026-12-14
+  title: Guard private words at commit and push
+  kind: worked
+  body: >-
+    Names and private words live in an ignored list, and the guard blocks them, media and keys at commit and
+    push. Prompts and file names use "[child 1]" and "[child 2]" instead.
+  tools: [claude-code]
+  ref: AGENTS.md
+
+- date: 2026-12-14
+  title: Say what was not tested
+  kind: next
+  body: >-
+    Version 1 did not try a real Higgsfield quote or job, anything in Postiz with a real key, or playback on
+    Gray's devices. Those are the first things to try on a real film.
+  tools: [higgsfield, postiz]
+  ref: exports/version-1-report.md
+
+- date: 2026-12-15
+  title: Keep away from tools that could risk an account
+  kind: worked
+  body: >-
+    Two installed Google Flow helpers call addresses Google keeps private, which could cost Gray the account.
+    They stay off unless Gray asks for them by name; the supported route drives Gray's own signed-in Chrome.
+  tools: [google-flow]
+  ref: docs/google-flow.md
+
+- date: 2026-12-15
+  title: Take ideas, not code, from an AGPL project
+  kind: worked
+  body: >-
+    Reference studies, storyboard approval and clip cutting came from reading how OpenMontage organises its
+    workflows. Everything was written from scratch for the studio.
+  tools: [claude-code]
+  ref: docs/ideas-from-openmontage.md
+
+- date: 2026-12-15
+  title: Make approvals checkable by a script
+  kind: next
+  body: >-
+    The first two approvals, the brief and the finished cut, are still written as prose, so no script can
+    check them. A decisions table like the storyboard's would fix that.
+  tools: [claude-code]
+  ref: docs/ideas-from-openmontage.md

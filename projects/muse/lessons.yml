@@ -1,0 +1,25 @@
+- date: 2026-12-18
+  title: One line is enough for a follow-up set
+  kind: worked
+  body: Naming the place, the time of day, the crowd and who is on the decks was enough. Muse returned the 20-second Ibiza set about three minutes after the request (09:31 to 09:34) and timed a drop at ten seconds without being asked.
+  tools: [muse]
+  ref: ~/Library/Caches/com.meta.endo/HatchEmbedDurableCache/chat-main-transcript.json
+
+- date: 2026-12-18
+  title: Muse video comes out of the general weekly allowance
+  kind: cost
+  body: Muse reported no separate video quota. After the Ibiza set Gray was at 39% of the free weekly limit, which resets on 22 December, and the only hard cap is six clips per message.
+  tools: [muse]
+  ref: ~/Library/Caches/com.meta.endo/HatchEmbedDurableCache/chat-main-transcript.json
+
+- date: 2026-12-18
+  title: Name the shape of the video in the request
+  kind: next
+  body: The two sets came back the same length (20 seconds) but in different shapes, the warehouse rave portrait at 720 x 1280 and the Ibiza set landscape at 1280 x 720. The Ibiza request did not name a shape, so say portrait or landscape up front when the clip has a destination in mind.
+  tools: [muse]
+
+- date: 2026-12-18
+  title: Export each finished set to a folder straight away
+  kind: next
+  body: Neither video is in a folder on the Mac. Muse keeps its copy in its cloud workspace and iCloud Photos holds the saved copy with only a small preview downloaded, so trimming or archiving a set first means exporting the original from Photos.
+  tools: [muse]

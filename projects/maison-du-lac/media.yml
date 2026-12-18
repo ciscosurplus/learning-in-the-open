@@ -1,0 +1,451 @@
+- id: mdl-s01-test-v1
+  title: "The Test: the living room at dusk, style frame V1"
+  kind: image
+  file: media/maison-du-lac/mdl-s01-test-v1.jpg
+  thumb: media/maison-du-lac/mdl-s01-test-v1-thumb.jpg
+  original: ~/Downloads/maison-du-lac/04_Renders/style_frames/MDL_SF_S01_V1_v01.png
+  date: 2026-09-23
+  tools: [codex]
+  model: Codex built-in image generation
+  caption: The Serene editorial study, made as an edit of the clay pass, became the style anchor for every later image.
+  width: 1600
+  height: 900
+  featured: true
+
+- id: mdl-s01-v2-warm
+  title: The Test, style frame V2, warm glow
+  kind: image
+  file: media/maison-du-lac/mdl-s01-v2-warm.jpg
+  thumb: media/maison-du-lac/mdl-s01-v2-warm-thumb.jpg
+  original: ~/Downloads/maison-du-lac/04_Renders/style_frames/MDL_SF_S01_V2_v01.png
+  date: 2026-09-23
+  tools: [codex]
+  model: Codex built-in image generation
+  caption: Twenty minutes after sunset with the lamps lit, one of four candidate looks for the same camera.
+  width: 1600
+  height: 900
+
+- id: mdl-s01-v3-blue-hour
+  title: The Test, style frame V3, cool blue hour
+  kind: image
+  file: media/maison-du-lac/mdl-s01-v3-blue-hour.jpg
+  thumb: media/maison-du-lac/mdl-s01-v3-blue-hour-thumb.jpg
+  original: ~/Downloads/maison-du-lac/04_Renders/style_frames/MDL_SF_S01_V3_v01.png
+  date: 2026-09-23
+  tools: [codex]
+  model: Codex built-in image generation
+  caption: Deep blue hour with a linear light along the top of the glass, a candidate look that was not chosen.
+  width: 1600
+  height: 900
+
+- id: mdl-s01-v4-cinematic
+  title: The Test, style frame V4, cinematic
+  kind: image
+  file: media/maison-du-lac/mdl-s01-v4-cinematic.jpg
+  thumb: media/maison-du-lac/mdl-s01-v4-cinematic-thumb.jpg
+  original: ~/Downloads/maison-du-lac/04_Renders/style_frames/MDL_SF_S01_V4_v01.png
+  date: 2026-09-23
+  tools: [codex]
+  model: Codex built-in image generation
+  caption: Last light with a filmic grade; the retry added sun flare, so the first attempt was kept.
+  width: 1600
+  height: 900
+
+- id: mdl-s01-clay
+  title: S01 clay pass from the Blender model
+  kind: image
+  file: media/maison-du-lac/mdl-s01-clay.jpg
+  thumb: media/maison-du-lac/mdl-s01-clay-thumb.jpg
+  original: ~/Downloads/maison-du-lac/02_Model/passes/MDL_PASS_S01_clay_v01.png
+  date: 2026-09-23
+  tools: [blender]
+  caption: The untextured view from behind the sofa, with the computed skyline; every S01 image had to keep this geometry.
+  width: 1600
+  height: 900
+
+- id: mdl-s02-first-test
+  title: First exterior test, with the lake in the wrong place
+  kind: image
+  file: media/maison-du-lac/mdl-s02-first-test.jpg
+  thumb: media/maison-du-lac/mdl-s02-first-test-thumb.jpg
+  original: ~/Downloads/maison-du-lac/04_Renders/style_frames/_rejected/MDL_SF_S02_V1_v01.png
+  date: 2026-09-23
+  tools: [codex]
+  model: Codex built-in image generation
+  caption: The camera looks uphill from the vines, yet the model put Lac Léman and Mont Blanc behind the house. Rejected.
+  width: 1600
+  height: 900
+
+- id: mdl-s02-vineyards-blue-hour
+  title: From the vineyards at blue hour, corrected
+  kind: image
+  file: media/maison-du-lac/mdl-s02-vineyards-blue-hour.jpg
+  thumb: media/maison-du-lac/mdl-s02-vineyards-blue-hour-thumb.jpg
+  original: ~/Downloads/maison-du-lac/04_Renders/style_frames/MDL_SF_S02_V1b_v01.png
+  date: 2026-09-23
+  tools: [codex]
+  model: Codex built-in image generation
+  caption: The uphill correction keeps the lake behind the camera, with woodland and the Jura ridge rising behind the roof.
+  width: 1600
+  height: 900
+  featured: true
+
+- id: mdl-s03-aerial
+  title: Aerial, the fifth elevation
+  kind: image
+  file: media/maison-du-lac/mdl-s03-aerial.jpg
+  thumb: media/maison-du-lac/mdl-s03-aerial-thumb.jpg
+  original: ~/Downloads/maison-du-lac/04_Renders/final/MDL_RND_S03_v02_16x9.png
+  date: 2026-09-24
+  tools: [higgsfield, nano-banana]
+  model: Nano Banana Pro (4K)
+  caption: The flat roof with its solar field and sky court, held almost line for line to the model on the first attempt.
+  width: 1600
+  height: 900
+  featured: true
+
+- id: mdl-s10-pool-v01
+  title: Infinity pool, first render
+  kind: image
+  file: media/maison-du-lac/mdl-s10-pool-v01.jpg
+  thumb: media/maison-du-lac/mdl-s10-pool-v01-thumb.jpg
+  original: ~/Downloads/maison-du-lac/04_Renders/final/MDL_RND_S10_v01.png
+  date: 2026-09-24
+  tools: [codex]
+  model: Codex built-in image generation
+  caption: The terrace band came out narrower and the pool edge slightly lower than the model, at 1672 x 941.
+  width: 1600
+  height: 900
+
+- id: mdl-s10-pool-v02
+  title: Infinity pool, final render
+  kind: image
+  file: media/maison-du-lac/mdl-s10-pool-v02.jpg
+  thumb: media/maison-du-lac/mdl-s10-pool-v02-thumb.jpg
+  original: ~/Downloads/maison-du-lac/04_Renders/final/MDL_RND_S10_v02.png
+  date: 2026-09-24
+  tools: [higgsfield]
+  model: GPT Image 2.5 (flare, high, 4K)
+  caption: Pool edge, limestone band and lake horizon now sit on the model's lines, with a small peak on the centre axis.
+  width: 1600
+  height: 900
+  featured: true
+
+- id: mdl-s12-winter-v01
+  title: Winter sun deep into the plan, first render
+  kind: image
+  file: media/maison-du-lac/mdl-s12-winter-v01.jpg
+  thumb: media/maison-du-lac/mdl-s12-winter-v01-thumb.jpg
+  original: ~/Downloads/maison-du-lac/04_Renders/final/MDL_RND_S12_v01.png
+  date: 2026-09-24
+  tools: [codex]
+  model: Codex built-in image generation
+  caption: Camera, ceiling and columns held close to the model, but the furniture outlines softened.
+  width: 1600
+  height: 900
+
+- id: mdl-s12-winter-v02
+  title: Winter sun deep into the plan, final render
+  kind: image
+  file: media/maison-du-lac/mdl-s12-winter-v02.jpg
+  thumb: media/maison-du-lac/mdl-s12-winter-v02-thumb.jpg
+  original: ~/Downloads/maison-du-lac/04_Renders/final/MDL_RND_S12_v02_16x9.png
+  date: 2026-09-24
+  tools: [higgsfield, nano-banana]
+  model: Nano Banana Pro (4K)
+  caption: Long low-sun patches and column shadows now cross the limestone, showing what the 3 m overhang lets in at midwinter.
+  width: 1600
+  height: 900
+  featured: true
+
+- id: mdl-s13-clay
+  title: S13 clay pass, the section camera
+  kind: image
+  file: media/maison-du-lac/mdl-s13-clay.jpg
+  thumb: media/maison-du-lac/mdl-s13-clay-thumb.jpg
+  original: ~/Downloads/maison-du-lac/02_Model/passes/MDL_PASS_S13_clay_v01.png
+  date: 2026-09-24
+  tools: [blender]
+  caption: The model cut open along section A-A, looking west, with masks for the cut walls and the earth.
+  width: 1600
+  height: 900
+
+- id: mdl-s13-section
+  title: Section perspective through plinth and pavilion
+  kind: image
+  file: media/maison-du-lac/mdl-s13-section.jpg
+  thumb: media/maison-du-lac/mdl-s13-section-thumb.jpg
+  original: ~/Downloads/maison-du-lac/04_Renders/final/MDL_RND_S13_v01.png
+  date: 2026-09-24
+  tools: [higgsfield]
+  model: GPT Image 2.5 (flare, high, 4K)
+  caption: Earth below and sky above in one image, with the hidden guest floor, the stair and the pool shown in the cut.
+  width: 1600
+  height: 900
+  featured: true
+
+- id: mdl-s08-dining
+  title: Dining for ten at sunset
+  kind: image
+  file: media/maison-du-lac/mdl-s08-dining.jpg
+  thumb: media/maison-du-lac/mdl-s08-dining-thumb.jpg
+  original: ~/Downloads/maison-du-lac/04_Renders/final/MDL_RND_S08_v01.png
+  date: 2026-09-24
+  tools: [codex]
+  model: Codex built-in image generation
+  caption: Evening light comes down the lake from the west; camera, ceiling and column held close to the model.
+  width: 1600
+  height: 900
+  featured: true
+
+- id: mdl-s11-wellness
+  title: Wellness court at winter dusk
+  kind: image
+  file: media/maison-du-lac/mdl-s11-wellness.jpg
+  thumb: media/maison-du-lac/mdl-s11-wellness-thumb.jpg
+  original: ~/Downloads/maison-du-lac/04_Renders/final/MDL_RND_S11_v01.png
+  date: 2026-09-24
+  tools: [codex]
+  model: Codex built-in image generation
+  caption: Sauna and steam room lit through the glass above snowy vines; the model added glazing details and a steeper wooded skyline.
+  width: 1600
+  height: 900
+
+- id: mdl-dwg-pavilion-plan
+  title: Pavilion level plan
+  kind: image
+  file: media/maison-du-lac/mdl-dwg-pavilion-plan.jpg
+  thumb: media/maison-du-lac/mdl-dwg-pavilion-plan-thumb.jpg
+  original: ~/Downloads/maison-du-lac/03_Drawings/MDL_DWG_PLAN-L0_v01.png
+  date: 2026-09-23
+  tools: []
+  caption: Plotted by script from the design data at 1:200, never from an image model, with the 150 degree bearing to Mont Blanc.
+  width: 1600
+  height: 1132
+
+- id: mdl-dwg-section-aa
+  title: Section A-A through the living room
+  kind: image
+  file: media/maison-du-lac/mdl-dwg-section-aa.jpg
+  thumb: media/maison-du-lac/mdl-dwg-section-aa-thumb.jpg
+  original: ~/Downloads/maison-du-lac/03_Drawings/MDL_DWG_SECTION-AA_v01.png
+  date: 2026-09-23
+  tools: []
+  caption: The same cut as the S13 render, with the midsummer and midwinter noon sun angles drawn through the overhang.
+  width: 1600
+  height: 1132
+
+- id: mdl-room-sky-court
+  title: Principal bedroom onto the sky court
+  kind: image
+  file: media/maison-du-lac/mdl-room-sky-court.jpg
+  thumb: media/maison-du-lac/mdl-room-sky-court-thumb.jpg
+  original: ~/Downloads/maison-du-lac/09_Website/img/rooms/sky-court-v01.webp
+  date: 2026-12-15
+  tools: [codex]
+  model: Codex built-in image generation
+  caption: One of the concept images made so every space on the website plans opens to a picture; finishes are indicative.
+  width: 1448
+  height: 1086
+
+- id: mdl-pavilion-living-v01
+  title: Pavilion 360 degree view, living room, first version
+  kind: image
+  file: media/maison-du-lac/mdl-pavilion-living-v01.jpg
+  thumb: media/maison-du-lac/mdl-pavilion-living-v01-thumb.jpg
+  original: ~/Downloads/maison-du-lac/11_Local_Walkthrough/preview/room-1-1440.jpg
+  date: 2026-12-15
+  tools: [blender]
+  model: Blender Cycles
+  caption: Screenshot of the offline viewer, with a separate reading chair, a floor lamp and a large corner planter.
+  width: 1440
+  height: 900
+
+- id: mdl-pavilion-living-v02
+  title: Pavilion 360 degree view, living room, revision 02
+  kind: image
+  file: media/maison-du-lac/mdl-pavilion-living-v02.jpg
+  thumb: media/maison-du-lac/mdl-pavilion-living-v02-thumb.jpg
+  original: ~/Downloads/maison-du-lac/11_Local_Walkthrough_v02/preview/room-1-1440.jpg
+  date: 2026-12-15
+  tools: [blender]
+  model: Blender Cycles
+  caption: The sofa and oak table now follow the S05, S06 and S12 renders, and the chair, lamp and planter are gone.
+  width: 1440
+  height: 900
+
+- id: mdl-pavilion-film-viewer
+  title: The narrated pavilion film with a tracking floor plan
+  kind: image
+  file: media/maison-du-lac/mdl-pavilion-film-viewer.jpg
+  thumb: media/maison-du-lac/mdl-pavilion-film-viewer-thumb.jpg
+  original: ~/Downloads/maison-du-lac/11_Local_Walkthrough_v02/preview/video-1440.jpg
+  date: 2026-12-15
+  tools: [blender]
+  model: Blender Cycles
+  caption: Screenshot of the viewer used on the website, with chapters, captions and a plan marker that follows the camera.
+  width: 1440
+  height: 900
+
+- id: mdl-walk-living-dusk
+  title: Walk the house, the living room at dusk
+  kind: image
+  file: media/maison-du-lac/mdl-walk-living-dusk.jpg
+  thumb: media/maison-du-lac/mdl-walk-living-dusk-thumb.jpg
+  original: ~/Downloads/maison-du-lac/13_House_Walkthrough/Living room.jpg
+  date: 2026-12-17
+  tools: [blender, threejs]
+  caption: A still from the real-time two-level house, built from the Blender scene with baked light and a dusk switch.
+  width: 1600
+  height: 900
+  featured: true
+
+- id: mdl-noon-june
+  title: The living room at midsummer noon
+  kind: image
+  file: media/maison-du-lac/mdl-noon-june.jpg
+  thumb: media/maison-du-lac/mdl-noon-june-thumb.jpg
+  original: ~/Downloads/maison-du-lac/09_Website/img/noon/sun-0.webp
+  date: 2026-12-17
+  tools: [threejs, playwright]
+  caption: With the sun at 67 degrees, the 3 m roof overhang keeps the glass in shade at noon.
+  width: 1344
+  height: 756
+
+- id: mdl-noon-december
+  title: The living room at midwinter noon
+  kind: image
+  file: media/maison-du-lac/mdl-noon-december.jpg
+  thumb: media/maison-du-lac/mdl-noon-december-thumb.jpg
+  original: ~/Downloads/maison-du-lac/09_Website/img/noon/sun-16.webp
+  date: 2026-12-17
+  tools: [threejs, playwright]
+  caption: Same camera with the sun at 20 degrees; the low sun passes under the overhang and reaches into the room.
+  width: 1344
+  height: 756
+
+- id: mdl-drone-kling-still
+  title: Aerial sweep, Kling 4.5 Preview, last second
+  kind: image
+  file: media/maison-du-lac/mdl-drone-kling-still.jpg
+  thumb: media/maison-du-lac/mdl-drone-kling-still-thumb.jpg
+  original: ~/Downloads/maison-du-lac/06_Film/drone_sweep_v01/MDL_S03_Kling_silent.mp4
+  date: 2026-12-17
+  tools: [higgsfield, kling]
+  model: Kling 4.5 Preview
+  caption: Still at 6.5 seconds. The camera has climbed and pulled back as asked, leaving the roof, pool and vines easy to read.
+  width: 1600
+  height: 900
+
+- id: mdl-drone-seedance-still
+  title: Aerial sweep, Seedance 2.5, last second
+  kind: image
+  file: media/maison-du-lac/mdl-drone-seedance-still.jpg
+  thumb: media/maison-du-lac/mdl-drone-seedance-still-thumb.jpg
+  original: ~/Downloads/maison-du-lac/06_Film/drone_sweep_v01/MDL_S03_Seedance_2.5.mp4
+  date: 2026-12-17
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: Still at 6.5 seconds from the same prompt and start frame. The view has flattened and the roof is harder to read.
+  width: 1600
+  height: 900
+
+- id: mdl-film-above-the-vines
+  title: Above the vines, the opening 24 seconds
+  kind: video
+  file: media/maison-du-lac/mdl-film-above-the-vines.mp4
+  thumb: media/maison-du-lac/mdl-film-above-the-vines-poster.jpg
+  original: ~/Downloads/maison-du-lac/06_Film/social_sweep_v02/Maison_du_Lac_Widescreen_v02.mp4
+  date: 2026-12-17
+  tools: [higgsfield, kling, ffmpeg, real-esrgan]
+  model: Seedance 2.5, Kling 4.5 Preview and Muse Video 2.0
+  caption: From inside the vine rows up to the house, over the roof, down into the sky court and through the living room.
+  width: 1280
+  height: 720
+  duration: 24.0
+  featured: true
+
+- id: mdl-film-walkthrough-test
+  title: "Walkthrough film: The bearing and The Test"
+  kind: video
+  file: media/maison-du-lac/mdl-film-walkthrough-test.mp4
+  thumb: media/maison-du-lac/mdl-film-walkthrough-test-poster.jpg
+  original: ~/Downloads/maison-du-lac/06_Film/MDL_FILM_walkthrough_v01.mp4
+  date: 2026-09-24
+  tools: [higgsfield, elevenlabs, hyperframes, ffmpeg]
+  model: Seedance 2.5 clips, ElevenLabs voice Vera
+  caption: The closing 25 seconds of the narrated walkthrough, ending on the view the house was designed around.
+  width: 1280
+  height: 720
+  duration: 25.0
+  featured: true
+
+- id: mdl-film-dusk
+  title: A day at the house, sunset to dusk
+  kind: video
+  file: media/maison-du-lac/mdl-film-dusk.mp4
+  thumb: media/maison-du-lac/mdl-film-dusk-poster.jpg
+  original: ~/Downloads/maison-du-lac/06_Film/MDL_FILM_dusk_v01.mp4
+  date: 2026-09-24
+  tools: [higgsfield, hyperframes, ffmpeg]
+  model: Seedance 2.5 clips
+  caption: The second half of the dusk film, on ambience alone, from dining at sunset to the living room after dark.
+  width: 1280
+  height: 720
+  duration: 24.0
+
+- id: mdl-film-hero-loop
+  title: Website hero loop
+  kind: video
+  file: media/maison-du-lac/mdl-film-hero-loop.mp4
+  thumb: media/maison-du-lac/mdl-film-hero-loop-poster.jpg
+  original: ~/Downloads/maison-du-lac/06_Film/MDL_FILM_hero-loop_v01.mp4
+  date: 2026-09-24
+  tools: [higgsfield, hyperframes, ffmpeg]
+  model: Seedance 2.5 clips
+  caption: A silent 17.5-second loop built from the pool, living room and blue-hour exterior clips that opens the website.
+  width: 1280
+  height: 720
+  duration: 17.5
+
+- id: mdl-drone-four-way
+  title: One aerial prompt, four video models
+  kind: video
+  file: media/maison-du-lac/mdl-drone-four-way.mp4
+  thumb: media/maison-du-lac/mdl-drone-four-way-poster.jpg
+  original: ~/Downloads/maison-du-lac/06_Film/drone_sweep_v01/MDL_Drone_Comparison_4way.mp4
+  date: 2026-12-17
+  tools: [higgsfield, kling]
+  model: Muse Video 2.0, Seedance 2.5, Happy Wan, Kling 4.5 Preview
+  caption: All four takes play in sync from the same render and prompt; Kling scored 9.4, Muse 8.5, Happy Wan 7.9, Seedance 7.6.
+  width: 1280
+  height: 792
+  duration: 7.0
+  featured: true
+
+- id: mdl-pavilion-film
+  title: A walk through the pavilion, opening
+  kind: video
+  file: media/maison-du-lac/mdl-pavilion-film.mp4
+  thumb: media/maison-du-lac/mdl-pavilion-film-poster.jpg
+  original: ~/Downloads/maison-du-lac/11_Local_Walkthrough_v02/film/Maison du Lac.mp4
+  date: 2026-12-15
+  tools: [blender, elevenlabs, ffmpeg]
+  model: Blender Cycles, with the existing narration takes
+  caption: The first 20 seconds of the portrait film rendered in Blender, from the entrance hall into the living room and kitchen.
+  width: 720
+  height: 1280
+  duration: 20.0
+
+- id: mdl-walk-house-preview
+  title: Walk the house, preview
+  kind: video
+  file: media/maison-du-lac/mdl-walk-house-preview.mp4
+  thumb: media/maison-du-lac/mdl-walk-house-preview-poster.jpg
+  original: ~/Downloads/maison-du-lac/13_House_Walkthrough/Preview.mp4
+  date: 2026-12-17
+  tools: [blender, threejs]
+  caption: A silent recording of the real-time model, from the overview into the living room, bedroom, bath, stair and cellar.
+  width: 1280
+  height: 720
+  duration: 20.0

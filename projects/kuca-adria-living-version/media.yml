@@ -1,0 +1,364 @@
+- id: kalv-air-sw-d08
+  title: The original house from the air
+  kind: image
+  file: media/kuca-adria-living-version/kalv-air-sw-d08.jpg
+  thumb: media/kuca-adria-living-version/kalv-air-sw-d08-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_AIR-SW_v07.png
+  date: 2026-12-09
+  tools: [chatgpt]
+  model: Codex image tool (ChatGPT subscription)
+  caption: The original 556.4 m² house (bible d08), with the principal bedroom projecting 4.8 m beyond the plinth and a family room hollowed into the lower floor.
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-air-sw-d09
+  title: The Living Version from the air
+  kind: image
+  file: media/kuca-adria-living-version/kalv-air-sw-d09.jpg
+  thumb: media/kuca-adria-living-version/kalv-air-sw-d09-thumb.jpg
+  original: ~/Downloads/kuca-adria-living-version/04_Renders/KA_LV_v01/KA_RND_AIR-SW_v01.png
+  date: 2026-12-14
+  tools: [chatgpt]
+  model: ChatGPT Images through the Codex CLI (subscription)
+  caption: The same camera on the 446.9 m² Living Version (bible d09), made from its clay pass, with the pavilion now ending where the plinth ends.
+  width: 1600
+  height: 900
+  featured: true
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-clay-air-sw-d08
+  title: Clay model of the original house
+  kind: image
+  file: media/kuca-adria-living-version/kalv-clay-air-sw-d08.jpg
+  thumb: media/kuca-adria-living-version/kalv-clay-air-sw-d08-thumb.jpg
+  original: ~/Downloads/kuca-adria/02_Model/passes/KA_PASS_AIR-SW_clay_v06.png
+  date: 2026-12-09
+  tools: [blender]
+  caption: The d08 Blender model rendered as a clay pass, the geometry every picture of the original house was made from.
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-clay-air-sw-d09
+  title: Clay model of the Living Version
+  kind: image
+  file: media/kuca-adria-living-version/kalv-clay-air-sw-d09.jpg
+  thumb: media/kuca-adria-living-version/kalv-clay-air-sw-d09-thumb.jpg
+  original: ~/Downloads/kuca-adria-living-version/02_Model/passes/KA_PASS_AIR-SW_clay_v07.png
+  date: 2026-12-14
+  tools: [blender]
+  caption: The d09 model from the identical camera, shown to Gray at Gate A before any picture of the smaller house was made.
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-pool-house-d08
+  title: The original house from the pool
+  kind: image
+  file: media/kuca-adria-living-version/kalv-pool-house-d08.jpg
+  thumb: media/kuca-adria-living-version/kalv-pool-house-d08-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_EXT-POOL-HOUSE_v06.png
+  date: 2026-12-09
+  tools: [chatgpt]
+  model: Codex image tool (ChatGPT subscription)
+  caption: In the original, a glazed family room with sofas filled the left of the lower floor.
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-pool-house-d09
+  title: The Living Version from the pool
+  kind: image
+  file: media/kuca-adria-living-version/kalv-pool-house-d09.jpg
+  thumb: media/kuca-adria-living-version/kalv-pool-house-d09-thumb.jpg
+  original: ~/Downloads/kuca-adria-living-version/04_Renders/KA_LV_v01/KA_RND_EXT-POOL-HOUSE_v01.png
+  date: 2026-12-14
+  tools: [chatgpt]
+  model: ChatGPT Images through the Codex CLI (subscription)
+  caption: The family room is gone; a wellness studio opens to the terrace and the new outdoor shower stands on the laundry wall beside the loggia.
+  width: 1600
+  height: 900
+  featured: true
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-bedroom-view-d08
+  title: The original principal bedroom
+  kind: image
+  file: media/kuca-adria-living-version/kalv-bedroom-view-d08.jpg
+  thumb: media/kuca-adria-living-version/kalv-bedroom-view-d08-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_L0-PRINCIPAL-BED-VIEW_v03.png
+  date: 2026-12-09
+  tools: [chatgpt]
+  model: Codex image tool (ChatGPT subscription)
+  caption: The original bedroom sat in the cantilever, glazed on two sides beyond the plinth.
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-bedroom-view-d09
+  title: The Living Version principal bedroom
+  kind: image
+  file: media/kuca-adria-living-version/kalv-bedroom-view-d09.jpg
+  thumb: media/kuca-adria-living-version/kalv-bedroom-view-d09-thumb.jpg
+  original: ~/Downloads/kuca-adria-living-version/04_Renders/KA_LV_v01/KA_RND_L0-PRINCIPAL-BED-VIEW_v01.png
+  date: 2026-12-14
+  tools: [chatgpt]
+  model: ChatGPT Images through the Codex CLI (subscription)
+  caption: The bedroom now stands wholly over the plinth, with a private deck in front of it facing the sea.
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-wellness-d08
+  title: The original wellness room
+  kind: image
+  file: media/kuca-adria-living-version/kalv-wellness-d08.jpg
+  thumb: media/kuca-adria-living-version/kalv-wellness-d08-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_L1-WELLNESS_v03.png
+  date: 2026-12-09
+  tools: [chatgpt]
+  model: Codex image tool (ChatGPT subscription)
+  caption: The original wellness room held a wooden rower and a low upholstered bench, with a shower room of its own next door.
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-wellness-d09
+  title: The wellness studio with its sauna
+  kind: image
+  file: media/kuca-adria-living-version/kalv-wellness-d09.jpg
+  thumb: media/kuca-adria-living-version/kalv-wellness-d09-thumb.jpg
+  original: ~/Downloads/kuca-adria-living-version/04_Renders/KA_LV_v01/KA_RND_L1-WELLNESS_v01.png
+  date: 2026-12-14
+  tools: [chatgpt]
+  model: ChatGPT Images through the Codex CLI (subscription)
+  caption: A smaller studio keeps the rower and adds a two-person oak sauna; the shower room went, replaced by the outdoor shower.
+  width: 1600
+  height: 900
+  featured: true
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-konoba-d08
+  title: The original konoba as a wine cellar
+  kind: image
+  file: media/kuca-adria-living-version/kalv-konoba-d08.jpg
+  thumb: media/kuca-adria-living-version/kalv-konoba-d08-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_L1-KONOBA_v02.png
+  date: 2026-12-08
+  tools: [chatgpt]
+  model: Codex image tool (ChatGPT subscription)
+  caption: In the original, the konoba was a wine cellar lined with oak racks around a small table.
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-konoba-d09
+  title: The konoba as an olive-oil store
+  kind: image
+  file: media/kuca-adria-living-version/kalv-konoba-d09.jpg
+  thumb: media/kuca-adria-living-version/kalv-konoba-d09-thumb.jpg
+  original: ~/Downloads/kuca-adria-living-version/04_Renders/KA_LV_v01/KA_RND_L1-KONOBA_v01.png
+  date: 2026-12-14
+  tools: [chatgpt]
+  model: ChatGPT Images through the Codex CLI (subscription)
+  caption: The Living Version konoba is a small room off the lower hall for olive oil, with a stone counter and closed oak storage under the stair.
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-walk-textured-still
+  title: The first walking film, dining at the glass
+  kind: image
+  file: media/kuca-adria-living-version/kalv-walk-textured-still.jpg
+  thumb: media/kuca-adria-living-version/kalv-walk-textured-still-thumb.jpg
+  original: "~/Downloads/kuca-adria-living-version/06_Film/KA_LV_Walk_v01/KA_FILM_walk_v02.mp4 (frame 900, 30.0 s)"
+  date: 2026-12-14
+  tools: [blender, ffmpeg]
+  caption: A frame of the first 66-second walk, ray-traced on the Mac from the d09 model with procedural oak, stone and water.
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-walk-white-model-still
+  title: The white-model walking film, the same frame
+  kind: image
+  file: media/kuca-adria-living-version/kalv-walk-white-model-still.jpg
+  thumb: media/kuca-adria-living-version/kalv-walk-white-model-still-thumb.jpg
+  original: "~/Downloads/kuca-adria-living-version/06_Film/KA_LV_Walk_v02/KA_FILM_walk_v03.mp4 (frame 900, 30.0 s)"
+  date: 2026-12-14
+  tools: [blender, ffmpeg]
+  model: Claude Opus 5.5 (render set-up)
+  caption: The same frame of the re-rendered walk, every built surface one matte off-white, so it reads as a model study rather than a photograph.
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-outdoor-shower
+  title: The new outdoor shower
+  kind: image
+  file: media/kuca-adria-living-version/kalv-outdoor-shower.jpg
+  thumb: media/kuca-adria-living-version/kalv-outdoor-shower-thumb.jpg
+  original: ~/Downloads/kuca-adria-living-version/04_Renders/KA_LV_v01/KA_RND_EXT-SHOWER_v01.png
+  date: 2026-12-14
+  tools: [chatgpt]
+  model: ChatGPT Images through the Codex CLI (subscription)
+  caption: A new view for a new feature, the outdoor shower on the pool terrace, asked for in the client's feedback.
+  width: 1600
+  height: 900
+  featured: true
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-outdoor-shower-line
+  title: The outdoor shower as a line drawing
+  kind: image
+  file: media/kuca-adria-living-version/kalv-outdoor-shower-line.jpg
+  thumb: media/kuca-adria-living-version/kalv-outdoor-shower-line-thumb.jpg
+  original: ~/Downloads/kuca-adria-living-version/04_Renders/KA_LV_reveal_v01/KA_RVL_EXT-SHOWER_drawing_v01.png
+  date: 2026-12-14
+  tools: [blender]
+  caption: The line layer for the same view, from the d09 model's line pass, as shown on the site's Drawing, Model, Picture switch.
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-study
+  title: The 2.4 m study
+  kind: image
+  file: media/kuca-adria-living-version/kalv-study.jpg
+  thumb: media/kuca-adria-living-version/kalv-study-thumb.jpg
+  original: ~/Downloads/kuca-adria-living-version/04_Renders/KA_LV_v01/KA_RND_L0-STUDY_v01.png
+  date: 2026-12-14
+  tools: [chatgpt]
+  model: ChatGPT Images through the Codex CLI (subscription)
+  caption: The tightest room in the smaller house, about 2.25 m clear, holds one 1.40 m desk facing the sea.
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-terrace
+  title: The principal terrace
+  kind: image
+  file: media/kuca-adria-living-version/kalv-terrace.jpg
+  thumb: media/kuca-adria-living-version/kalv-terrace-thumb.jpg
+  original: ~/Downloads/kuca-adria-living-version/04_Renders/KA_LV_v01/KA_RND_EXT-TERRACE_v01.png
+  date: 2026-12-14
+  tools: [chatgpt, nano-banana, antigravity]
+  model: ChatGPT Images, then a Nano Banana 3 edit through Antigravity
+  caption: The one view that needed a second tool, a Nano Banana 3 edit of the distant ground; the far coastline is illustrative, not surveyed.
+  width: 1344
+  height: 756
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-plan-pavilion
+  title: Measured plan of the pavilion level
+  kind: image
+  file: media/kuca-adria-living-version/kalv-plan-pavilion.jpg
+  thumb: media/kuca-adria-living-version/kalv-plan-pavilion-thumb.jpg
+  original: ~/Downloads/kuca-adria-living-version/03_Drawings/KA_DWG_PLAN-L0_labelled_public_v09.png
+  date: 2026-12-14
+  tools: [claude-code]
+  caption: The public d09 sheet, drawn by script from the bible with oak and limestone fills, a 25.8 m pavilion and 446.9 m² over both levels and the garage.
+  width: 1600
+  height: 1132
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-tour-lower-floor
+  title: Narrated tour, the lower floor
+  kind: video
+  file: media/kuca-adria-living-version/kalv-tour-lower-floor.mp4
+  thumb: media/kuca-adria-living-version/kalv-tour-lower-floor-poster.jpg
+  original: ~/Downloads/kuca-adria-living-version/06_Film/KA_LV_Tour_v01/issue02/tour.mp4
+  date: 2026-12-14
+  tools: [chatgpt, higgsfield, elevenlabs, ffmpeg]
+  model: ElevenLabs v4 (Oliver); Happy Wan image-to-video
+  caption: 23 seconds of the 118-second narrated tour, from the plinth plan through the guest bedroom and sauna to the outdoor shower.
+  width: 1280
+  height: 720
+  duration: 23.0
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-walk-white-model
+  title: Walking film as a white model
+  kind: video
+  file: media/kuca-adria-living-version/kalv-walk-white-model.mp4
+  thumb: media/kuca-adria-living-version/kalv-walk-white-model-poster.jpg
+  original: ~/Downloads/kuca-adria-living-version/06_Film/KA_LV_Walk_v02/KA_FILM_walk_v03.mp4
+  date: 2026-12-14
+  tools: [blender, ffmpeg]
+  model: Claude Opus 5.5 (render set-up)
+  caption: The first 20 seconds of the eye-level walk from the hall through the living room, rendered on the Mac from the d09 model with no generation credits.
+  width: 1280
+  height: 720
+  duration: 20.0
+  featured: true
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-making-of
+  title: The Making of Kuća Adria, clay to picture
+  kind: video
+  file: media/kuca-adria-living-version/kalv-making-of.mp4
+  thumb: media/kuca-adria-living-version/kalv-making-of-poster.jpg
+  original: ~/Downloads/kuca-adria-living-version/06_Film/KA_Cinema_v02/issue01/masters/KA_FILM_making_v02.mp4
+  date: 2026-12-14
+  tools: [blender, chatgpt, ffmpeg]
+  caption: 22 seconds of the companion film where line and clay passes wipe together and dissolve into the approved picture of the same view.
+  width: 1280
+  height: 720
+  duration: 22.0
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-journey-home
+  title: The Journey Home, opening
+  kind: video
+  file: media/kuca-adria-living-version/kalv-journey-home.mp4
+  thumb: media/kuca-adria-living-version/kalv-journey-home-poster.jpg
+  original: ~/Downloads/kuca-adria-living-version/06_Film/KA_Cinema_v02/issue01/masters/KA_FILM_journey_v03.mp4
+  date: 2026-12-14
+  tools: [chatgpt, higgsfield, ffmpeg]
+  model: Happy Wan image-to-video (alibaba/happy-wan)
+  caption: The first 20 seconds of the 90-second feature, re-cut for d09 with the original score, so no frame of the longer house remains.
+  width: 1280
+  height: 720
+  duration: 20.0
+  featured: true
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: kalv-motion-pool-dusk
+  title: The pool front at dusk, moving
+  kind: video
+  file: media/kuca-adria-living-version/kalv-motion-pool-dusk.mp4
+  thumb: media/kuca-adria-living-version/kalv-motion-pool-dusk-poster.jpg
+  original: ~/Downloads/kuca-adria-living-version/06_Film/KA_LV_rushes_v01/EXT-POOL-HOUSE-DUSK-1080p.mp4
+  date: 2026-12-14
+  tools: [higgsfield, chatgpt]
+  model: Happy Wan image-to-video (alibaba/happy-wan), 1080p
+  caption: A 10-second Happy Wan clip from the approved dusk picture, a slow push with only the water moving, US$2.00 at 1080p after a US$0.50 draft.
+  width: 1280
+  height: 720
+  duration: 10.0
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."

@@ -1,0 +1,381 @@
+- id: ct-teaser
+  title: Teaser of the 44 second film
+  kind: video
+  file: media/chippy-and-tinker/ct-teaser.mp4
+  thumb: media/chippy-and-tinker/ct-teaser-poster.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/original-folder/Chippy-and-Tinker-Home-for-Christmas.mp4
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: From the star lighting up to the end of the dance, stopping before the spoken goodbye.
+  width: 1280
+  height: 558
+  duration: 24.8
+  featured: true
+
+- id: ct-village-take
+  title: The village and the star
+  kind: video
+  file: media/chippy-and-tinker/ct-village-take.mp4
+  thumb: media/chippy-and-tinker/ct-village-take-poster.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/takes/hf_20261214_134452_cb7725a8-6d96-4003-ac00-c7b9321ff609.mp4
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: The 15 second village take the whole film grew from, ending as the star lights on a musical accent.
+  width: 1280
+  height: 558
+  duration: 15.0
+
+- id: ct-village-square
+  title: The village square, a still from the village take
+  kind: image
+  file: media/chippy-and-tinker/ct-village-square.jpg
+  thumb: media/chippy-and-tinker/ct-village-square-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/original-folder/Home-for-Christmas/Square.jpg
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: Taken at 8.75 seconds into the village take and used as the place reference for the friends.
+  width: 992
+  height: 432
+
+- id: ct-message-all
+  title: The message to all the children
+  kind: video
+  file: media/chippy-and-tinker/ct-message-all.mp4
+  thumb: media/chippy-and-tinker/ct-message-all-poster.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/takes/hf_20261214_134113_f47581cf-2c13-433d-b11b-2f2884916881.mp4
+  date: 2026-12-14
+  tools: [higgsfield]
+  caption: An elf on the mantelpiece speaks for Santa; one of three messages that later opened the complete edition.
+  width: 1280
+  height: 558
+  duration: 15.0
+
+- id: ct-doll-chippy
+  title: Chippy, the real doll
+  kind: image
+  file: media/chippy-and-tinker/ct-doll-chippy.jpg
+  thumb: media/chippy-and-tinker/ct-doll-chippy-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/references/chippy-reference.jpg
+  date: 2026-12-14
+  tools: []
+  caption: Gray's phone photo of the doll, image 1 in every prompt, with a note to ignore the bathroom.
+  width: 1200
+  height: 1600
+  featured: true
+
+- id: ct-doll-tinker
+  title: Tinker, the real doll
+  kind: image
+  file: media/chippy-and-tinker/ct-doll-tinker.jpg
+  thumb: media/chippy-and-tinker/ct-doll-tinker-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/references/tinker-reference.jpg
+  date: 2026-12-14
+  tools: []
+  caption: The second doll photo, always image 2, so the model never had to guess which elf was which.
+  width: 1200
+  height: 1600
+
+- id: ct-chippy-ai-crop
+  title: Chippy as he appears in the film
+  kind: image
+  file: media/chippy-and-tinker/ct-chippy-ai-crop.jpg
+  thumb: media/chippy-and-tinker/ct-chippy-ai-crop-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/complete-film/assets/film.mp4, frame 1012, cropped
+  date: 2026-12-14
+  tools: [higgsfield, real-esrgan]
+  model: Seedance 2.5
+  caption: A crop from the goodbye in the enlarged copy of the film, for comparison with the doll photo.
+  width: 628
+  height: 836
+
+- id: ct-flight-end
+  title: Flight reference
+  kind: image
+  file: media/chippy-and-tinker/ct-flight-end.jpg
+  thumb: media/chippy-and-tinker/ct-flight-end-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/original-folder/Flight-End.png
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: An intermediate frame from the flight home, kept as a reference while the opening was built.
+  width: 992
+  height: 432
+
+- id: ct-landing-ref
+  title: Landing reference
+  kind: image
+  file: media/chippy-and-tinker/ct-landing-ref.jpg
+  thumb: media/chippy-and-tinker/ct-landing-ref-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/original-folder/Landing.png
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: The last frame of the friends shot, a clear patch of snow, used as image 3 for the landing.
+  width: 992
+  height: 432
+
+- id: ct-landing-shot
+  title: The landing, last frame
+  kind: image
+  file: media/chippy-and-tinker/ct-landing-shot.jpg
+  thumb: media/chippy-and-tinker/ct-landing-shot-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/takes/hf_20261214_170600_39d11940-f57f-480c-8c5b-4d38a7e9395f.mp4, frame 120
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: Chippy on his bottom in the snow and Tinker giving him a hand up.
+  width: 992
+  height: 432
+
+- id: ct-landing-take
+  title: The landing
+  kind: video
+  file: media/chippy-and-tinker/ct-landing-take.mp4
+  thumb: media/chippy-and-tinker/ct-landing-take-poster.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/takes/hf_20261214_170600_39d11940-f57f-480c-8c5b-4d38a7e9395f.mp4
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: Tinker lands lightly and Chippy comes down a beat late, the joke the whole film is timed around.
+  width: 1280
+  height: 558
+  duration: 5.0
+
+- id: ct-reunion-ref
+  title: Reunion reference
+  kind: image
+  file: media/chippy-and-tinker/ct-reunion-ref.jpg
+  thumb: media/chippy-and-tinker/ct-reunion-ref-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/original-folder/Reunion.png
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: The frame handed on from the landing to the reunion shot, with Tinker still in plain red.
+  width: 992
+  height: 432
+
+- id: ct-gift-ref
+  title: Gift reference
+  kind: image
+  file: media/chippy-and-tinker/ct-gift-ref.jpg
+  thumb: media/chippy-and-tinker/ct-gift-ref-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/original-folder/Snowflake-Gift.png
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: The reference for the gift shot, where a friend hands Tinker her snowflake skirt.
+  width: 992
+  height: 432
+
+- id: ct-twirl-ref
+  title: Twirl reference
+  kind: image
+  file: media/chippy-and-tinker/ct-twirl-ref.jpg
+  thumb: media/chippy-and-tinker/ct-twirl-ref-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/original-folder/Twirl.png
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: Tinker in her new skirt at the end of the gift shot, the picture the dance starts from.
+  width: 992
+  height: 432
+
+- id: ct-farewell-v1
+  title: Farewell reference, first version
+  kind: image
+  file: media/chippy-and-tinker/ct-farewell-v1.jpg
+  thumb: media/chippy-and-tinker/ct-farewell-v1-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/original-folder/Farewell.png
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: The end of the first dance, kept for comparison after Chippy came out shorter.
+  width: 992
+  height: 432
+
+- id: ct-farewell-v2
+  title: Farewell reference, second version
+  kind: image
+  file: media/chippy-and-tinker/ct-farewell-v2.jpg
+  thumb: media/chippy-and-tinker/ct-farewell-v2-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/original-folder/Farewell-v2.png
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: The intermediate reference from the redone dance, before the skirt problem was fixed.
+  width: 992
+  height: 432
+
+- id: ct-farewell-v3
+  title: Farewell reference, version 3
+  kind: image
+  file: media/chippy-and-tinker/ct-farewell-v3.jpg
+  thumb: media/chippy-and-tinker/ct-farewell-v3-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/original-folder/Farewell-v3.png
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: Exactly the last frame of the corrected dance and the best single reference for both elves.
+  width: 992
+  height: 432
+  featured: true
+
+- id: ct-height-ref
+  title: Height check
+  kind: image
+  file: media/chippy-and-tinker/ct-height-ref.jpg
+  thumb: media/chippy-and-tinker/ct-height-ref-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/original-folder/Chippy-Tinker-Height.png
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: The two elves side by side, made to check height and proportions once Chippy started shrinking.
+  width: 410
+  height: 432
+
+- id: ct-dance-skirt-vanish
+  title: The dance where the skirt vanished
+  kind: video
+  file: media/chippy-and-tinker/ct-dance-skirt-vanish.mp4
+  thumb: media/chippy-and-tinker/ct-dance-skirt-vanish-poster.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/takes/hf_20261214_175339_eb951d98-2d48-43e5-a7f2-4ba159519036.mp4
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: The redone dance fixed Chippy's height, then lost Tinker's skirt halfway through the spin.
+  width: 1280
+  height: 558
+  duration: 6.0
+
+- id: ct-dance-skirt-lost
+  title: Skirt gone, frame 108
+  kind: image
+  file: media/chippy-and-tinker/ct-dance-skirt-lost.jpg
+  thumb: media/chippy-and-tinker/ct-dance-skirt-lost-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/takes/hf_20261214_175339_eb951d98-2d48-43e5-a7f2-4ba159519036.mp4, frame 108
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: The same kick as the kept take, with Tinker back in plain red.
+  width: 992
+  height: 432
+
+- id: ct-dance-corrected
+  title: The corrected dance
+  kind: video
+  file: media/chippy-and-tinker/ct-dance-corrected.mp4
+  thumb: media/chippy-and-tinker/ct-dance-corrected-poster.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/takes/hf_20261214_175529_43abdc1a-9408-4323-90c8-43f868ff41d8.mp4
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: The take in the film, logged at the time as a further ending test, with the skirt on throughout.
+  width: 1280
+  height: 558
+  duration: 6.0
+  featured: true
+
+- id: ct-dance-skirt-kept
+  title: Skirt kept, frame 108
+  kind: image
+  file: media/chippy-and-tinker/ct-dance-skirt-kept.jpg
+  thumb: media/chippy-and-tinker/ct-dance-skirt-kept-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/takes/hf_20261214_175529_43abdc1a-9408-4323-90c8-43f868ff41d8.mp4, frame 108
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: The kick a beat late, with the snowflake skirt still in place.
+  width: 992
+  height: 432
+
+- id: ct-goodbye-first
+  title: First goodbye, frame 100
+  kind: image
+  file: media/chippy-and-tinker/ct-goodbye-first.jpg
+  thumb: media/chippy-and-tinker/ct-goodbye-first-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/takes/hf_20261214_173855_bf53570e-5cb0-4f17-8707-a9d5e225fd07.mp4, frame 100
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: The first goodbye, made from the first dance, with Chippy on the right too short.
+  width: 992
+  height: 432
+
+- id: ct-goodbye-final
+  title: Final goodbye, frame 100
+  kind: image
+  file: media/chippy-and-tinker/ct-goodbye-final.jpg
+  thumb: media/chippy-and-tinker/ct-goodbye-final-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/takes/hf_20261214_180306_f3f75ebf-bda2-4aa8-9ec3-3fb236b0ca9d.mp4, frame 100
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5
+  caption: The goodbye in the film, made from version 3 of the farewell reference, with the two elves level.
+  width: 992
+  height: 432
+
+- id: ct-faces-plain
+  title: Goodbye faces, plain enlargement
+  kind: image
+  file: media/chippy-and-tinker/ct-faces-plain.jpg
+  thumb: media/chippy-and-tinker/ct-faces-plain-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/takes/hf_20261214_180306_f3f75ebf-bda2-4aa8-9ec3-3fb236b0ca9d.mp4, frame 100, cropped and enlarged with Lanczos
+  date: 2026-12-14
+  tools: [higgsfield, ffmpeg]
+  model: Seedance 2.5
+  caption: The 992 x 432 draft take cropped to the faces and enlarged plainly, for comparison.
+  width: 1161
+  height: 640
+
+- id: ct-faces-enlarged
+  title: Goodbye faces, the enlarged copy
+  kind: image
+  file: media/chippy-and-tinker/ct-faces-enlarged.jpg
+  thumb: media/chippy-and-tinker/ct-faces-enlarged-thumb.jpg
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/complete-film/assets/film.mp4, frame 1012, cropped
+  date: 2026-12-14
+  tools: [real-esrgan]
+  caption: The same frame from the 1920 x 836 copy used in the complete edition, Real-ESRGAN mixed two to one with a plain enlargement.
+  width: 1161
+  height: 640
+
+- id: ct-title-sequence
+  title: Opening titles of the complete edition
+  kind: video
+  file: media/chippy-and-tinker/ct-title-sequence.mp4
+  thumb: media/chippy-and-tinker/ct-title-sequence-poster.jpg
+  original: ~/Downloads/film-studio/exports/chippy-and-tinker/Chippy-and-Tinker-Home-for-Christmas-complete.mp4
+  date: 2026-12-14
+  tools: [hyperframes, codex]
+  caption: The gold title lands with the celesta, then melts through fairy lights into the living room.
+  width: 1280
+  height: 720
+  duration: 7.8
+  featured: true
+
+- id: ct-title-card
+  title: Title card
+  kind: image
+  file: media/chippy-and-tinker/ct-title-card.jpg
+  thumb: media/chippy-and-tinker/ct-title-card-thumb.jpg
+  original: ~/Downloads/film-studio/exports/chippy-and-tinker/Chippy-and-Tinker-Home-for-Christmas-complete.mp4, frame 240
+  date: 2026-12-14
+  tools: [hyperframes, codex]
+  caption: The title the brief said people would remember, set in gold meant to look like metal in warm light.
+  width: 1600
+  height: 900
+
+- id: ct-cast-card
+  title: Cast card with a live oval
+  kind: image
+  file: media/chippy-and-tinker/ct-cast-card.jpg
+  thumb: media/chippy-and-tinker/ct-cast-card-thumb.jpg
+  original: ~/Downloads/film-studio/exports/chippy-and-tinker/Chippy-and-Tinker-Home-for-Christmas-complete.mp4, frame 2620
+  date: 2026-12-14
+  tools: [hyperframes, codex]
+  caption: The second pass replaced still pictures in the credits with moments from the film playing in gold ovals.
+  width: 1600
+  height: 900

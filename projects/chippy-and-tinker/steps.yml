@@ -1,0 +1,171 @@
+- date: 2026-12-14
+  title: Started from phone photos of two elf dolls
+  tools: [chatgpt]
+  detail: >-
+    The starting point was Gray's photo of the red and white elf doll. The first idea put a small doll on a
+    mantelpiece in a cosy living room, and related stills are saved in Gray's ChatGPT library. Both dolls were
+    photographed sitting on a toilet cistern, so every later prompt had to say to take only the doll.
+  media: [ct-doll-chippy, ct-doll-tinker]
+  ref: media/chippy-and-tinker/original-folder/PROJECT_HANDOVER.md
+
+- date: 2026-12-14
+  title: Made three spoken Christmas messages
+  tools: [higgsfield]
+  detail: >-
+    A boy elf on the mantelpiece speaks to each child in turn, and a girl elf speaks for Santa to all the
+    children. The briefs were written for Seedance 2.5; the model used for the takes was not recorded. The two
+    personal messages say a child's name, so only the message to all children is shown here.
+  media: [ct-message-all]
+  ref: productions/chippy-and-tinker/takes.md
+
+- date: 2026-12-14
+  title: Made the village clip with the star
+  tools: [higgsfield]
+  model: Seedance 2.5
+  detail: >-
+    A 15 second take of a snowy Alpine village at night that ends as the star on the great tree lights up on a
+    musical accent. It became the source for the opening, and three stills from it at 5, 8.75 and 12.5 seconds
+    became the place references for later shots.
+  media: [ct-village-take, ct-village-square]
+  ref: media/chippy-and-tinker/original-folder/Home-for-Christmas/Prompts.txt
+
+- date: 2026-12-14
+  title: Wrote a seven shot plan for a 40 second film
+  tools: [chatgpt]
+  detail: >-
+    Shots A to G with one paste-ready prompt each: Seedance 2.5, Omni Reference, Draft 480p, Unlimited, 21:9,
+    one output, the two doll photos as images 1 and 2 and a village still as image 3. It came with fallbacks
+    for swapped faces in flight, a tangled hug and voices that go wrong.
+  prompt: ct-a-first-flight
+  ref: media/chippy-and-tinker/original-folder/Home-for-Christmas/Prompts.txt
+
+- date: 2026-12-14
+  title: Built the opening through the star
+  tools: [higgsfield, chatgpt]
+  model: Seedance 2.5
+  detail: >-
+    A first flight and a flight round the tree were blended and retimed with the village clip into a 15 second
+    opening, after four 9.3 second tries. Gray spotted a stutter between scenes, and a QuickTime export that
+    reported 22.56 seconds for 15 seconds of pictures led to WebM copies and a self-contained browser player.
+  media: [ct-flight-end]
+  ref: media/chippy-and-tinker/original-folder/PROJECT_HANDOVER.md
+
+- date: 2026-12-14
+  title: Made the friends the same doll family
+  tools: [higgsfield]
+  model: Seedance 2.5
+  detail: >-
+    Gray wanted the welcoming friends to look like the same kind of elf. Green and gold scarves gave way to
+    matching red suits and short white snowflake skirts for the girls, and a revised prompt sheet added a gift
+    shot so that Tinker's skirt becomes part of the story.
+  prompt: ct-c-friends-skirts
+  media: [ct-landing-ref]
+  ref: media/chippy-and-tinker/original-folder/Tinkers-Snowflake-Skirt.html
+
+- date: 2026-12-14
+  title: Added the landing
+  tools: [higgsfield]
+  model: Seedance 2.5
+  detail: >-
+    Tinker lands lightly, Chippy comes down a beat late on his bottom in the snow and she offers him a mitten.
+    The last frame of the friends shot was the place reference. Gray corrected Tinker's hair here: short and
+    tucked under her hat.
+  prompt: ct-s03-landing
+  media: [ct-landing-shot, ct-landing-take]
+  ref: productions/chippy-and-tinker/shots.md
+
+- date: 2026-12-14
+  title: Added the reunion and the gift
+  tools: [higgsfield]
+  model: Seedance 2.5
+  detail: >-
+    A friend hugs Tinker, still in plain red, then gives her a matching skirt. The gift shot closes on the
+    large snowflake so the dance can open on the same snowflake. The edit gave these shots five and four
+    seconds, which moved the dance from 29 to 33 seconds.
+  prompt: ct-e2-gift
+  media: [ct-reunion-ref, ct-gift-ref]
+  ref: media/chippy-and-tinker/original-folder/PROJECT_HANDOVER.md
+
+- date: 2026-12-14
+  title: Caught Chippy shrinking in the first dance
+  tools: [higgsfield]
+  model: Seedance 2.5
+  detail: >-
+    In the 38 second cut Chippy had become shorter than Tinker, and the first goodbye take inherited it. Gray's
+    decision was to keep everything up to the gift, redo the dance first and then base the goodbye on it. A
+    side-by-side height picture was made for checking.
+  media: [ct-farewell-v1, ct-height-ref, ct-goodbye-first]
+  ref: media/chippy-and-tinker/original-folder/PROJECT_HANDOVER.md
+
+- date: 2026-12-14
+  title: Redid the dance and lost the skirt
+  tools: [higgsfield]
+  model: Seedance 2.5
+  detail: >-
+    The revised dance fixed the height, but Tinker's skirt vanished mid-spin. The Dance-v2 cut made from it
+    looks to have had a skirt added back in. It was superseded.
+  media: [ct-dance-skirt-vanish, ct-dance-skirt-lost, ct-farewell-v2]
+  ref: productions/chippy-and-tinker/takes.md
+
+- date: 2026-12-14
+  title: Kept the corrected dance and made the goodbye from its last frame
+  tools: [higgsfield]
+  model: Seedance 2.5
+  detail: >-
+    The next take kept the skirt through every turn and Chippy level or slightly taller. Its last frame,
+    Farewell-v3, was the reference for the goodbye, made with sound on: each elf greets one child, then both
+    say "See you next year!" and blow a kiss.
+  prompt: ct-s07-goodbye
+  media: [ct-dance-corrected, ct-farewell-v3, ct-goodbye-final]
+  ref: productions/chippy-and-tinker/takes.md
+
+- date: 2026-12-14
+  title: Finished the 44 second film
+  tools: [chatgpt, ffmpeg]
+  detail: >-
+    1,056 frames at 24 fps, 992 x 432, with festive music, the star's accent at about 13.4 seconds and the
+    spoken goodbye from 38 seconds. The handover asked for the cut to be kept intact and not trimmed to the 40
+    seconds in the plan. The teaser here stops before the goodbye.
+  media: [ct-teaser]
+  ref: media/chippy-and-tinker/original-folder/PROJECT_HANDOVER.md
+
+- date: 2026-12-14
+  title: Rebuilt the missing timeline in Film Studio
+  tools: [claude-code]
+  model: Claude Opus 5.5
+  detail: >-
+    The film had no editable timeline, so every frame was matched to the saved takes and written down as a
+    text edit list. The rebuilt cut matches the film frame for frame. It also showed the film uses a later,
+    cleaner dance than the old handover said.
+  ref: productions/chippy-and-tinker/edit.txt
+
+- date: 2026-12-14
+  title: Built the complete edition in HyperFrames
+  tools: [hyperframes, codex, real-esrgan]
+  detail: >-
+    Two minutes six seconds: gold opening titles with music, the three messages with name cards, the whole 44
+    second film and closing credits, made on the Mac with no generation. The four clips were enlarged with
+    Real-ESRGAN mixed two to one with a plain enlargement, and the children's names were passed in only at
+    render time.
+  prompt: ct-complete-brief
+  media: [ct-title-sequence, ct-title-card, ct-faces-enlarged]
+  ref: productions/chippy-and-tinker/handover.md
+
+- date: 2026-12-14
+  title: Second pass on the credits, the light and the sound
+  tools: [hyperframes, codex]
+  detail: >-
+    Gray's notes on the first draft kept the title, gold, cards and joins. The credits gained live moments from
+    the film in gold ovals, the melt into the living room was remade as fairy lights coming into focus, and the
+    music under the messages came up about 4 dB.
+  media: [ct-cast-card]
+  ref: media/chippy-and-tinker/complete-film/REVIEW.md
+
+- date: 2026-12-14
+  title: Recorded the complete edition and held the post
+  tools: [claude-code]
+  model: Claude Opus 5.5
+  detail: >-
+    The handover now names the complete edition as the current cut, waiting for the family to watch it with
+    sound on the screen they will use. Posting stays on hold because the goodbye says both names.
+  ref: productions/chippy-and-tinker/post.md

@@ -1,0 +1,103 @@
+- id: ka-cmp-maison-to-adria
+  title: The main room before and after the client's requirements
+  kind: before-after-feedback
+  before: ka-maison-living
+  after: ka-living-hero
+  before_label: Maison du Lac (V1), the room the client reacted to
+  after_label: Kuća Adria, furniture built as geometry in the model
+  note: >-
+    The client asked for a sofa with more structure, more furnishing with throws, cushions and candles,
+    no visible cables and a sea view in place of the lake. In V1 the model held a plain slab for the
+    sofa, so the image model made it up. In V2 every piece was modelled with its parts and the picture
+    was made from the clay pass, so the straight back, console, lamps and throw are where the model puts them.
+
+- id: ka-cmp-kitchen-decisions
+  title: The kitchen before and after the open decisions were settled
+  kind: before-after-feedback
+  before: ka-kitchen-before
+  after: ka-kitchen-after
+  before_label: Picture of 7 December, no hob or sink in the main room
+  after_label: Bible d08, decision D2, a cooking kitchen
+  note: >-
+    When Gray answered the list of open decisions with "apply best practice", the lead decided on a
+    cooking kitchen: a flush induction hob with extraction in the island and a covered prep sink, so
+    nothing stands above the island. The model, the camera and the picture were all redone from the
+    new bible rather than painting a hob onto the old picture.
+
+- id: ka-cmp-hero-clay-render
+  title: Clay pass against the finished cover picture
+  kind: sketch-vs-render
+  before: ka-living-hero-clay
+  after: ka-living-hero
+  before_label: Clay pass from the Blender model
+  after_label: Codex image tool, clay pass first and a style frame second
+  note: >-
+    Every picture in the project starts from a clay pass. The tool keeps the camera, the furniture and
+    the coastline, and each result is scored against the line pass (edge F1 0.612 here) and checked by
+    eye. Recorded differences: a ceiling step smoothed away at the top right and the hearth bench end
+    cut off at the lower left.
+
+- id: ka-cmp-plan-drawing-render
+  title: Measured plan against its presentation render
+  kind: sketch-vs-render
+  before: ka-plan-lower-drawing
+  after: ka-plan-lower-render
+  before_label: Clean plan drawn from the bible
+  after_label: Codex image tool presentation render
+  note: >-
+    The text-free plan, padded to 16:9, was the only reference. The prompt named every material room
+    by room and forbade new content; the render kept every wall and opening. Room names were laid on
+    afterwards by script from the bible, never by the image model. A test with the Antigravity image
+    tool kept the lines but invented fixtures.
+
+- id: ka-cmp-pool-house-tools
+  title: Same clay pass and prompt, two image tools
+  kind: model-vs-model
+  before: ka-pool-house-codex
+  after: ka-pool-house-flow
+  before_label: Codex image tool, 1,672 px, edge F1 0.601
+  after_label: Nano Banana 3 in Google Flow, 2,720 px, edge F1 0.679
+  note: >-
+    One attempt each, nothing billed. Flow was closest to the clay and sharpest, with slim columns in
+    the right places, but lost the sun wedge in the loggia and added a rug. Codex kept the sun wedge
+    but drew heavier columns, put the sofa on legs and invented a shape at the right. A third tool,
+    Antigravity, scored 0.656 and invented sea and a headland where the clay shows land.
+
+- id: ka-cmp-living-side-first-final
+  title: Living room from the side, first attempt against final
+  kind: first-vs-final
+  before: ka-living-side-first
+  after: ka-living-side-final
+  before_label: Version 1, Codex image tool, rejected
+  after_label: Version 15, two paid Seedream 5.5 edits on a Codex picture
+  note: >-
+    The view never had the throw, the plain weave and the glazing joint right together in any free
+    attempt. Version 1 was rejected for a maze-like pattern on all the upholstery. The fix was a paid
+    edit that changed only the fabric (1.5 credits), then one that changed only the throw and added a
+    cushion; difference maps proved nothing else moved.
+
+- id: ka-cmp-film-clay-clip
+  title: Film shot, clay video against generated clip
+  kind: model-vs-model
+  before: ka-film-living-clay
+  after: ka-film-living-clip
+  before_label: Clay video of the modelled move, frame 128
+  after_label: Seedance 2.5 clip, frame 84, matched by the check
+  note: >-
+    The camera move was set in the model first. Seedance was given the accepted picture as the first
+    frame, a picture made from the clay at the end of the move as the last, and one plain sentence.
+    A script then matched every clip frame to the clay video; this pair is the match at about half-way,
+    with no backward step anywhere in the move.
+
+- id: ka-cmp-arrival-study
+  title: The entrance court before and after the concept study
+  kind: other
+  before: ka-arrival-court
+  after: ka-arrival-sheltered
+  before_label: Base design, Codex image tool picture
+  after_label: Sheltered arrival study, rendered in Cycles
+  note: >-
+    After comparing the house with the Maison du Lac archive, the lead studied three options for
+    living on the hillside and recommended B: a low canopy, an oak door, a screen and a bench between
+    the gate and the front door. Gray asked for it to be developed and published. It is a study in a separate model: the
+    base design and its drawings are unchanged.

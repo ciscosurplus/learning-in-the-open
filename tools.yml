@@ -1,0 +1,298 @@
+# Canonical tools. Ids are used in every project file.
+# Order: creative generation, then editing, then assistants and code,
+# then publishing and hosting.
+#
+# `what` comes from the vendor-checked descriptions in the tools homepage
+# (~/Downloads/tools-homepage/src/data/tools.yaml) where the tool is listed there,
+# otherwise from the vendor's own site, checked on 2026-12-18.
+# `use_for` finishes the sentence "Used for ...", drawn from the tools homepage
+# notes and from what the project records show each tool was used for.
+
+# Creative generation
+
+- id: higgsfield
+  name: Higgsfield
+  kind: video
+  url: https://higgsfield.ai
+  what: Multi-model AI studio for generating and editing images, short-form video and visual effects.
+  use_for: stylised short-form video, effects and ad creatives with a choice of models such as Seedance and Kling, testing movement and timing for free in Seedance 2.5 Draft before paying credits for the final clip
+
+- id: google-flow
+  name: Google Flow
+  kind: video
+  url: https://flow.google.com
+  what: Google's AI filmmaking studio for generating video clips with Omni or Veo and images with Nano Banana, and arranging them into scenes.
+  use_for: multi-shot AI video that keeps characters and scenes consistent, spending the 50 daily credits before the monthly pool
+
+- id: veo
+  name: Veo
+  kind: model
+  url: https://deepmind.google/models/veo/
+  what: Google DeepMind's video generation model for filmmakers and storytellers, at version 3.1 when checked.
+  use_for: realistic short shots with sound, starting with a four-second Veo 3.1 Lite test in Google Flow and using Veo 3.1 in Higgsfield for a finished take
+
+- id: kling
+  name: Kling
+  kind: model
+  url: https://kling.ai
+  what: Kuaishou's AI video and image generator, Kling AI, whose models are also offered inside Higgsfield and Picsart.
+  use_for: product pans and reveals, hands and cloth in close-up, and shots that match a character, prop and location, run through Higgsfield
+
+- id: nano-banana
+  name: Nano Banana
+  kind: model
+  url: https://deepmind.google/models/gemini-image/
+  what: Google DeepMind's family of image generation and editing models built on Gemini, including Nano Banana 3 and Nano Banana 2.1.
+  use_for: realistic photos and the first frames of videos, drafted in Gemini or Google Flow before anything is animated, and the same character across several scenes
+
+- id: heygen
+  name: HeyGen
+  kind: video
+  url: https://www.heygen.com
+  what: AI video platform that turns scripts into presenter videos using avatars, voice cloning and video translation.
+  use_for: talking-head videos of Gray or an avatar without filming, and translating a video with lip-sync, previewed on Turbo before a Pro render
+
+- id: hyperframes
+  name: HyperFrames
+  kind: motion
+  url: https://hyperframes.heygen.com
+  what: HeyGen's free, open-source tool that lets an AI agent build video scenes in HTML and render them to video files.
+  use_for: cutting films, title cards, credits and video brochures as HTML rendered to video, from the Chippy and Tinker film to the house films
+
+- id: remotion
+  name: Remotion
+  kind: motion
+  url: https://www.remotion.dev
+  what: Framework for making videos and motion graphics programmatically by writing React code.
+  use_for: React-based title and end-card starters in the film studio, kept alongside the HyperFrames ones
+
+- id: blender
+  name: Blender
+  kind: 3d
+  url: https://www.blender.org
+  what: Free and open-source 3D creation suite covering modelling, rigging, animation, simulation, rendering, compositing, motion tracking and video editing.
+  use_for: one scripted model per concept house, with real furniture and fixed cameras, so every picture and film starts from the same clay render
+
+- id: elevenlabs
+  name: ElevenLabs
+  kind: voice
+  url: https://elevenlabs.io
+  what: AI audio platform for text to speech, voice cloning, dubbing, music, sound effects and voice agents.
+  use_for: finished voiceovers, voice clones, sound effects and dubbing once the wording is final, keeping its rolling credits for hero work
+
+- id: suno
+  name: Suno
+  kind: music
+  url: https://suno.com
+  what: AI music studio that turns an idea, lyrics or a recording into a song, instrumental or spoken track.
+  use_for: trying out a chorus, setting lyrics to music or making an instrumental for a video, testing ideas in v6-mini and finishing in v6.1
+
+# Editing
+
+- id: picsart
+  name: Picsart
+  kind: image
+  url: https://picsart.com
+  what: AI photo and video editor for generating and editing images, videos and designs, with background removal and bulk image editing.
+  use_for: quick photo edits, background removal and batch edits of up to 50 images, with the monthly AI credits spent on Enhance, Expand and Replace
+
+- id: canva
+  name: Canva
+  kind: image
+  url: https://www.canva.com
+  what: Design suite for social posts, presentations, documents, whiteboards and websites, with Canva AI built in.
+  use_for: social graphics, thumbnails, posters and slide decks where full control of the layout matters, and quick background removal
+
+- id: capcut
+  name: CapCut
+  kind: video
+  url: https://www.capcut.com
+  what: AI-powered video and photo editor for short-form content, with templates, auto captions, text to speech and background removal.
+  use_for: cutting Shorts, Reels and TikToks quickly with templates and auto captions, and rough text-to-speech voiceovers to check a script fits the cut
+
+- id: descript
+  name: Descript
+  kind: video
+  url: https://www.descript.com
+  what: Transcript-based editor for recorded video, screen recordings and podcasts, with captions and audio clean-up.
+  use_for: editing long real recordings like a document, removing filler words and cleaning up speech, after trimming dead air locally
+
+- id: napkin
+  name: Napkin.ai
+  kind: image
+  url: https://www.napkin.ai
+  what: Turns text into editable diagrams, flowcharts, mind maps, infographics and charts.
+  use_for: getting a quick diagram or infographic out of a paragraph for a slide, document or post
+
+- id: ffmpeg
+  name: FFmpeg
+  kind: video
+  url: https://ffmpeg.org
+  what: Open-source, cross-platform tool to record, convert and stream audio and video.
+  use_for: making the compressed web versions of images and videos for this record, and templated jobs such as caption burns where CapCut has no API
+- id: whisper
+  name: Whisper
+  kind: voice
+  url: https://github.com/openai/whisper
+  what: OpenAI's open-source speech recognition model, which transcribes and translates audio.
+  use_for: transcribing film audio locally for captions and for checking what a take actually says before it is shared
+
+- id: threejs
+  name: Three.js
+  kind: 3d
+  url: https://threejs.org/
+  what: Open-source JavaScript library for 3D graphics in the browser.
+  use_for: the real-time walk through the Maison du Lac house on its website
+
+- id: playwright
+  name: Playwright
+  kind: code
+  url: https://playwright.dev/
+  what: Microsoft's open-source framework for automating and testing web browsers.
+  use_for: checking the house websites and brochures page by page and taking their screenshots
+
+- id: rife
+  name: RIFE
+  kind: video
+  url: https://github.com/hzwer/ECCV2022-RIFE
+  what: Open-source model that creates in-between video frames (frame interpolation).
+  use_for: smoothing the frame rate of the Maison du Lac walkthrough and loops
+
+- id: real-esrgan
+  name: Real-ESRGAN
+  kind: image
+  url: https://github.com/xinntao/Real-ESRGAN
+  what: Open-source model for upscaling and restoring images and video frames.
+  use_for: upscaling film frames and stills before the final cut
+
+- id: swinir
+  name: SwinIR
+  kind: image
+  url: https://github.com/JingyunLiang/SwinIR
+  what: Open-source image restoration and upscaling model.
+  use_for: a faithful local upscale of the Kuća Adria pictures, after tests showed other upscalers invented detail
+
+
+# Assistants and code
+
+- id: claude
+  name: Claude
+  kind: assistant
+  url: https://claude.com
+  what: Anthropic's AI assistant for writing, analysis and coding, with Artifacts, Projects and app connectors.
+  use_for: locking scripts, shot lists and prompts before any media credits are spent, long-form writing, SVG diagrams, and the Ask AI answers on the tools homepage
+
+- id: gemini
+  name: Gemini
+  kind: assistant
+  url: https://gemini.google.com
+  what: Google's AI assistant, connected to Workspace, Maps and YouTube, with Deep Research, Gemini Live voice and image and video generation.
+  use_for: photorealistic keyframes with Nano Banana at no extra credit cost, Deep Research, and work across Gmail, Drive, Docs and YouTube
+
+- id: chatgpt
+  name: ChatGPT
+  kind: assistant
+  url: https://chatgpt.com
+  what: OpenAI's AI assistant for chat, voice conversations, image generation, Deep Research and Codex coding tasks.
+  use_for: images with crisp text, product mock-ups and multi-turn image edits, talking a question through out loud, and slide decks and spreadsheets
+
+- id: muse
+  name: Muse
+  kind: assistant
+  url: https://ai.meta.com/muse/
+  what: Meta's personal AI assistant that gets to know your goals and takes on tasks, on mobile, in WhatsApp and in a Mac app that can work with your files, calendar, messages and photos once you allow it.
+  use_for: short AI DJ-set music videos made by asking for them in its chat
+
+- id: ai-studio
+  name: Google AI Studio
+  kind: code
+  url: https://aistudio.google.com
+  what: Google's developer workspace for testing Gemini models with full prompt controls and building apps in Build mode.
+  use_for: testing a prompt on the newest Gemini model, getting the API code for it and prototyping apps, using the included Cloud credits before paying for other APIs
+
+- id: antigravity
+  name: Antigravity
+  kind: code
+  url: https://antigravity.google
+  what: Google's workspace for giving tasks to AI agents that can work across files, code and the browser.
+  use_for: handing off a coding project to agents, reviewing their changes and asking them to test a feature in the browser
+
+- id: claude-code
+  name: Claude Code
+  kind: code
+  url: https://claude.com/product/claude-code
+  what: Anthropic's agentic coding tool that reads a codebase, edits files, runs commands and works with development tools, in the terminal, an IDE, the desktop app or the browser.
+  use_for: building the tools homepage from a written plan, through code and design reviews to deployment on Coolify
+
+
+- id: codex
+  name: Codex
+  kind: code
+  url: https://openai.com/codex/
+  what: OpenAI's coding agent, which works in the terminal, an IDE or the cloud.
+  use_for: first passes of house renders and character sheets with its built-in image generation, and second-opinion reviews of plans and code
+
+- id: grok
+  name: Grok
+  kind: assistant
+  url: https://grok.com/
+  what: AI assistant with live access to X posts and the web, plus image and video generation with Imagine.
+  use_for: an independent review voice alongside Claude, Gemini and Codex when planning the Kuća Adria changes
+
+- id: notebooklm
+  name: NotebookLM
+  kind: assistant
+  url: https://notebooklm.google.com/
+  what: Google's AI research notebook that answers from the sources you give it and can turn them into audio and video overviews.
+  use_for: illustrating the very first Maison du Lac brief as a slide deck and a short film
+
+# Publishing and hosting
+
+- id: youtube
+  name: YouTube
+  kind: publishing
+  url: https://www.youtube.com
+  what: Video and music platform, with YouTube Studio for managing your own channel.
+  use_for: watching tutorials and talks, and uploading and managing finished videos in YouTube Studio
+
+- id: instagram
+  name: Instagram
+  kind: publishing
+  url: https://www.instagram.com
+  what: Meta's free photo and video sharing app, with Reels, Stories and direct messages.
+  use_for: Reels cut in CapCut with auto captions
+
+- id: tiktok
+  name: TikTok
+  kind: publishing
+  url: https://www.tiktok.com
+  what: Short-form video platform for making, sharing and watching short mobile videos.
+  use_for: short vertical videos cut in CapCut with auto captions
+
+- id: x
+  name: X
+  kind: publishing
+  url: https://x.com
+  what: Social network for short posts, news and live commentary.
+  use_for: reading the timeline, replying and posting live, with Postiz for scheduled posts
+
+- id: postiz
+  name: Postiz
+  kind: publishing
+  url: https://postiz.com
+  what: Social media scheduler for planning and publishing posts across several networks.
+  use_for: scheduling one post to several social accounts from a single calendar, self-hosted on Coolify
+
+- id: coolify
+  name: Coolify
+  kind: hosting
+  url: https://coolify.io
+  what: Deployment dashboard that runs the apps, databases and services on your own server.
+  use_for: deploying the tools homepage and the self-hosted services behind it, restarting them and reading their logs
+
+- id: immich
+  name: Immich
+  kind: hosting
+  url: https://immich.app
+  what: Self-hosted photo and video library with AI semantic search, albums and automatic backups.
+  use_for: banking generated keyframes, B-roll clips, cutouts and finished exports in one searchable library

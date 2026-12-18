@@ -1,0 +1,91 @@
+- id: kalv-kickoff
+  title: Kick-off prompt for the Living Version run
+  date: 2026-12-14
+  tools: [claude-code]
+  model: Claude Fable 5.2
+  prompt: |
+    You are the lead for the Living Version of Kuća Adria: a smaller, more practical version of the house, with a new website and every asset remade to match. Run `KA_Change_Plan_v03.md` from work package 0 to work package 9, as changed by Gray's block below. You are Claude Fable 5.2.
+    [...]
+    1. Size: **A, about 448 m²**, on the schedule in annex A of the plan.
+    2. East end: **A, the pavilion ends where the plinth ends (25.8 m), no room hanging beyond it.**
+    3. Wardrobes: **A, no dressing room and no wardrobe study; clothes behind flush oak wall panels in each bedroom.**
+    4. Website: **A, `adria-living.ngnc.net`, a private preview behind a password, closed to search engines.** Public title: "Kuća Adria, the smaller house".
+    5. Films and money: **A, everything remade to match.**
+    [...]
+  notes: Gray pastes this into a new agent opened in the project folder; each line left unchanged in his block counts as approved for that run only. During the run he changed the website decision to a public release as an unpaid proof of concept, after private staging and Gate C.
+  media: []
+
+- id: kalv-picture-aerial
+  title: Clay view to photograph, the aerial view of the shorter house
+  date: 2026-12-14
+  tools: [chatgpt]
+  model: ChatGPT Images through the Codex CLI (subscription)
+  prompt: |
+    Use the built-in ChatGPT image generation tool to edit the attached clay view into one exceptional photoreal architectural photograph, maximum detail, wide 16:9 aspect, at the exact same camera. The source is the geometry, not a mood board. Transfer materials and photographic light ONLY. Preserve the crop and every silhouette, glazing bar, wall, floor, shadow direction, structural joint and item of furniture at its precise position. Do not redesign or stage. No borders. View: The roof ending above the plinth and the pool terrace. This is a hillside aerial seen from the sea side looking inland. Land across the entire background, sloping upward behind. Roof ending exactly as shown, no projecting room. Two separate water surfaces: one deep blue-green lap pool below with four oak loungers in two pairs flanking it, and one much smaller shallow reflecting pond on the upper terrace in front of the study. Garage roof array of 5 by 3 dark photovoltaic modules. The white rear retaining court stays exactly as shown. No curving road.
+    Quiet modernist Adriatic hillside house. Restrained European architectural editorial photography on a full frame camera, subtle film grain, nuanced reflected light, deeply realistic fine textures, neutral whites, natural contrast. Smooth chalk-warm white mineral render on walls and roof edges. Fine large pale beige limestone flags in precise courses in public rooms and on terraces. Natural European white oak joinery, ivory linen upholstery. Frameless clear glass guards and minimal dark steel glazing joints, physically accurate faint reflections. [...] No extra windows, decor, books, additional vegetation on terraces, trees against the building, art, carpets, fireplaces or lights beyond what is explicitly shown. No cables, cords, plugs, switches added to cabinets, pendants, screens, people, lettering, signage or watermark.
+    Use only the built-in image tool on the subscription once, no API, no scripts to create or edit pixels. [...]
+  notes: Each d09 picture used this pattern, a fixed edit instruction, one view line built from the bible and a shared style block, sent with the camera's clay pass. Accepted on the first attempt and checked against its clay pass by Gemini 4 Neon. The view line says what is new ("no projecting room") because the old house had one.
+  media: [kalv-air-sw-d09]
+
+- id: kalv-picture-shower
+  title: The new outdoor shower
+  date: 2026-12-14
+  tools: [chatgpt]
+  model: ChatGPT Images through the Codex CLI (subscription)
+  prompt: |
+    [...] View: The outdoor shower on the laundry wall beside the loggia. The projecting plate is a fine brushed stainless steel outdoor shower rose on a horizontal arm with one small mixer on the limestone wall and a short privacy fin to its right. Absolutely dry and quiet.
+    [...]
+  notes: A new view with no picture in the original house. The view line names each part of the fitting (rose, arm, mixer and privacy fin) and asks for it dry.
+  media: [kalv-outdoor-shower]
+
+- id: kalv-picture-konoba
+  title: The konoba as an olive-oil store, not a wine cellar
+  date: 2026-12-14
+  tools: [chatgpt]
+  model: ChatGPT Images through the Codex CLI (subscription)
+  prompt: |
+    [...] View: Oil jars on the stone counter and low storage beneath the flight. Closed oak fronts beneath the flight, a short oak cabinet with stone counter and exactly four dark olive oil jars as shown. No wine racks.
+    [...]
+  notes: The original konoba picture was a wine cellar lined with racks; the change plan made it a room for olive oil with a small counter. The view line counts the jars and rules out wine racks.
+  media: [kalv-konoba-d09]
+
+- id: kalv-picture-sauna
+  title: The wellness studio with its two-person sauna
+  date: 2026-12-14
+  tools: [chatgpt]
+  model: ChatGPT Images through the Codex CLI (subscription)
+  prompt: |
+    [...] View: The rower and the two-person sauna. White oak sauna, bench inside glass front, low heater and the wooden rowing machine in foreground. No additional equipment.
+    [...]
+  notes: The rower carries over from the original wellness room; the sauna is new in d09.
+  media: [kalv-wellness-d09]
+
+- id: kalv-terrace-edit
+  title: Fixing the terrace horizon with one edit
+  date: 2026-12-14
+  tools: [nano-banana, antigravity]
+  model: Nano Banana 3 through Antigravity (Gemini 4 Neon subscription)
+  prompt: |
+    Use your subscription built-in Nano Banana 3 image editing tool only for a single edit of /tmp/ka-prod/neon1/out.png. Geometry guide /tmp/ka-prod/neon1/ref.png. This is the Principal terrace. Keep the photograph exactly, the structural posts, stone paving, materials, every pixel of the house at left, water and the light and sunshine unchanged. Change only distant ground and horizon to the RIGHT of the glass railing. The terrain is far below the terrace, sloping down behind a pool one full level BELOW where the camera stands. Thin blue-grey distant water just below skyline with very low far-off coastline as the grey guide shows; keep foreground hillside as tawny dry scrub well below the glass railing falling away from the camera. Reproduce exact silhouette and elevation in ref.png. No trees, people, cables or lettering. Wide 16:9. No billable tools, APIs, web, shell commands, file editing or alternative models. Return the path to the generated image. If no subscription image tool available, report this and stop.
+  notes: Sent after four ChatGPT Images attempts were set aside. Astra preferred this candidate because it restored the narrow band of modelled water behind the land; it was accepted as an interpretative study, not a verified site view. The tool did not return its exact model id.
+  media: [kalv-terrace]
+
+- id: kalv-motion-tighten
+  title: Motion prompt for a slow push to a supplied end frame
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Happy Wan image-to-video (alibaba/happy-wan) on the Higgsfield API
+  prompt: |
+    A single uninterrupted architectural film shot. The camera slowly tightens its framing to the supplied end frame with smooth, steady optical movement, no tilt or pan. Very subtle changes of light on the water, small ripples only. All landforms stay absolutely still. Absolutely fixed architecture, rigid straight lines, still furnishings, unchanged light and edges throughout. Fine realistic texture. No people, animals, additions, text, cuts, fades or sound.
+  notes: Used with an approved d09 picture as the start frame and an end frame reframed from the same eye with a slightly longer lens (recorded as a centred optical change with no new geometry). The dusk pool view ran 10 seconds at 480p for US$0.50, then at 1080p for US$2.00. Interior shots swapped the water sentence for "Nothing in the house moves. Preserve delicate depth and material texture."
+  media: [kalv-motion-pool-dusk]
+
+- id: kalv-motion-still
+  title: Motion prompt for a fixed camera with moving water only
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Happy Wan image-to-video (alibaba/happy-wan) on the Higgsfield API
+  prompt: |
+    A single uninterrupted architectural film shot. The camera is perfectly still on a tripod looking at the pavilion. Only the pool surface moves with small tranquil wind ripples, casting delicate moving reflections in the glass. Absolutely fixed architecture, rigid straight lines, still furnishings, unchanged light and edges throughout. Fine realistic texture. No people, animals, additions, text, cuts, fades or sound.
+  notes: The first clip of the run, the daytime pool view, with an identical start and end frame. 6 seconds at 480p for US$0.30, then 1080p for US$1.20.
+  media: []

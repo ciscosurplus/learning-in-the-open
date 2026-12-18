@@ -1,0 +1,216 @@
+- date: 2026-12-07
+  title: The client's requirements win over any AI brief
+  kind: worked
+  body: >-
+    Two earlier AI briefs proposed about 400 m² and about 240 m², bronze glass and a cliff-top villa.
+    Both broke the client's fixed requirements (keep the main room, keep the colours, a hill not a
+    cliff), so they were kept as ideas only and the plan landed at about 550 m² from the client's own
+    list of cuts.
+  tools: [claude-code]
+  ref: KA_Change_Plan_v02.md
+
+- date: 2026-12-07
+  title: Feedback about a picture is often a fault in the model
+  kind: worked
+  body: >-
+    The client's complaint that the V1 sofa looked shapeless traced back to the model: the sofa was a
+    slab 0.42 m high with no back or arms, and one V1 prompt fix even banned cushions. Building every
+    piece of furniture with its parts in Blender fixed it at the source instead of in the prompt.
+  tools: [blender, codex]
+  ref: KA_Change_Plan_v02.md
+
+- date: 2026-12-07
+  title: Clay pass first, style frame second
+  kind: worked
+  body: >-
+    Given the clay pass first and a style frame second, the Codex image tool kept the room, the camera
+    and the furniture. It returns about 1,672 x 941 pixels whatever is asked for.
+  tools: [codex, blender]
+  ref: AGENTS.md
+
+- date: 2026-12-07
+  title: Paint land and sea in different tones in the clay
+  kind: failed
+  body: >-
+    When the clay pass showed land and sea in the same grey, the image tool painted land where the sea
+    was. The clay has to carry the coastline as a tone the model can read.
+  tools: [codex, blender]
+  ref: AGENTS.md
+
+- date: 2026-12-07
+  title: Describe what is there, never list what is banned
+  kind: worked
+  body: >-
+    A ban list in the prompt invited the banned thing. The prompts were rewritten to describe only what
+    the clay shows, and the never-show list moved to the eye check.
+  tools: [codex]
+  ref: AGENTS.md
+
+- date: 2026-12-07
+  title: Name the weave or the tool adds a pattern
+  kind: failed
+  body: >-
+    The first living-room picture from the side was rejected because every chair, sofa and the rug
+    carried a maze-like jacquard. Saying "plain, even weaves with no pattern" and naming the number of
+    buttons, cushions and columns stopped the tool changing them.
+  tools: [codex]
+  ref: 04_Renders/KA_RND_L0-LIVING-SIDE_v01_check.json
+
+- date: 2026-12-07
+  title: Text-free plans in, labels from the bible out
+  kind: worked
+  body: >-
+    For plan renders, give the image model a plan with no words, padded to 16:9. Codex kept the
+    geometry and invented nothing; Antigravity kept the lines but invented fixtures. Room names go on
+    afterwards by script from the bible, never by the image model.
+  tools: [codex, antigravity]
+  ref: AGENTS.md
+
+- date: 2026-12-07
+  title: Building straight through let the client see results the same day
+  kind: worked
+  body: >-
+    On 7 December Gray replaced waiting at each gate with building straight through on subagents. The
+    same day produced plans, a model, 26 room pictures and a reviewed 40-page PDF, and he approved
+    PDF v04 as a private draft the next day.
+  tools: [claude-code]
+  ref: AGENTS.md
+
+- date: 2026-12-08
+  title: Quote on the final script, not the draft
+  kind: cost
+  body: >-
+    The narration was quoted at 2,210 ElevenLabs credits on the draft script but cost 2,696, because the
+    corrected script was longer and was not quoted again. The connector cannot read the balance, so the
+    quote is the only guard.
+  tools: [elevenlabs]
+  ref: 06_Film/KA_FILM_storyboard_v04.md
+
+- date: 2026-12-08
+  title: First frame, last frame and one plain sentence
+  kind: worked
+  body: >-
+    Seedance 2.5 followed a modelled camera path closely when given the first frame, a last frame made
+    from the clay pass at the end of the move, and one sentence. Ten of eleven shots passed on the first
+    480p draft at $0.1177 a second; only those were finished at $0.6518 a second.
+  tools: [higgsfield, blender]
+  ref: AGENTS.md
+
+- date: 2026-12-08
+  title: Frames that disagree dissolve into each other
+  kind: failed
+  body: >-
+    When the first and last frames disagreed about an object (the terrace's lower pool), the model
+    dissolved one into the other half-way through, and a prompt sentence did not cure it. A forward
+    walk works from the first frame alone, using only the part that matches the clay video.
+  tools: [higgsfield]
+  ref: AGENTS.md
+
+- date: 2026-12-08
+  title: Trim the input frame and the settling frames
+  kind: worked
+  body: >-
+    The first frame of a finished clip is the input picture and is sharper than the rest, and several
+    clips change texture about four frames from the end as they settle. Dropping the first frame and the
+    last five, and building 30 frames a second by interpolation, removed both.
+  tools: [ffmpeg, higgsfield]
+  ref: AGENTS.md
+
+- date: 2026-12-09
+  title: For an aerial push, enlarge the first frame for the last
+  kind: worked
+  body: >-
+    A separately painted last frame made the hillside stand still and fade while the house moved. Making
+    the last frame by enlarging the first by the clay video's own zoom (1.0633) let house and ground move
+    together.
+  tools: [higgsfield, blender]
+  ref: 06_Film/KA_FILM_storyboard_v07.md
+
+- date: 2026-12-09
+  title: A second model finds what the author missed, but check its geometry
+  kind: worked
+  body: >-
+    Gemini, comparing pictures with clay passes, found a wall drawn for a glass balustrade and a missing
+    rug that the first eye check missed. Its geometry claims still had to be checked by projecting the
+    bible's points: a glazing joint seen edge on looks like a column.
+  tools: [antigravity, codex]
+  ref: AGENTS.md
+
+- date: 2026-12-09
+  title: Some views never converge, so set a limit
+  kind: next
+  body: >-
+    After five attempts the living-room view from the side never had the throw, the weave and the
+    glazing joint right together, and two attempts at the north aerial each fixed what the other broke.
+    Set a number of attempts, keep the best accepted picture or leave the view out, and say so.
+  tools: [codex]
+  ref: AGENTS.md
+
+- date: 2026-12-09
+  title: A paid edit holds one material and nothing finer
+  kind: cost
+  body: >-
+    Seedream 5.5 at 1.5 credits changed an armchair's upholstery and left the rest alone, proved by a
+    difference map. Four edits asking for a boundary in pixels (a strip of sea, a roof edge) all failed,
+    and a second reference picture made it redraw the whole frame.
+  tools: [higgsfield]
+  ref: AGENTS.md
+
+- date: 2026-12-09
+  title: Only faithful upscaling
+  kind: failed
+  body: >-
+    Every generative upscaler tried, the paid one included, repainted materials, and one reshaped
+    islands and added a mark like a boat's wake. SwinIR classical x2 ran free on the Mac and added
+    nothing; copies that failed their edge check stayed at their own size.
+  tools: [swinir, higgsfield]
+  ref: 04_Renders/_method/KA_picture_upscale_notes_v01.md
+
+- date: 2026-12-09
+  title: A delegated decision is the lead's, and must rest on the model
+  kind: next
+  body: >-
+    When Gray said "apply best practice on decisions", the lead decided and recorded each as its own,
+    open to overrule. Issue v01 still got the sofa back wrong because the brief misdescribed the model;
+    check the fact a question rests on against the model before deciding.
+  tools: [claude-code]
+  ref: 01_Brief/KA_Decisions_v02.md
+
+- date: 2026-12-09
+  title: Do not lock what the client calls public
+  kind: next
+  body: >-
+    Asked to deploy the website, the lead put it behind a password because the coastal views were not
+    cleared. Gray removed it the same day. Say what is unsettled and ask, rather than gating it.
+  tools: [coolify]
+  ref: AGENTS.md
+
+- date: 2026-12-09
+  title: A public edition leaks through words no search finds
+  kind: failed
+  body: >-
+    A caption of the season and time of day under the view from above gave away the true orientation
+    from the shadows, and wall heights turned out to be samples of the terrain. The public builds now
+    refuse such words beside a sunlit picture, and the check was proved with planted faults.
+  tools: [claude-code, codex]
+  ref: AGENTS.md
+
+- date: 2026-12-09
+  title: Nobody on the team could hear the film
+  kind: next
+  body: >-
+    The narration take and the music level were settled by loudness measurement and Gemini's ear,
+    because no model in the team can judge sound and Gray had not yet given his view by ear. A human
+    listen at full length is still owed.
+  tools: [elevenlabs, antigravity]
+  ref: 06_Film/KA_FILM_storyboard_v07.md
+
+- date: 2026-12-11
+  title: A model study answers the client faster than a picture
+  kind: worked
+  body: >-
+    The three hillside options were modelled as reversible layers and rendered directly in Cycles (the
+    final set in about 20 seconds), with no image model, so they could be compared honestly and the chosen one
+    developed and published the same day.
+  tools: [blender]
+  ref: 11_Research/KA_RES_studio_log_v01.md

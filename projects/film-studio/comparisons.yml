@@ -1,0 +1,22 @@
+- id: fs-crop-vs-blur
+  title: Straight crop against blurred background at 9:16
+  kind: other
+  before: fs-916-crop
+  after: fs-916-blur
+  before_label: Crop to fill 9:16
+  after_label: Whole frame on a blurred background
+  note: >-
+    The elf film is very wide, 992 x 432. Cropping it to fill a phone screen cut both faces in the goodbye, so
+    the export now reports how much each crop loses and falls back to a blurred background above 8%.
+
+- id: fs-join-check
+  title: A bad join against clean joins
+  kind: other
+  before: fs-bad-join
+  after: fs-clean-join
+  before_label: Deliberately bad join, fails
+  after_label: Three real takes, passes
+  note: >-
+    The join sheet shows the frames either side of each cut. The test built to fail was caught by the check,
+    and three real takes from the elf film joined cleanly. A passing check still does not replace watching the
+    film with sound.

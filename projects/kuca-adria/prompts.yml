@@ -1,0 +1,125 @@
+- id: ka-style-frame-living-side
+  title: Style frame, the living room from beside the glass
+  date: 2026-12-07
+  tools: [codex]
+  model: Codex image tool (ChatGPT subscription)
+  prompt: |
+    The attached image is a clay render of a measured 3D model. It fixes the geometry and the camera. Use your image generation tool to turn it into ONE photorealistic architectural interior photograph of exactly this view, 16:9, at the highest resolution the tool offers.
+
+    Hard rules (geometry):
+    - Keep the camera position, lens and perspective exactly. Keep every wall, ceiling edge, column, glass panel, opening and piece of furniture exactly where it is, with the same size, shape and proportions. Add nothing, remove nothing, move nothing, resize nothing.
+    - Keep the horizon line, the coastline and every island exactly where the reference shows them. The islands are low, thin and far away: do not enlarge them, raise them, bring them closer, or add islands, headlands, cliffs or mountains.
+    [...]
+    Never show: any cable, cord, flex, plug, socket, charger or power strip; a television or screen; speakers, routers, cameras, sensors, control boxes or switches; glowing indicator lights; clutter; people; text, logos or watermarks; any new accent colour; dark stone; timber wall cladding.
+    [...]
+    - In the foreground: the long two-section sofa in oatmeal linen seen from its seat side: a firm flat seat, three boxed back cushions, a straight back, square slim arms and a recessed plinth base. Tailored and structured, never slouchy.
+    [...]
+  notes: >-
+    The first style frame, the second reference for every room picture that followed. The light
+    sentence, which gave the season and the direction the glass faces, is cut here because the project
+    keeps orientation private. Later prompts dropped the "never show" list: the project found a ban
+    list invites the banned thing, so prompts describe only what is there.
+
+- id: ka-living-hero-cover
+  title: The cover, the main room at dusk (prompt v06, revision 1)
+  date: 2026-12-09
+  tools: [codex]
+  model: Codex image tool (ChatGPT subscription)
+  prompt: |
+    The first image is the clay render of a measured 3D model: it fixes the camera and every edge. The second image is another view of the same house and gives materials and colour only; copy none of its content. Make one photorealistic architectural photograph of exactly this view, 16:9, 24 mm, verticals straight, at the highest resolution the tool offers.
+
+    Keep every wall, ceiling line, opening, glass panel and piece of furniture where the clay has it, at the same size and shape, and add nothing the clay does not show. Two lounge chairs and two round columns. The clay's grey tones, shadows and pale sky are a modelling convention, not colours.
+
+    Through the glass, the clay's darker blue-grey is exactly the sea and its warm grey exactly the land; the coastline between them does not move. [...] the terrace itself shows as a pale band of limestone paving between the foot of the glass and the sea, all along the glass, exactly as wide as the clay draws it.
+    [...]
+    The two round columns are slim tubes of brushed stainless steel, 140 mm across and about 24 times as tall as wide, exactly as slender as in the first image: here the widest about 18 px of a 1920 px frame width (1/100 of the frame), the narrowest about 16 px (1/120); they are the only columns. [...] The structured sofa: a straight back of three separate cushions side by side, square slim arms, a firm flat seat, a recessed plinth base.
+    [...]
+    Soft things and candles: on the lounge chair at the left, a throw in pale wool, over the back of the lounge chair, hanging down its back [...]; on the low stone coffee table (hidden behind the sofa: only the top of one candle shows just above the sofa back, exactly as small as in the clay), a group of three plain warm-white pillar candles [...] These are the only cushions, throws and candles.
+
+    No people, no text. When the image is made, copy it into the current working directory as out.png and reply with its pixel size and one sentence on anything in the clay you could not keep.
+  notes: >-
+    Generated from the design bible by the room-prompt generator, then revised once to restore the
+    terrace band and show only one candle top. It produced the accepted cover (v08). The sentences
+    giving the house's height above the sea, its distance from the water and the month and time are
+    cut here because they are private site facts.
+  media: [ka-living-hero]
+
+- id: ka-plan-lower-render
+  title: Presentation render of the lower-level plan (prompt v04)
+  date: 2026-12-09
+  tools: [codex]
+  model: Codex image tool (ChatGPT subscription)
+  prompt: |
+    Generate one image with your image generation tool, using the image file plan_L-1_reference.png in the current directory as the reference input. [...]
+
+    The reference is a measured architectural floor plan: a straight top-down, orthographic view of the lower (plinth) level of a modern house cut into a hillside, with a pool terrace and an infinity pool in front of it.
+
+    Make a presentation render of THIS SAME PLAN. Geometry is fixed:
+    - Same framing, same scale, same landscape aspect ratio (16:9), same white margin.
+    - Every wall, pier, opening, door and door swing, stair tread, fixture, furniture outline, terrace edge and pool edge stays exactly where it is in the reference, at the same size and angle.
+    - The render holds exactly what the reference draws, and only that: the same rooms, walls, openings, fixtures and furniture, on a clean, wordless white page.
+    - Strictly orthographic, seen from directly above: flat floors and walls cut in plan, with short, soft contact shadows only.
+
+    Add material, tone and soft shadow:
+    - Walls and piers cut in plan: solid dark charcoal, crisp edges, as in the reference.
+    - Floors indoors, the pool terrace [...] and the open bay in the middle of the front (the shaded pool loggia): honed pale warm-beige limestone in large 900 x 600 mm slabs with fine joints; the loggia floor very slightly darker because it is in shade.
+    [...]
+    Palette: warm white, pale warm beige, natural oak, brushed steel, oatmeal, and the deep blue-green of the pool. Style: a refined, calm presentation floor plan for a high-end house brochure; realistic materials, precise linework, nothing decorative.
+  notes: >-
+    The full prompt names the material of every room and fitting in turn. The render kept the plan's
+    geometry; labels were added afterwards from the bible by script. The same approach failed three
+    times on the pavilion level for bible d08 (the sink cover, the folding tap and the sky court's
+    plants), so the measured plan was used there instead.
+  media: [ka-plan-lower-render]
+
+- id: ka-pool-house-flow
+  title: Three-tool comparison prompt, the house from the pool
+  date: 2026-12-08
+  tools: [google-flow, nano-banana]
+  model: Nano Banana 3 in Google Flow (manual mode, 2K, thinking High)
+  prompt: |
+    The first image is the clay render of a measured 3D model: it fixes the camera and every edge. The second image is another view of the same house and gives materials and colour only; copy none of its content. Make one photorealistic architectural photograph of exactly this view, 16:9, 24 mm, verticals straight, at the highest resolution the tool offers. Keep every wall, ceiling line, opening, glass panel and piece of furniture where the clay has it, at the same size and shape, and add nothing the clay does not show. Two sun loungers and three round columns. [...] The three round columns are slim tubes of brushed stainless steel, 140 mm across, exactly as wide as in the first image; they are the only columns, and the joints between the 3 m glass panels are hair-thin frames. [...] The flat roof is a plain white plane with a thin white fascia, as the clay draws it. [...] Every textile is a plain, even weave with no pattern. No candle is taller than in the first image. These are the only cushions, throws and candles. No people, no text.
+  notes: >-
+    Prompt v04 for the view, given to Codex as written, to Antigravity with a one-paragraph preface
+    and to Flow as one paragraph without its last sentence, with the clay pass pasted first and the style frame second. The light
+    sentence (time, month and sun direction) is cut here. Flow scored highest against the line pass.
+  media: [ka-pool-house-flow, ka-pool-house-codex]
+
+- id: ka-living-side-weave-edit
+  title: Paid edit 1, plain upholstery only
+  date: 2026-12-09
+  tools: [higgsfield]
+  model: Seedream 5.5 image edit on the Higgsfield connector
+  prompt: |
+    Edit this photograph of a living room. Change only the fabric of the upholstered sofa, lounge chair and seat cushions: replace the figured, maze-like woven pattern with a plain, fine, even, tightly woven oatmeal linen with no pattern of any kind, smooth and matt like good cotton canvas, keeping the same colour, the same shapes, folds, seams and shadows. Keep everything else in the picture exactly as it is, pixel for pixel: the room, the camera, the glass wall and its slim joints, the slim column outside, the folded throw, the cushions and their number, the lamp, the rug, the floor, the sea view, the sky and the light.
+  notes: >-
+    One reference only (the Codex picture v11, whose column, joint and throw were right). It cost 1.5
+    connector credits and produced v13; a blurred difference map showed change in the upholstery and
+    almost nowhere else. A later edit that also touched the view moved the sea and was rejected.
+
+- id: ka-living-side-throw-edit
+  title: Paid edit 3, the throw and one cushion
+  date: 2026-12-09
+  tools: [higgsfield]
+  model: Seedream 5.5 image edit on the Higgsfield connector
+  prompt: |
+    Edit this photograph of a living room. Make exactly two small changes, both on the armchair in front of the fireplace in the middle of the picture, and keep everything else exactly as it is. (1) The padded upholstered roll lying across the top of the armchair's back rest (about 52 to 57 per cent of the way across, about halfway down) becomes a folded throw: a soft blanket of pale cream wool folded into a neat, flat, rectangular pad that lies flat on top of the back rest [...] (2) On the same armchair's seat, a square cushion in matt oatmeal linen stands upright against the inside of the back rest [...] Everything else stays exactly as it is, pixel for pixel: the room, the camera, the view through the glass with its sea, island and land, the sofa and its plain linen upholstery, the other chairs, the fire, the lamp, the rug, the floor, the glass and its joints, the column, the pool, the light and the colours.
+  notes: >-
+    Made after Gemini's review of v13. It produced v15, the picture in use; the difference map showed
+    change only on the centre chair. The prompt placed both changes by percentages of the frame width;
+    the cushion came out a little larger and further right than the clay's. Edits elsewhere that asked
+    for exact edges of sea or roof all failed.
+  media: [ka-living-side-final]
+
+- id: ka-film-living-move
+  title: Seedance move sentence, the living room towards the hearth
+  date: 2026-12-09
+  tools: [higgsfield]
+  model: Seedance 2.5 image-to-video on the Higgsfield API (480p draft, then 1080p finish)
+  prompt: |
+    The camera walks slowly forward 2.0 m at eye height towards the hearth, turning 8 degrees to the left to stay with the sofa and lounge chairs. The only other motion is the low line of flames in the fireplace, moving gently. One continuous, steady shot with no cut. The architecture, the furniture, the light, the sky, the sea and the distant land keep their exact shape and position, as in the first and last frames. Straight lines stay straight. No people. No music.
+  notes: >-
+    Sent with the accepted picture as the first frame and a picture made from the clay pass at the end
+    of the move as the last. The first draft passed and was clearly better than the stage A clip, whose
+    patch of sun arrived half-way through. Draft $0.82, finish $4.56 at the published rates.
+  media: [ka-film-living-clip]

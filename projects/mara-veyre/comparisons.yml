@@ -1,0 +1,61 @@
+- id: mv-loft-model-test
+  title: Mara in the loft, two image models on one prompt
+  kind: model-vs-model
+  before: mv-ep02-loft-ms
+  after: mv-ep02-loft-flare
+  before_label: Marketing Studio Image, Higgsfield API
+  after_label: GPT Image 2.5 Flare, Higgsfield API (picked)
+  note: >-
+    Same prompt, same two references (the anchor and the vertical reference), same 9:16 2K
+    settings. Both held her face, freckles and parting. Flare gave the cleaner hands and a watch on
+    a brown strap closer to the wardrobe sheet, while the other made the card folder look like a
+    stiff board. Gray picked Flare, and it stayed the route for Mara's face stills.
+
+- id: mv-lipsync-engines
+  title: The flat scene, HeyGen Avatar IV against Avatar 6 Turbo
+  kind: model-vs-model
+  before: mv-ep04-avatar-iv-frame
+  after: mv-ep05-avatar6-frame
+  before_label: Episode 4, Avatar IV, expressiveness medium
+  after_label: Episode 5, Avatar 6 Turbo, motion less
+  note: >-
+    Episode 4's takes were driven by the Episode 3 flat still. For Episode 5 that still was missing,
+    so frame 0 of an original Episode 4 take became the new base, with a motion prompt asking for
+    hands kept low and no big nods. The two stills look close; the settings differ mainly in
+    motion, which a still cannot show, so watch the Episode 5 clip for that.
+
+- id: mv-lane-seasons
+  title: The vineyard lane, November then December
+  kind: other
+  before: mv-ep03-vines-nov
+  after: mv-ep04-vines-dec
+  before_label: Episode 3, November plate
+  after_label: Episode 4, December plate made from it
+  note: >-
+    The December plate was generated in Codex with the November one attached for style and camera,
+    so the lane, wall and lake line up while the vines go bare. The prompt ruled out leaves, grapes
+    and mountains to keep the season and the honest-view rule.
+
+- id: mv-tractor-first-final
+  title: The farm-access shot, first attempt against the one used
+  kind: first-vs-final
+  before: mv-ep05-tractor-wide
+  after: mv-ep05-tyre
+  before_label: Wide from behind, discarded
+  after_label: Close on the tyre, used in Episode 5
+  note: >-
+    The wide asked for no lettering, numbers or plates, but came back with markings on the cab and
+    was discarded. The next prompt kept the cab and body out of frame entirely, which removed the
+    problem rather than asking the model to avoid it.
+
+- id: mv-identity-hold
+  title: One month apart, the same face on a different model
+  kind: other
+  before: mv-mara-vertical
+  after: mv-ep03-flat
+  before_label: Vertical reference, Codex built-in image generation, 24 September
+  after_label: Rented flat, GPT Image 2.5 Flare, 25 October
+  note: >-
+    The October still was made on a different service with the anchor, this vertical reference and
+    the loft still attached, and the identity invariants pasted word for word. The check found the
+    freckles, hazel eyes, copper-brown hair and hoops matching on the first call.

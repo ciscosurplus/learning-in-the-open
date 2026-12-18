@@ -1,0 +1,33 @@
+- id: fs-start-a-film
+  title: Starting a new film
+  date: 2026-12-14
+  tools: [claude-code]
+  prompt: |
+    Start a new film called "Robin in the snow". Ask me what you need for the brief, then show me the shot list.
+  notes: >-
+    The first sentence to give an agent in the studio folder. Gray then approves three things: the brief and
+    shot list, the finished cut, and each post before it goes out. Nothing is spent or published in between.
+
+- id: fs-things-to-say
+  title: Everyday requests to the studio
+  date: 2026-12-14
+  tools: [claude-code]
+  prompt: |
+    Write me the prompt for shot 2. I will make it in Higgsfield myself.
+    I have just downloaded a take for shot 2. Bring it in and tell me if it is a keeper.
+    Join what we have and check the joins.
+    Make the versions for Instagram, TikTok and YouTube, with captions.
+    Draft the Instagram post and show me before it goes anywhere.
+  notes: >-
+    From the README. A request for a prompt is for text only and is not permission to generate.
+
+- id: fs-reference-video
+  title: Learning from a video Gray likes
+  date: 2026-12-15
+  tools: [claude-code]
+  prompt: |
+    Here is a video I like. What makes it work, and how could we use that in the robin film?
+    Show me the storyboard and what each shot will cost before you make anything.
+  notes: >-
+    The first line loads the reference-video skill, which measures the video on the Mac and writes a short brief
+    with two or three concepts. The second loads storyboard approval before anything is spent.

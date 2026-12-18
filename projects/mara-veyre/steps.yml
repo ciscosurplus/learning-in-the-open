@@ -1,0 +1,205 @@
+- date: 2026-09-24
+  title: Chose the persona from three options
+  tools: [codex, claude]
+  detail: >-
+    A persona paper written in Codex compared three candidates (Mara Veyre, Nina Delcourt and Eva
+    Varenne) and recommended Mara: a British-Swiss former software saleswoman of 35 who builds a
+    house above Lake Geneva. The same day, Claude's agents shaped the series as 52 weekly episodes
+    in four seasons.
+  ref: ciscosurplus/mara-veyre/memory/decisions.md
+
+- date: 2026-09-24
+  title: Generated the identity anchor from text only
+  tools: [codex]
+  model: Built-in image generation, model not reported by the tool
+  detail: >-
+    One head-and-shoulders portrait was generated from a written description with no photograph
+    or real person as a reference, and kept as the identity anchor. It was accepted first time
+    and is attached to every later Mara generation.
+  prompt: mv-anchor
+  media: [mv-mara-anchor]
+  ref: ciscosurplus/mara-veyre/02_Character/MDL_CR_prompt_log_v01.md
+
+- date: 2026-09-24
+  title: Built the character reference set
+  tools: [codex]
+  model: Built-in image generation, model not reported by the tool
+  detail: >-
+    With the anchor attached, the same tool made a turnaround, an expression sheet, a wardrobe
+    sheet, two scene tests and a 9:16 vertical reference. Eight calls in all, counting the anchor;
+    the turnaround needed one targeted correction because both three-quarter views faced the same
+    way.
+  prompt: mv-turnaround-fix
+  media: [mv-mara-turnaround, mv-mara-vertical]
+  ref: ciscosurplus/mara-veyre/02_Character/MDL_CR_prompt_log_v01.md
+
+- date: 2026-09-25
+  title: Set the disclosure rules
+  detail: >-
+    Gray decided Mara is disclosed as AI in the display name and bio, with the platform AI label
+    on every post and #aicharacter in the hashtags, and nothing added on screen such as a band,
+    watermark or end card.
+  ref: ciscosurplus/mara-veyre/memory/decisions.md
+
+- date: 2026-10-04
+  title: Designed Mara's voice
+  tools: [elevenlabs]
+  model: eleven_ttv_v3 voice design
+  detail: >-
+    Three voices were designed from the script's voice direction, never cloned from anyone. Gray
+    chose option A ("Voice A is best"), saved as the voice "Mara Veyre" and used for every
+    episode since with eleven_v3.
+  ref: ciscosurplus/mara-veyre/memory/mara.md
+
+- date: 2026-10-04
+  title: Opened the @maraveyre accounts
+  tools: [instagram, tiktok, codex]
+  detail: >-
+    Instagram (Creator account with the AI-generated profile label) and TikTok were opened as
+    @maraveyre with the display name "Mara Veyre | AI character". Two profile pictures were
+    generated from the anchor and Gray set the dusk-rose version B on both.
+  ref: ciscosurplus/mara-veyre/memory/decisions.md
+
+- date: 2026-10-04
+  title: Made Episode 1, This house doesn't exist
+  tools: [elevenlabs, nano-banana, heygen, ffmpeg]
+  model: Nano Banana Pro, Seedance 2.5, eleven_music_v2_5, eleven_v3, HeyGen Avatar IV
+  detail: >-
+    The Higgsfield connector had no generation tools that day, so the desk still, plates, three
+    clips and music all went through ElevenLabs Creative. HeyGen Avatar IV made one continuous
+    80 s talking take from the desk still, and a Python and ffmpeg kit cut an 80 s master and a
+    45 s Reel from the recorded voice.
+  media: [mv-ep01-desk, mv-ep01-reel-open]
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep01/MDL_CR_Ep01_production_notes_v01.md
+
+- date: 2026-10-05
+  title: Episode 1 went live on Instagram
+  tools: [instagram]
+  detail: >-
+    Instagram's own publication date, checked on 15 December, is Monday 5 October 2026. Earlier
+    notes record a planned and reported launch of Sunday 11 October on Instagram and TikTok.
+  ref: ~/Downloads/maison-du-lac/10_Creator/MDL_CR_Posting_Log.md
+
+- date: 2026-10-17
+  title: Tested two image models for Mara in her father's loft
+  tools: [higgsfield]
+  model: Marketing Studio Image and GPT Image 2.5 Flare
+  detail: >-
+    The same prompt and the same two references (anchor and vertical) went to two Higgsfield API
+    models. Both held the identity; the GPT Image 2.5 Flare result had the cleaner hands and a
+    watch closer to the wardrobe sheet, and Gray picked it as the loft still.
+  prompt: mv-loft-test
+  media: [mv-ep02-loft-ms, mv-ep02-loft-flare]
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep02/MDL_CR_Ep02_generation_log_v01.md
+
+- date: 2026-10-17
+  title: Made Theo and the faceless loft shots at no Higgsfield cost
+  tools: [codex, higgsfield]
+  model: GPT Image through Codex built-in image generation, Seedance 2.5 image-to-video
+  detail: >-
+    Gray's personal Codex profile made the brother Theo's character sheet and four faceless loft
+    stills on the ChatGPT plan. One 5 s Seedance clip of a hand lifting the blue folder was the
+    only paid picture job.
+  prompt: mv-theo-sheet
+  media: [mv-theo-sheet]
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep02/MDL_CR_Ep02_generation_log_v01.md
+
+- date: 2026-10-17
+  title: Cut Episode 2, Am I Swiss?, from HeyGen section takes
+  tools: [heygen, elevenlabs, instagram]
+  model: HeyGen Avatar IV, eleven_v3
+  detail: >-
+    Instead of one long take, three section takes were cut sample-exact from the final voice
+    (desk, loft and comment), costing 22 HeyGen credits against 52 estimated. Instagram dates the
+    post Saturday 17 October.
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep02/MDL_CR_Ep02_generation_log_v01.md
+
+- date: 2026-10-25
+  title: Made Episode 3, The blue folder, with a second voice
+  tools: [higgsfield, codex, elevenlabs, heygen, instagram]
+  model: GPT Image 2.5 Flare, eleven_ttv_v3, eleven_v3, HeyGen Avatar IV
+  detail: >-
+    One Higgsfield API call made the new rented-flat still, which passed first time. Theo spoke
+    for the first time as a phone voice note in his own designed voice, and every house shot was
+    labelled "One day: ..." so the fictional timeline stayed honest.
+  prompt: mv-flat-still
+  media: [mv-ep03-flat, mv-ep03-vines-nov]
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep03/MDL_CR_Ep03_generation_log_v01.md
+
+- date: 2026-11-01
+  title: Made Episode 4, The empty map, Instagram only
+  tools: [codex, higgsfield, heygen, elevenlabs, instagram]
+  model: GPT Image through Codex, Seedance 2.5 image-to-video, HeyGen Avatar IV
+  detail: >-
+    Five winter stills came from Codex at no credit cost, three 5 s Seedance clips from the
+    Higgsfield API and five HeyGen section takes from the flat still. Independent QA failed the
+    long cut on two items, both fixed in v02. TikTok was locked out, so it went to Instagram only.
+  prompt: mv-lane-clip
+  media: [mv-ep04-vines-dec, mv-ep04-lane-clip, mv-ep04-avatar-iv-frame]
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep04/MDL_CR_Ep04_generation_log_v01.md
+
+- date: 2026-12-15
+  title: Moved the series into a private repository and outlined all 52 episodes
+  tools: [claude-code, claude]
+  model: Claude Opus 5.5
+  detail: >-
+    After a six-week gap the whole working folder went into the private repo
+    ciscosurplus/mara-veyre with a status summary of the four posted episodes. A series outline
+    set out all 52 episodes, from the plot search to the first dinner at dusk, for comment.
+  ref: ~/Downloads/maison-du-lac/10_Creator/Mara_Veyre_Series_Outline_v01.docx
+
+- date: 2026-12-15
+  title: Made and posted Episode 5, Hire the question
+  tools: [higgsfield, nano-banana, heygen, elevenlabs, claude, gemini, instagram]
+  model: Nano Banana Pro, Seedance 2.5, HeyGen Avatar 6 Turbo, eleven_v3
+  detail: >-
+    The architect Lucie Borel got her own text-only identity anchor before any scene was made.
+    The Episode 2 to 4 edits were missing, so the lip-sync base was frame 0 of an original
+    Episode 4 HeyGen take, animated with Avatar 6 Turbo at low motion. Claude and Gemini reviews
+    shaped the ending and the matched pointing gestures.
+  prompt: mv-lucie-anchor
+  media: [mv-lucie-anchor, mv-ep05-tractor-wide, mv-ep05-tyre, mv-ep05-avatar6-frame, mv-ep05-cover, mv-ep05-reel-architects]
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep05/final/MDL_CR_Ep05_production_notes_v01.md
+
+- date: 2026-12-15
+  title: Relaunched the Instagram profile
+  tools: [instagram, elevenlabs, heygen]
+  model: HeyGen Avatar 6 Turbo
+  detail: >-
+    The display name became "Mara Veyre | AI Dream Home", the bio and all five captions were
+    rewritten, and a 20 s trailer and a 12 s four-moods comparison went live. The trailer used
+    one short voice session and a six-second talking insert.
+  ref: ~/Downloads/maison-du-lac/10_Creator/instagram/relaunch/README.md
+
+- date: 2026-12-16
+  title: Approved the plan for Episodes 6 to 52 and made Episode 6
+  tools: [claude, antigravity, gemini, elevenlabs, heygen]
+  model: Gemini 4 Neon, HeyGen Avatar 6 Turbo, eleven_v3
+  detail: >-
+    Series bible v03 and the scripts for Episodes 6 to 10 received editorial approval. Episode 6
+    reused existing stills and clips with no new picture orders; Antigravity with Gemini reviewed
+    the pictures. The English "Roll" cue for Rolle was replaced with a two-syllable edit of Mara's
+    own voice before release.
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep06/final/MDL_CR_Ep06_production_notes_v01.md
+
+- date: 2026-12-17
+  title: Posted Episodes 6 and 7 on the first day of a daily run
+  tools: [instagram, heygen, elevenlabs]
+  model: HeyGen Avatar 6 Turbo, eleven_v3
+  detail: >-
+    Episode 6 went live at 07:24 UK and Episode 7 the same evening. Gray asked for a subtler score
+    on Episode 7, and its story date chip was corrected from March 2027 to December 2026 so it
+    ran on from Episode 6 with no time jump.
+  ref: ~/Downloads/maison-du-lac/10_Creator/MDL_CR_Posting_Log.md
+
+- date: 2026-12-17
+  title: Made Episodes 8 and 9 and scheduled them
+  tools: [higgsfield, nano-banana, heygen, elevenlabs, claude, gemini, instagram]
+  model: Nano Banana Pro, Seedance 2.5, HeyGen Avatar 6 Turbo, eleven_v3
+  detail: >-
+    The winegrower Elise Doret got a text-only anchor before her scene on the lane. Episode 8 was
+    scheduled for 18 December and Episode 9 for 19 December. Both used one voice take and one
+    lip-sync take, about 21 HeyGen credits each.
+  prompt: mv-elise-anchor
+  media: [mv-elise-anchor, mv-ep08-reel-elise]
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep08/final/MDL_CR_Ep08_production_notes_v01.md
