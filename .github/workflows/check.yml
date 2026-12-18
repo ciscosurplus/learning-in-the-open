@@ -27,7 +27,7 @@ jobs:
         run: |
           npm run build:public
           if grep -rlE 'kuca-adria|/Users/|~/Downloads|/family/|chippy-and-tinker|tools-homepage|meraki-espresso' dist ||
-             test -d dist/media/chippy-and-tinker || test -d dist/media/tools-homepage || test -d dist/media/meraki-espresso; then
+             test -d dist/media/muse || test -d dist/media/chippy-and-tinker || test -d dist/media/tools-homepage || test -d dist/media/meraki-espresso; then
             echo "The public build contains work that needs approval or a local path." >&2
             exit 1
           fi

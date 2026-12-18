@@ -2,7 +2,7 @@
   title: Made the first DJ set, a nineties warehouse rave
   tools: [muse]
   detail: Muse made a 20-second portrait video (720 x 1280) of a warehouse DJ booth, with a man at the decks beside the Muse avatar, and saved it to Photos as nineties-warehouse-rave.mp4 at 09:43. The request itself is not kept on the Mac.
-  media: [muse-warehouse-rave-still]
+  media: [muse-warehouse-rave]
   ref: Photos library asset D056D598-5679-45F9-A983-B47E36E07947 (nineties-warehouse-rave.mp4)
 
 - date: 2026-12-18
@@ -11,7 +11,7 @@
   model: Muse Spark
   detail: A one-line chat request at 09:31 asked for a follow-up with a massive crowd and Gray and Muse together in Ibiza at sunset. Muse returned a 20-second landscape video (1280 x 720) named "Ibiza sunset DJ set" at 09:34, describing it as "you and me back-to-back, drop at ten seconds with the confetti". Muse Spark is the assistant model the app logged for the reply.
   prompt: ibiza-sunset-dj-set
-  media: [muse-ibiza-sunset-still]
+  media: [muse-ibiza-sunset]
   ref: ~/Library/Caches/com.meta.endo/HatchEmbedDurableCache/chat-main-transcript.json
 
 - date: 2026-12-18

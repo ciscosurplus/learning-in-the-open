@@ -283,3 +283,20 @@ main>.page-head.tool-head {padding-bottom:24px!important}
 .tool-example:hover span {text-decoration:underline}
 html[data-page=content] main>.tool-head+#all {padding-top:40px}
 @media(max-width:1023px){.tool-example img{display:none}.tool-example{margin-bottom:0}}
+
+/* Show the two Muse sets at their recorded aspect ratios, including on phones. */
+.set-pair {display:grid;grid-template-columns:1fr 2.5fr;gap:16px;align-items:end}
+.set-pair a {display:grid;gap:5px;min-width:0;font-size:15px}
+.set-pair strong {font-weight:500;font-size:17px;line-height:1.25}
+@media(min-width:621px){.set-pair a {grid-template-rows:subgrid;grid-row:span 3;row-gap:5px}.set-poster {align-self:end}}
+.set-poster {display:grid;place-items:center;overflow:hidden;border-radius:var(--r-md);margin-bottom:6px}
+.set-poster img,.set-poster .play {grid-area:1/1}
+.set-poster img {width:100%;height:auto;transition:transform .3s}
+.set-poster .play {position:relative;box-shadow:0 1px 16px #0003}
+.set-pair a:hover img {transform:scale(1.025)}
+@media(max-width:620px){
+  .set-pair {grid-template-columns:1fr 1.85fr;gap:12px;align-items:start}
+  .set-pair a {font-size:13px}
+  .set-pair strong {font-size:15px}
+  .set-poster .play {width:38px;height:38px}
+}

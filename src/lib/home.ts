@@ -71,10 +71,10 @@ export const exercises: Record<string, Exercise> = {
     tryIt: 'Save your camera position before revising a model. Render the same untextured view after the edit and mark what moved before paying for polished pictures.',
   },
   muse: {
-    prompt: 'ibiza-sunset-dj-set',
+    prompt: 'ibiza-sunset-dj-set', image: 'muse-ibiza-sunset',
     topic: 'Film', title: 'Direct a DJ set with a one-line brief',
-    question: 'Would this clip fit the screen you have in mind?',
-    answer: 'The warehouse set came back portrait and the Ibiza set landscape. Both ran for 20 seconds. The Ibiza prompt left the frame shape open.',
+    question: 'What fits in the frame at the drop?',
+    answer: 'At ten seconds the portrait shot closes in on Muse. The wide Ibiza shot has room for both DJs and the confetti, then opens out to the crowd. The follow-up prompt left the shape of the frame open.',
     tryIt: 'Name the venue, time of day, crowd, performers and frame shape in one sentence. Change only the venue for the second take and check the framing.',
   },
 };

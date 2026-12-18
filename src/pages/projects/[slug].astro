@@ -36,6 +36,9 @@ const usedPrompts = p.prompts;
 const host = (url: string) => url.replace(/^https:\/\//, '').replace(/\/$/, '');
 
 const editions = p.slug === 'chippy-and-tinker' ? films(site) : [];
+const warehouse = p.media.find(m => m.id === 'muse-warehouse-rave');
+const ibiza = p.media.find(m => m.id === 'muse-ibiza-sunset');
+const sets = warehouse && ibiza ? [warehouse, ibiza] : [];
 const exercise = exercises[p.slug];
 const example = p.comparisons.find(c => c.id === exercise?.comparison);
 const practice = exercise && (!exercise.comparison || example) ? exercise : null;
@@ -82,7 +85,17 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
           </details>
           {p.liveUrl && <a class="plain-link" href={p.liveUrl} rel="noopener">Open {host(p.liveUrl)}{p.slug === 'tools-homepage' ? ' (login required)' : ''} ↗</a>}
         </div>
-        {editions.length ? (
+        {ibiza && warehouse ? (
+          <div class="span-6 start-7 film-editions">
+            <a class="screen" data-play href={ibiza.file}>
+              <img src={ibiza.thumb} alt="" width={ibiza.width} height={ibiza.height} fetchpriority="high" />
+              <div class="screen-info"><span class="play" aria-hidden="true">▶</span>
+                <strong>{ibiza.title}</strong><time>0:20</time>
+              </div>
+            </a>
+            <a class="plain-link" data-play href={warehouse.file}>▶ {warehouse.title} · 0:20</a>
+          </div>
+        ) : editions.length ? (
           <div class="span-6 start-7 film-editions" id="films">
             <a class="screen" data-play href={editions[0].src} data-captions={editions[0].captions}>
               <img src={editions[0].poster} alt="" width="1280" height="720" fetchpriority="high"/>
@@ -112,7 +125,7 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
       <div>
         <p class="kicker">Try it · {practice.topic}</p>
         <h2 id="practice-h">{practice.question}</h2>
-        <p>{example ? 'Move the slider to inspect both versions. Make your guess, then check what we found.' : 'Study the frame and make your guess, then check what we found.'}</p>
+        <p>{sets.length ? 'Play both sets with sound. Pause each at ten seconds and check who is still in view.' : example ? 'Move the slider to inspect both versions. Make your guess, then check what we found.' : 'Study the frame and make your guess, then check what we found.'}</p>
         <details class="answer">
           <summary>Reveal the lesson</summary>
           <p>{practice.answer}</p>
@@ -123,7 +136,20 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
           {prompt && <a class="plain-link" href={`#prompt-${prompt.id}`}>See the prompt ↓</a>}
         </details>
       </div>
-      {example ? <Compare comparison={example} practice /> : cover && <Thumb media={cover}/>}
+      {sets.length ? (
+        <div class="set-pair">
+          {sets.map(m => (
+            <a data-play href={m.file} aria-label={`Play ${m.title}, ${duration(m.duration)}`}>
+              <span class="set-poster">
+                <img src={m.thumb} width={m.width} height={m.height} alt="" loading="lazy" />
+                <span class="play" aria-hidden="true">▶</span>
+              </span>
+              <strong>{m.title}</strong>
+              <span class="muted">{m.height > m.width ? 'Portrait' : 'Landscape'} · {Math.round(m.duration ?? 0)}s</span>
+            </a>
+          ))}
+        </div>
+      ) : example ? <Compare comparison={example} practice /> : cover && <Thumb media={cover}/>}
     </div>
   </section>}
 

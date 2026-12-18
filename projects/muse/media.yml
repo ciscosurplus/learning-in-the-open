@@ -9,9 +9,8 @@
   caption: Poster frame from the first 20-second Muse DJ set, a man at the decks beside the Muse avatar in a warehouse.
   width: 326
   height: 580
-  featured: true
   approval: needed
-  approval_reason: Shows a real person's likeness, the man at the decks (likely Gray)
+  approval_reason: Shows Gray at the decks with the Muse avatar.
 
 - id: muse-ibiza-sunset-still
   title: Ibiza sunset DJ set, poster frame
@@ -25,6 +24,35 @@
   caption: Poster frame from the follow-up set, the crowd facing the sea at sunset in Ibiza.
   width: 640
   height: 360
-  featured: true
   approval: needed
   approval_reason: Still from a video that shows Gray's likeness at the decks
+
+- id: muse-warehouse-rave
+  title: Nineties warehouse rave
+  kind: video
+  file: media/muse/muse-warehouse-rave.mp4
+  thumb: media/muse/muse-warehouse-rave-poster.jpg
+  original: Photos library asset D056D598-5679-45F9-A983-B47E36E07947 (nineties-warehouse-rave.mp4)
+  date: 2026-12-17
+  tools: [muse]
+  caption: The portrait frame keeps the decks in sight as Gray and Muse trade a glance. Watch how close the camera gets to Muse halfway through.
+  width: 720
+  height: 1280
+  duration: 20
+  approval: needed
+  approval_reason: Shows Gray at the decks with the Muse avatar.
+
+- id: muse-ibiza-sunset
+  title: Ibiza sunset DJ set
+  kind: video
+  file: media/muse/muse-ibiza-sunset.mp4
+  thumb: media/muse/muse-ibiza-sunset-poster.jpg
+  original: Photos library asset 5126CDC0-20CB-495A-834D-2E32EB486B72 (ibiza-sunset-dj-set.mp4)
+  date: 2026-12-18
+  tools: [muse]
+  caption: Listen for the drop at ten seconds. As the confetti clears, the camera pulls back to show the crowd, the stage and the sea.
+  width: 1280
+  height: 720
+  duration: 20
+  approval: needed
+  approval_reason: Shows Gray at the decks with the Muse avatar.

@@ -21,5 +21,5 @@
 - date: 2026-12-18
   title: Export each finished set to a folder straight away
   kind: next
-  body: Neither video is in a folder on the Mac. Muse keeps its copy in its cloud workspace and iCloud Photos holds the saved copy with only a small preview downloaded, so trimming or archiving a set first means exporting the original from Photos.
+  body: At first the Mac held only poster frames. Exporting the unmodified originals from Photos brought back both full sets with stereo sound. Save that export alongside the prompt while the session is still fresh.
   tools: [muse]
