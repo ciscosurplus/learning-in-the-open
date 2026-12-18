@@ -1,0 +1,8 @@
+- id: th-banner-day-night
+  title: Launcher banner, day against night
+  kind: other
+  before: th-launcher-day
+  after: th-launcher-night
+  before_label: Day, the first image
+  after_label: Night, an edit of the day image
+  note: The night banner was made by giving the generator the day image and asking it to keep the composition and change only the light and colours. Because the mountain, tower and horizon line up, switching the theme changes the mood without the scene moving.

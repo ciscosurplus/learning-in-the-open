@@ -1,0 +1,25 @@
+{
+ "palettes": [
+  "clay-pine"
+ ],
+ "types": [
+  "newsreader"
+ ],
+ "dealt": [
+  "newsreader",
+  "red-hat",
+  "onest"
+ ],
+ "moments": [
+  {
+   "id": "photo-chapters",
+   "at": "2026-12-18T10:05:19.423Z",
+   "seed": "0cdd4af5"
+  },
+  {
+   "id": "picture-develops",
+   "at": "2026-12-18T10:05:19.423Z",
+   "seed": "0cdd4af5"
+  }
+ ]
+}

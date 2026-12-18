@@ -1,0 +1,92 @@
+- id: mdl-cmp-s01-clay-anchor
+  title: The Test, clay pass against the style anchor
+  kind: sketch-vs-render
+  before: mdl-s01-clay
+  after: mdl-s01-test-v1
+  before_label: Clay pass from the Blender model
+  after_label: Style frame V1, Codex image generation
+  note: >-
+    The image model was told to treat the clay as the exact geometry and camera and only add materials and
+    light. The main supports and the lake horizon broadly held; the ceiling edge shifted, the furniture was
+    rebuilt and the Mont Blanc summit came out larger than the computed skyline.
+
+- id: mdl-cmp-s02-geography
+  title: From the vineyards, before and after the geography fix
+  kind: before-after-feedback
+  before: mdl-s02-first-test
+  after: mdl-s02-vineyards-blue-hour
+  before_label: First test, lake and Alps behind the house
+  after_label: Uphill correction, lake behind the camera
+  note: >-
+    This camera looks uphill, so the lake should be behind the photographer. The fix was a per-camera backdrop
+    sentence in the prompt saying what rises behind the house and what must not appear.
+
+- id: mdl-cmp-s10-first-final
+  title: Infinity pool, first render against final
+  kind: first-vs-final
+  before: mdl-s10-pool-v01
+  after: mdl-s10-pool-v02
+  before_label: First render, Codex built-in, 1672 px
+  after_label: Final, GPT Image 2.5 at native 4K
+  note: >-
+    The clay pass for this shot is only flat bands, which made Nano Banana Pro invent new layouts twice. GPT
+    Image 2.5, with the corrections written as percentages of the frame height, put the pool edge, terrace and
+    horizon on the model's lines and lifted the edge-F1 score from 0.186 to 0.483.
+
+- id: mdl-cmp-s12-first-final
+  title: Winter sun, first render against final
+  kind: first-vs-final
+  before: mdl-s12-winter-v01
+  after: mdl-s12-winter-v02
+  before_label: First render, Codex built-in, 1672 px
+  after_label: Final, Nano Banana Pro at native 4K
+  note: >-
+    The final asks for a monolithic sofa and long, sharp sun patches from a 20 degree sun. The light now proves
+    the passive solar point, but two columns moved slightly inboard and a glass balustrade appeared, both logged
+    as known flaws.
+
+- id: mdl-cmp-s13-clay-section
+  title: Section perspective, clay cut against render
+  kind: sketch-vs-render
+  before: mdl-s13-clay
+  after: mdl-s13-section
+  before_label: Clay pass cut along section A-A
+  after_label: Final, GPT Image 2.5 at native 4K
+  note: >-
+    The cut walls had to stay flat white and the earth one flat tone. GPT Image 2.5 matched the cut profile to
+    within 4 px for 98.8 percent of its boundary, after two Nano Banana Pro attempts added furniture and
+    replaced the vineyard with lake.
+
+- id: mdl-cmp-drone-kling-seedance
+  title: Aerial sweep, Kling 4.5 Preview against Seedance 2.5
+  kind: model-vs-model
+  before: mdl-drone-seedance-still
+  after: mdl-drone-kling-still
+  before_label: Seedance 2.5, 7.6 out of 10, about 4.56 USD
+  after_label: Kling 4.5 Preview, 9.4 out of 10, about 1.38 USD
+  note: >-
+    Same prompt, same start frame, frames taken 6.5 seconds in. The prompt asked for a rising arc that pulls
+    back; Kling climbed from about 18 to 28 degrees above the roof, while Seedance flattened to about 13 degrees.
+    The full four-way comparison is in the video mdl-drone-four-way.
+
+- id: mdl-cmp-pavilion-revision
+  title: Pavilion living room, first version against revision 02
+  kind: before-after-feedback
+  before: mdl-pavilion-living-v01
+  after: mdl-pavilion-living-v02
+  before_label: First Blender version
+  after_label: Revision 02, furnished to match the renders
+  note: >-
+    The revision copied the low sofa, wool throw and oak table from the S05, S06 and S12 renders and took out
+    the extra reading chair, lamp and planter to open the view to the lake.
+
+- id: mdl-cmp-noon-june-december
+  title: Noon light, midsummer against midwinter
+  kind: other
+  before: mdl-noon-june
+  after: mdl-noon-december
+  before_label: June noon, sun at 67 degrees
+  after_label: December noon, sun at 20 degrees
+  note: >-
+    Same camera in the real-time model with a shadow pass through the house mesh. It answers why the roof
+    projects 3 m: shade in summer, low sun reaching into the room in winter.

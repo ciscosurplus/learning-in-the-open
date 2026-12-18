@@ -1,0 +1,12 @@
+[
+  {
+    "check": "card-layout",
+    "target": "div.group:nth-of-type(1) > div.grid.pgrid",
+    "reason": "The project index is one list of peers: each card is one project with its own cover render, title, kind, status, dates and counts, drawn one way on purpose like a shop's goods. Varying the cards would rank projects the record treats as equal."
+  },
+  {
+    "check": "card-layout",
+    "target": "div.group:nth-of-type(2) > div.grid.pgrid",
+    "reason": "The second row of the same project index (the brief asks for every project with cover, title, kind, status, dates and counts); the same card as the first row by design, not a feature grid."
+  }
+]

@@ -1,0 +1,67 @@
+- id: ct-skirt-vanish-fix
+  title: The dance, skirt lost against skirt kept
+  kind: before-after-feedback
+  before: ct-dance-skirt-lost
+  after: ct-dance-skirt-kept
+  before_label: Revised dance, Seedance 2.5, frame 108
+  after_label: Next take, Seedance 2.5, frame 108
+  note: >-
+    Two takes of the same dance a couple of minutes apart. In the first, Tinker's skirt vanishes mid-spin and
+    the cut built on it looks patched. The second kept the skirt through every turn and is the dance in the
+    film. The lesson: check costumes through every turn and every move closer.
+
+- id: ct-goodbye-height
+  title: The goodbye, Chippy too short against level
+  kind: before-after-feedback
+  before: ct-goodbye-first
+  after: ct-goodbye-final
+  before_label: First goodbye, made after the first dance
+  after_label: Final goodbye, made from Farewell-v3
+  note: >-
+    Gray noticed Chippy had become shorter. Rather than patch the goodbye, the dance was redone first and its
+    last frame became the reference for a new goodbye, with Chippy level or slightly taller.
+
+- id: ct-farewell-first-final
+  title: Farewell reference, first against version 3
+  kind: first-vs-final
+  before: ct-farewell-v1
+  after: ct-farewell-v3
+  before_label: First version, end of the first dance
+  after_label: Version 3, the last frame of the corrected dance
+  note: >-
+    The reference each goodbye was built from. Version 3 matches the end of the corrected dance at frame 911,
+    with Chippy slightly taller on the right and Tinker in her skirt on the left. Version 2 sits between them.
+
+- id: ct-landing-ref-to-shot
+  title: The reference still against the shot it led to
+  kind: other
+  before: ct-landing-ref
+  after: ct-landing-shot
+  before_label: Image 3, the last frame of the friends shot
+  after_label: Last frame of the landing take
+  note: >-
+    The friends were asked to part and leave a clear patch of snow, and that frame went in as the place
+    reference for the landing. The take keeps the tree, presents and friends, and ends on Chippy in the snow
+    with Tinker giving him a hand.
+
+- id: ct-doll-to-elf
+  title: The real doll against the elf in the film
+  kind: other
+  before: ct-doll-chippy
+  after: ct-chippy-ai-crop
+  before_label: Gray's phone photo, image 1 in every prompt
+  after_label: Chippy in the goodbye, enlarged copy
+  note: >-
+    Every prompt said to use only the dolls from the photos, and the later ones to ignore the tiles. The painted eyes,
+    collar, hat and soft red limbs carried through, with a smoother face than the real doll.
+
+- id: ct-plain-vs-enlarged
+  title: Plain enlargement against the Real-ESRGAN copy
+  kind: other
+  before: ct-faces-plain
+  after: ct-faces-enlarged
+  before_label: Draft take, enlarged plainly
+  after_label: Real-ESRGAN mixed two to one with a plain enlargement
+  note: >-
+    The takes were 480p drafts. For the 1080p complete edition the clips were enlarged on the Mac with
+    Real-ESRGAN and mixed two to one with a plain enlargement, at no cost. Look at the eyes, lashes and hat felt.

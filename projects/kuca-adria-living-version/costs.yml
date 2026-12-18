@@ -1,0 +1,34 @@
+- date: 2026-12-14
+  tools: [higgsfield]
+  amount: 12.75
+  unit: USD
+  what: "Tour film, eight Happy Wan shots (51 seconds), each as a 480p draft at US$0.05 a second and a 1080p finish at US$0.20 a second, against a US$45 ceiling. Estimated from the rates in the API reference, not read from an invoice."
+  ref: 11_Research/KA_RES_LV_runlog_v01.md
+
+- date: 2026-12-14
+  tools: [higgsfield]
+  amount: 8.25
+  unit: USD
+  what: "The Journey Home re-cut, five Happy Wan shots (33 seconds) at the same draft and finish rates, against a US$55 ceiling. Estimated from the rates in the API reference."
+  ref: 11_Research/KA_RES_LV_runlog_v01.md
+
+- date: 2026-12-14
+  tools: [elevenlabs]
+  amount: 113
+  unit: credits
+  what: One take in the Oliver voice of the four new tour lines for d09, against a 1,700-credit narration ceiling.
+  ref: 11_Research/KA_RES_LV_runlog_v01.md
+
+- date: 2026-12-14
+  tools: [elevenlabs]
+  amount: 265
+  unit: credits
+  what: One take in the Jessica voice of eleven audio-description lines, an audition later set aside for voice continuity.
+  ref: 11_Research/KA_RES_LV_runlog_v01.md
+
+- date: 2026-12-14
+  tools: [elevenlabs]
+  amount: 309.5
+  unit: credits
+  what: One take in the Alice voice of the replacement audio-description lines, matching the voice of the original described film; 574.5 description credits in all against a 2,300 ceiling.
+  ref: 11_Research/KA_RES_LV_runlog_v01.md

@@ -1,0 +1,119 @@
+- id: ct-a-first-flight
+  title: Shot A, the first flight home
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5, Omni Reference, Draft 480p
+  prompt: |
+    Chippy, the boy doll from @image1, has warm brown cheeks and a small moulded smile. Tinker, the girl doll from @image2, has rosy cheeks, side-swept brown hair and red lips. Keep their distinct blue-eyed painted faces, tall red felt hats, white pointed collars, white mittens and long soft red legs. Use only the dolls from those photos. Match the snowy alpine village, deep blue night and warm golden tree lights in @image3.
+
+    One continuous photoreal miniature film shot. Begin on the snowy firs framing the glowing tree in the distance. Tinker sweeps in from the upper left, Chippy follows slightly lower on the right. Track backwards just ahead of the two flying dolls for a clear three-quarter view of both smiling faces. Tinker dips her shoulder into a playful banking turn. Chippy copies her a beat late, his floppy legs swinging wide. Keep them in separate lanes. They sweep past the lens towards the tree, trailing a few gold sparks. Only these two dolls in flight. No dialogue, captions or text.
+  notes: >-
+    The first of seven shots in the original plan, with Flight.jpg from the village clip as image 3. The plan
+    said to run it first and check both faces were recognisable and the tiled room was gone. Its first
+    paragraph was repeated in every shot with both elves.
+  media: [ct-flight-end]
+
+- id: ct-c-friends-scarves
+  title: Shot C, the friends, first version
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5, Omni Reference, Draft 480p
+  prompt: |
+    Use @image1 as the location for a continuous ground-level shot at doll height in the same snow-covered square. The lower branches of the huge tree glow above wrapped presents. Warm chalet windows in the background. Six small handmade felt elf dolls in red and green are already dancing in the snow. A friend in a green knitted scarf spots something high to camera left, stops mid-step and points up. A second friend in a gold scarf waves both mittens. The others cheer and part to leave a clear landing space between them. The two returning elves are still off screen. Photoreal miniature cinematography. No writing or captions.
+  notes: >-
+    This one used only the village still, with no doll photos. Gray wanted the friends to look like the same
+    kind of elf, so the scarves were dropped for matching suits and skirts in the next version.
+
+- id: ct-c-friends-skirts
+  title: Shot C, the friends, revised
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5, Omni Reference, Draft 480p
+  prompt: |
+    Match the photographed dolls in @image1 (boy) and @image2 (girl). Keep the painted blue eyes, moulded smiles, red felt suits, tall red hats, white pointed collars, white mittens and long red legs. All boys wear their original red suits throughout. Film one continuous shot at doll height beneath the golden tree in @image3. Match the blue evening snow, warm chalet windows and wrapped presents. Photoreal miniature set, soft falling snow, no writing or captions.
+    Use the two doll photos as design references for six friends. Tinker and Chippy are still off screen. Three boy dolls clap as three girl dolls twirl in the snow. Each girl wears a short, flared white felt skater skirt with embroidered silver and icy-blue snowflakes and a fine silver hem over the red suit. The hems lift slightly as they spin and settle when they stop.
+    At 1.5 seconds a boy stops mid-clap and points high to camera left. The others follow his gaze. At 2.5 seconds the group splits to either side, waving up at their returning friends. End on a clear patch of snow in the middle. A gentle push forward keeps all six dolls and their feet in view. No dialogue or music.
+  notes: >-
+    From the skirt revision sheet, which said to generate it first and check the three skirts as the girls
+    turn. The last frame of the take became Landing.png, the place reference for the landing.
+  media: [ct-landing-ref]
+
+- id: ct-s03-landing
+  title: Shot S03, the landing
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5, Omni Reference, Draft 480p
+  prompt: |
+    Use only the dolls from @image1 and @image2. Ignore everything else in those two photos: no tiles, no bathroom. Chippy is the boy in @image1, warm brown cheeks, on screen right. Tinker is the girl in @image2, rosy cheeks, short side-swept brown hair tucked under her hat and clear of her shoulders, on screen left. Both wear plain red felt suits, tall red hats, white pointed collars and white mittens. Tinker has no skirt. Match the friends, snow, tree and light in @image3. Photoreal miniature set.
+    One continuous low, wide shot. Tinker glides down from the upper left and lands lightly on both feet. Chippy swoops down from the right a beat late, legs out in front, and lands on his bottom in a soft puff of snow. Tinker offers him a mitten. Chippy looks up at her and grins. Hold both faces in view. No dialogue, music, writing or captions.
+  notes: >-
+    The studio's version for remaking the shot: the skirt revision prompt with Gray's later corrections to hair
+    and position added. The exact text used for the take was not recorded. Pass or fail: Tinker left with no
+    skirt, hair short, Chippy seated at the end with the mitten offered.
+  media: [ct-landing-shot, ct-landing-take]
+
+- id: ct-e2-gift
+  title: Shot E2, a skirt for Tinker
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5, Omni Reference, Draft 480p
+  prompt: |
+    [...] Only two girl dolls in a close shot from hats to knees. Keep Chippy off screen. Tinker, the girl from @image2, stands on the left in her original plain red suit without a skirt. Her friend on the right wears a short, flared white felt skater skirt with embroidered silver and icy-blue snowflakes and a fine silver hem over the red suit. The friend holds out a second matching skirt by its waistband. One large silver snowflake sits in the middle of the front panel.
+    Tinker takes the gift in both mittens, holds it flat against her waist and looks down at the embroidered snowflake. A tree light glints on the silver thread. She looks up at her friend and smiles. End with the skirt still held against Tinker’s waist, its hem visible. The friend keeps her own skirt on. No dressing or transformation in this shot. No dialogue or music.
+  notes: >-
+    The shot added by the skirt revision so the costume change happens in the story, not mid-move. The opening
+    paragraph shared by every shot is cut. The edit used four seconds and closed on the snowflake.
+  media: [ct-gift-ref]
+
+- id: ct-s06-dance
+  title: Shot S06, the corrected dance
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5, Omni Reference, Draft 480p
+  prompt: |
+    Use only the dolls from @image1 and @image2. Ignore everything else in those two photos: no tiles, no bathroom. Tinker is the girl in @image2, rosy cheeks, short side-swept brown hair tucked under her hat, on screen left. Chippy is the boy in @image1, warm brown cheeks, plain red suit, on screen right, level with Tinker or slightly taller. From the first frame to the last Tinker wears her short flared white felt skirt with a scalloped silver hem and a large icy-blue snowflake at the front. Match the snow, tree and light in @image3. Photoreal miniature set.
+    One continuous shot. Start close on the snowflake and pull back. Tinker gives one happy twirl. The skirt flares, then settles, and stays on throughout. They kick up a little snow, Chippy one beat late. They come together side by side, facing the camera, hats and feet in view. Hold.
+  notes: >-
+    The studio's version for remaking the dance, with the height and skirt corrections written in after both
+    went wrong. The exact text used for the takes was not recorded. Pass or fail: skirt there in every frame,
+    Chippy at least as tall as Tinker, both facing the camera at the end.
+  media: [ct-dance-corrected]
+
+- id: ct-s07-goodbye
+  title: Shot S07, the goodbye
+  date: 2026-12-14
+  tools: [higgsfield]
+  model: Seedance 2.5, Omni Reference, Draft 480p, sound on
+  prompt: |
+    Use only the dolls from @image1 and @image2. Ignore everything else in those two photos: no tiles, no bathroom. Tinker is the girl in @image2, rosy cheeks, short side-swept brown hair tucked under her hat, on screen left in her white snowflake skirt. Chippy is the boy in @image1, warm brown cheeks, plain red suit, on screen right, slightly taller. Match @image3 for both dolls, their heights, the skirt, the snow and the light. Photoreal miniature set.
+    One steady two-shot, moving slowly closer. Both look straight into the lens. Friends dance softly out of focus behind. Tinker alone, in a bright young British girl's voice, says "Merry Christmas, [child 1]!" Chippy alone, in a cheerful young British boy's voice, says "Merry Christmas, [child 2]!" Together they say "See you next year!" They blow a kiss with their mittens. Small natural mouth movements. Clear voices, no music, writing or captions.
+  notes: >-
+    Image 3 was Farewell-v3, the last frame of the corrected dance. The real names are pasted in from a private
+    file and never saved with the prompt. The take says both names, so it is shown here only as a still.
+  media: [ct-goodbye-final, ct-farewell-v3]
+
+- id: ct-codex-first-session
+  title: First message to Codex after the handover
+  date: 2026-12-14
+  tools: [codex]
+  prompt: |
+    Read AGENTS.md and PROJECT_HANDOVER.md. Check the current MP4 and the corrected dance reference. Tell me which cut you would use, what changed in the last two scenes and whether anything is missing for a future edit. Leave all media untouched and spend no credits.
+  notes: >-
+    The opening line suggested in the original handover, written to carry the finished film into Codex with
+    its rules, continuity notes and Gray's working preferences in three Markdown files.
+
+- id: ct-complete-brief
+  title: Brief for the complete edition
+  date: 2026-12-14
+  tools: [hyperframes, codex]
+  prompt: |
+    You are the director and editor. Build one end to end film in this folder as a single HyperFrames project, ready to render on this Mac. It is a family Christmas film by [the maker], for two children, watched on a TV and on phones. It must feel like the opening and closing of a real Christmas feature: warm, magical, restrained, beautifully typeset.
+    [...]
+    They must never be typed into any file here. Declare two string variables, `child1` and `child2`, with the defaults "[child 1]" and "[child 2]", and use them everywhere a name shows. The real names are passed at render time with `--variables-file`.
+    [...]
+    - The title typography is the thing people will remember. Choose the typeface with care (fonts must be local files or ones HyperFrames bundles), kern it, light it. Gold that looks like metal in warm light, not a flat yellow gradient.
+    - Avoid: generic snow dots on a flat gradient, neon glow, drop shadows on everything, centred text that just fades in and out, default easing, lens flare clip art, more than two typefaces.
+  notes: >-
+    The brief for the local build: format, footage, order, sound levels, quality bar and the rule for names. The
+    credited maker's name is replaced with [the maker]. A second set of notes followed after the first draft.
+  media: [ct-title-card, ct-cast-card]

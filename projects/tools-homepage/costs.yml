@@ -1,0 +1,23 @@
+# Plan prices recorded in src/data/tools.yaml. Only plan names and prices;
+# other plans in the file have no price recorded.
+
+- date: 2026-12-12
+  tools: [gemini, google-flow, ai-studio, antigravity, youtube]
+  amount: 79.99
+  unit: GBP
+  what: Google AI Ultra plan, per month. The data file lists Google Flow, Google AI Studio, Antigravity and YouTube Premium Family as included with it.
+  ref: src/data/tools.yaml
+
+- date: 2026-12-12
+  tools: [chatgpt]
+  amount: 89
+  unit: GBP
+  what: ChatGPT Pro 100 plan, per month.
+  ref: src/data/tools.yaml
+
+- date: 2026-12-15
+  tools: [suno]
+  amount: 10
+  unit: GBP
+  what: Suno paid subscription. The data file records no billing period.
+  ref: src/data/tools.yaml

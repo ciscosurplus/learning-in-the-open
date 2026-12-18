@@ -1,0 +1,154 @@
+- date: 2026-09-24
+  title: One text-only anchor, attached to everything
+  kind: worked
+  body: >-
+    Mara's face was invented from a written description alone, then that one image was attached
+    to every later generation with the line "Do not substitute a similar-looking woman". The logs
+    record her on model across Codex, GPT Image 2.5, Nano Banana Pro and two HeyGen engines.
+  tools: [codex]
+  ref: ciscosurplus/mara-veyre/02_Character/MDL_CR_prompt_log_v01.md
+
+- date: 2026-09-24
+  title: Fix a sheet with one targeted line, not a rewrite
+  kind: worked
+  body: >-
+    The first turnaround had both three-quarter views facing right. Adding a single correction
+    that named the direction of each figure fixed it on the next call; the rest of the prompt was
+    left alone.
+  tools: [codex]
+  ref: ciscosurplus/mara-veyre/02_Character/MDL_CR_prompt_log_v01.md
+
+- date: 2026-10-04
+  title: Episode 1 cost about 81,000 ElevenLabs credits
+  kind: cost
+  body: >-
+    With no Higgsfield generation tools available that day, stills (22,400), three clips (50,400),
+    music (5,100) and voice (2,900) all went through ElevenLabs Creative. The rule since then:
+    Higgsfield for stills and clips, ElevenLabs for the voice only, HeyGen for lip-sync only.
+  tools: [elevenlabs, higgsfield]
+  ref: ciscosurplus/mara-veyre/memory/lessons.md
+
+- date: 2026-10-04
+  title: Respell hard names in the voice text only
+  kind: failed
+  body: >-
+    The first take said "Vaud" as "voo". One pickup line with Vaud sent as "Voh" fixed it;
+    captions and on-screen text keep the real spelling. Claude cannot hear audio, so it checked
+    by formant analysis and asked Gray to confirm by ear.
+  tools: [elevenlabs]
+  ref: ciscosurplus/mara-veyre/memory/lessons.md
+
+- date: 2026-10-04
+  title: Finish the voice before the lip-sync
+  kind: worked
+  body: >-
+    The HeyGen take is driven by one exact voice file, so pauses are rebuilt in code first and
+    the edit is timed from the recorded voice, not the script. Any later change to the voice
+    means a new lip-sync take.
+  tools: [heygen, elevenlabs]
+  ref: ciscosurplus/mara-veyre/memory/lessons.md
+
+- date: 2026-10-04
+  title: No generated text in any picture
+  kind: worked
+  body: >-
+    Notebook pages, folders, labels and watch faces are generated blank, and every word on screen
+    is set in type in the edit. Even so, one Episode 2 loft still needed a local retouch to remove
+    letter-like marks on a rafter.
+  ref: ciscosurplus/mara-veyre/memory/lessons.md
+
+- date: 2026-10-17
+  title: Section takes are cheaper than one long take
+  kind: cost
+  body: >-
+    Cutting the final voice into sample-exact sections and sending only the parts where Mara is
+    on screen cost 22 HeyGen credits for Episode 2 against 52 estimated for a full take.
+  tools: [heygen]
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep02/MDL_CR_Ep02_generation_log_v01.md
+
+- date: 2026-10-17
+  title: Watch the edges of every HeyGen take
+  kind: failed
+  body: >-
+    Takes showed blurred hand flashes at the lower-left edge, and in Episode 3 an invented silver
+    ring and rising hands. They were cropped or covered with b-roll; punch-ins above 1.3x looked
+    soft and aged her, so they stay at or below that.
+  tools: [heygen]
+  ref: ciscosurplus/mara-veyre/memory/lessons.md
+
+- date: 2026-10-17
+  title: Send paid jobs with an idempotency key
+  kind: failed
+  body: >-
+    The Higgsfield Python SDK retries POST requests without an idempotency key, so a retry could
+    start and charge a second job. A small helper that sends an Idempotency-Key header and
+    defaults to a dry run replaced it for every paid call.
+  tools: [higgsfield]
+  ref: ciscosurplus/mara-veyre/memory/lessons.md
+
+- date: 2026-10-17
+  title: Faceless stills can cost nothing
+  kind: cost
+  body: >-
+    Gray's personal Codex made portrait stills at 941 x 1672 on the ChatGPT plan, upscaled to
+    1080 x 1920 in the edit. Theo's sheet and the faceless stills for Episodes 2, 3 and 4 came
+    this way; paid image credits went on Mara's face (the loft and flat stills) and on video.
+  tools: [codex]
+  ref: ciscosurplus/mara-veyre/memory/lessons.md
+
+- date: 2026-10-25
+  title: Label every flash-forward
+  kind: worked
+  body: >-
+    The house does not exist yet in the story, so every house shot carries an on-screen "One day:
+    ..." label. House pictures are cropped and panned from existing renders and films, never
+    regenerated, so the architecture stays exact.
+  ref: ciscosurplus/mara-veyre/memory/lessons.md
+
+- date: 2026-11-01
+  title: An independent QA pass catches what the editor misses
+  kind: worked
+  body: >-
+    The Episode 4 QA failed the long cut on a caption cue 0.5 s early and a black band growing to
+    15 px during a notebook push-in. Both were fixed in v02 before posting; the Reel passed as it
+    was.
+  ref: ciscosurplus/mara-veyre/05_Episodes/ep04/MDL_CR_Ep04_final_qa_v01.md
+
+- date: 2026-12-15
+  title: Keep camera originals, not only finished edits
+  kind: next
+  body: >-
+    The Episode 2 to 4 edits and stills were missing from the Mac after the gap. Episode 5 used
+    frame 0 of an original HeyGen take as the new lip-sync base. Next time keep the approved
+    stills with the episode, and avoid extracting each new base from the previous generated take.
+  tools: [heygen]
+  ref: ~/Downloads/maison-du-lac/10_Creator/CLAUDE.md
+
+- date: 2026-12-15
+  title: Only one service gave a real receipt
+  kind: cost
+  body: >-
+    For Episodes 5 to 9 only ElevenLabs returned an itemised debit. HeyGen and Higgsfield figures
+    are calculations from durations, quoted rates or balance changes, and are recorded as such,
+    not as invoices.
+  tools: [elevenlabs, heygen, higgsfield]
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep05/final/MDL_CR_Ep05_production_notes_v01.md
+
+- date: 2026-12-16
+  title: Listen to place names in context before locking audio
+  kind: failed
+  body: >-
+    Sending Rolle as "Roll" produced the English word. Episode 6 was corrected by editing Mara's
+    own recorded syllables into a two-syllable version, with no new voice or lip-sync order, and
+    the old cue was retired.
+  tools: [elevenlabs]
+  ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep06/final/MDL_CR_Ep06_Rolle_revision_v01.md
+
+- date: 2026-12-17
+  title: Check the AI label on the phone after scheduling
+  kind: next
+  body: >-
+    Instagram confirmed each scheduled Reel, but the desktop editor showed the AI label off again
+    after saving. Each queued episode now needs the label checked on mobile before it goes out.
+  tools: [instagram]
+  ref: ~/Downloads/maison-du-lac/10_Creator/MDL_CR_Posting_Log.md

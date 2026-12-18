@@ -1,0 +1,15 @@
+slug: muse
+title: Muse DJ Sets
+summary: Short music videos made by chatting with Muse, Meta's assistant app, with Gray and the Muse avatar playing DJ sets, first in a nineties warehouse and then to a sunset crowd in Ibiza. It showed how far a one-line request goes, and that the finished videos live in Muse's cloud and iCloud Photos rather than in a folder on the Mac.
+kind: music-video
+status: in-progress
+started: 2026-12-17
+updated: 2026-12-18
+order: 7
+source:
+  - ~/Pictures/Photos Library.photoslibrary
+  - ~/Library/Caches/com.meta.endo/HatchEmbedDurableCache/chat-main-transcript.json
+tools: [muse]
+cover: muse-warehouse-rave-still
+approval: needed
+approval_reason: Shows a real person's likeness, Gray at the decks beside the Muse avatar

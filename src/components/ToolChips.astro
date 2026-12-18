@@ -1,0 +1,24 @@
+---
+/* The tools a step, lesson or project used: the real mark where one exists, always the name. */
+import { getSite } from '../lib/content';
+import { iconAt } from '../lib/icons';
+
+interface Props { ids: string[]; link?: boolean; label?: string }
+const { ids, link = false, label = 'Tools' } = Astro.props;
+const site = getSite();
+const tools = [...new Set(ids)].map(id => site.tool(id));
+---
+{tools.length > 0 && (
+  <ul class="chips" aria-label={label}>
+    {tools.map(t => {
+      const icon = iconAt(t.id, 16);
+      const inner = (
+        <>
+          {icon && <img class:list={['chip__icon', { 'ic-ink': icon.ink }]} src={icon.src} alt="" width={icon.width} height={icon.height} loading="lazy" decoding="async" />}
+          <span>{t.name}</span>
+        </>
+      );
+      return <li>{link && t.known ? <a class="chip" href={`/tools/#${t.id}`}>{inner}</a> : <span class="chip">{inner}</span>}</li>;
+    })}
+  </ul>
+)}

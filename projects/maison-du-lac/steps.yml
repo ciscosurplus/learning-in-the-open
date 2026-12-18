@@ -1,0 +1,267 @@
+- date: 2026-03-11
+  title: Wrote the first brief and let NotebookLM illustrate it
+  tools: [notebooklm]
+  detail: >-
+    Design Brief v1 set out a glass pavilion on a rendered plinth above Lac Léman. NotebookLM turned it into a
+    15-slide deck and a 4 min 13 s video overview (their own dates are not recorded). Both were later archived
+    because they showed a different house from the brief.
+  ref: 00_Source_v1/maison-du-lac-design-brief.docx
+
+- date: 2026-09-23
+  title: Reviewed the first pack and wrote a plan of action
+  tools: [claude]
+  detail: >-
+    A review of the brief, deck and film found five things to fix before generating any image: an impossible
+    view, unverifiable reference projects, an award list that did not survive the rules, an ambiguous massing
+    and a three-level retirement home with no lift. The plan set the rule for everything after: build the house
+    once in 3D and derive every drawing, render and film from that model.
+  ref: 01_Brief/Maison_du_Lac_Plan_of_Action_v1.docx
+
+- date: 2026-09-23
+  title: Rewrote the brief and locked a design bible
+  tools: [claude]
+  detail: >-
+    Design Brief v2 moved the house to La Côte above Rolle, made it a two-level family home facing 150 degrees
+    true (the bearing of Mont Blanc, 82 km away) and set about 621 m² GIA. The design bible, a JSON file, became
+    the single source of every dimension, material, camera and banned item.
+  ref: 01_Brief/MDL_design_bible_v2.json
+
+- date: 2026-09-23
+  title: Computed the real skyline instead of trusting a photo
+  tools: []
+  detail: >-
+    No licence-compliant photograph taken from La Côte itself could be found, so the view was computed from
+    public terrain data with earth curvature and refraction. Only the summit dome of Mont Blanc clears the far
+    ridge, about 2.7 degrees above the horizon, and every later image was checked against that.
+  ref: _build/MDL_build_kit_v01.tar.gz (backplate/backplate_register.json)
+
+- date: 2026-09-23
+  title: Built the massing model in Blender by script
+  tools: [blender]
+  detail: >-
+    A Python script built the house from the bible and rendered clay, depth, normal and line passes for each
+    fixed camera (twelve hero shots, later a thirteenth for the section). The clay passes became the geometry
+    reference for every AI image.
+  media: [mdl-s01-clay]
+  ref: 02_Model/MDL_build_blend_v02.py
+
+- date: 2026-09-23
+  title: Drew the plans and sections from the same data
+  tools: []
+  detail: >-
+    Plans, sections, elevations, a site plan and a skyline chart were plotted by script from the design data,
+    never from an image model, so drawings and renders cannot disagree.
+  media: [mdl-dwg-pavilion-plan, mdl-dwg-section-aa]
+  ref: 03_Drawings/
+
+- date: 2026-09-23
+  title: Generated four style frames and chose an anchor
+  tools: [codex]
+  model: Codex built-in image generation
+  detail: >-
+    Four lighting moods for shot S01 (The Test) were generated as edits of the clay pass, one retry each. V1,
+    Serene editorial, was picked as the style anchor and every later image was matched to it.
+  prompt: s01-style-anchor
+  media: [mdl-s01-test-v1, mdl-s01-v2-warm, mdl-s01-v3-blue-hour, mdl-s01-v4-cinematic]
+  ref: 04_Renders/style_frames/MDL_SF_log_v01.md
+
+- date: 2026-09-23
+  title: Turned the first exterior test round
+  tools: [codex]
+  model: Codex built-in image generation
+  detail: >-
+    The first S02 exterior put the lake and the Alps behind the house, which is impossible for a camera looking
+    uphill from the vines. The prompt gained a per-camera backdrop sentence and the S02_V1b uphill correction
+    kept the lake out of frame.
+  prompt: s02-uphill-correction
+  media: [mdl-s02-first-test, mdl-s02-vineyards-blue-hour]
+  ref: 04_Renders/style_frames/MDL_SF_log_v01.md
+
+- date: 2026-09-23
+  title: Held Gate 1 on the massing and the style anchor
+  tools: []
+  detail: >-
+    A short review PDF asked for two decisions: approve the massing and choose the style anchor. It also listed
+    what the AI still got wrong (moved furniture, a slightly enlarged Mont Blanc, 1672 px output, the lake in
+    the wrong place) and how each would be fixed.
+  ref: 04_Renders/MDL_Gate1_Review_v01.pdf
+
+- date: 2026-09-24
+  title: Rendered shots S03 to S12 from the clay passes
+  tools: [codex]
+  model: Codex built-in image generation
+  detail: >-
+    Each shot was an edit of its clay pass with the style anchor as a second reference and a prompt built from
+    the bible vocabulary. Every output was checked against the clay and line passes and its known flaws logged.
+    The tool returned 1672 x 941 only.
+  media: [mdl-s08-dining, mdl-s11-wellness, mdl-s10-pool-v01, mdl-s12-winter-v01]
+  ref: 04_Renders/final/MDL_RND_log_A_v01.md
+
+- date: 2026-09-24
+  title: Animated twelve approved stills with Seedance
+  tools: [higgsfield]
+  model: Seedance 2.5 (image to video)
+  detail: >-
+    Twelve 6 to 11 second clips were made through Higgsfield from approved renders only. Two first attempts were
+    flagged and refunded, and one opened on an invented hall and was regenerated.
+  ref: 06_Film/clips/jobs_v01.txt
+
+- date: 2026-09-24
+  title: Cut the walkthrough, dusk film and hero loop
+  tools: [claude, higgsfield, elevenlabs, hyperframes, ffmpeg, rife]
+  detail: >-
+    The 1 min 50 s walkthrough follows an eleven-beat script read by the ElevenLabs voice Vera, generated through
+    Higgsfield. The 64-second dusk film, A day at the house, runs from dawn to dusk on ambience alone, and a
+    17.5-second silent loop heads the website. Titles were set in HyperFrames, the edit done in ffmpeg and slow
+    motion with RIFE.
+  media: [mdl-film-walkthrough-test, mdl-film-dusk, mdl-film-hero-loop]
+  ref: 06_Film/MDL_FILM_walkthrough_script_v01.json
+
+- date: 2026-09-24
+  title: Set the first brochure
+  tools: [playwright]
+  detail: >-
+    A 28-page concept brochure was laid out in HTML and CSS and rendered to PDF. It was superseded the same day
+    by version 02.
+  ref: 07_Brochure_Deck/MDL_Brochure_v01.pdf
+
+- date: 2026-09-24
+  title: Re-rendered four hero shots at native 4K
+  tools: [higgsfield, nano-banana]
+  model: Nano Banana Pro and GPT Image 2.5
+  detail: >-
+    S03, S09, S10 and S12 drifted from the model, so they were redone through Higgsfield with no upscaling. A
+    two-shot bake-off made Nano Banana Pro the main model, but GPT Image 2.5 won S10, where the clay pass is only
+    flat bands. Each candidate was scored with an edge-F1 metric against the line pass.
+  prompt: s10-held-bands
+  media: [mdl-s03-aerial, mdl-s10-pool-v02, mdl-s12-winter-v02]
+  ref: 04_Renders/final/MDL_RND_log_C_v02.md
+
+- date: 2026-09-24
+  title: Added a section perspective through the house
+  tools: [higgsfield, blender]
+  model: GPT Image 2.5
+  detail: >-
+    A new S13 camera cut the house and hillside open along section A-A. Two Nano Banana Pro attempts invented
+    terrace furniture and a joinery wall, so the third attempt switched to GPT Image 2.5, which matched the cut
+    profile almost exactly.
+  prompt: s13-section
+  media: [mdl-s13-clay, mdl-s13-section]
+  ref: 04_Renders/final/MDL_RND_log_C_v02.md
+
+- date: 2026-09-24
+  title: Published brochure v02 and launched the website
+  tools: [playwright, coolify]
+  detail: >-
+    A 32-page brochure with the new renders and the section went into a master PDF and a 4 MB screen PDF. The site
+    went live at maison.ngnc.net as an nginx container on Coolify that downloads a checksummed tar of the site.
+  ref: 09_Website/_deploy/README.txt
+
+- date: 2026-12-07
+  title: Moved the whole project into a private GitHub repository
+  tools: [claude-code]
+  model: Claude Opus 5.5
+  detail: >-
+    The folder became a private repository with a project guide and Markdown copies of every Word file and PDF,
+    so any AI session can read the facts without opening the originals.
+  ref: _AI_Markdown/README.md
+
+- date: 2026-12-07
+  title: Added the Mara Veyre creator project
+  tools: []
+  detail: >-
+    An openly AI character who documents the build on Instagram joined the repository; it has its own page in
+    this record.
+  ref: 10_Creator/CLAUDE.md
+
+- date: 2026-12-15
+  title: Gave every room on the plans its own image
+  tools: [codex, threejs]
+  model: Codex built-in image generation
+  detail: >-
+    Website releases 5 and 6 added room galleries, interactive floor plans and a guided 3D model. Every space
+    on both plans got a concept image or a still from an existing clip, each labelled indicative.
+  prompt: bedroom-study
+  media: [mdl-room-sky-court]
+  ref: 04_Renders/final/MDL_RND_plan_views_v01.md
+
+- date: 2026-12-15
+  title: Rendered the pavilion in Blender with nine 360 degree views
+  tools: [blender, ffmpeg]
+  model: Blender Cycles
+  detail: >-
+    The upper pavilion was built in Python from the design bible and rendered as nine panoramas and a 42.5-second
+    portrait film (1,020 frames) that reuses narration takes 02 to 06. A floor plan follows the camera.
+  media: [mdl-pavilion-living-v01]
+  ref: 11_Local_Walkthrough/README.md
+
+- date: 2026-12-15
+  title: Revised the pavilion to match the renders and published it
+  tools: [blender, ffmpeg]
+  model: Blender Cycles
+  detail: >-
+    Revision 02 followed the S05, S06 and S12 renders for the sofa, removed an extra chair, lamp and planter to
+    open the view, and cleaned the narration joins. A comparison page matched camera positions across both
+    versions, and website release 8 published the revised tour.
+  media: [mdl-pavilion-living-v02, mdl-pavilion-film-viewer, mdl-pavilion-film]
+  ref: 11_Local_Walkthrough_v02/README.md
+
+- date: 2026-12-16
+  title: Tested a real-time walk through the living area
+  tools: [blender, threejs]
+  detail: >-
+    The Blender scene was exported to a WebGL page with baked sunlight, sky light and bounce, working blinds and
+    a sliding terrace door. A second version added an evening light study with a dusk switch.
+  ref: 12_Walk_Test/README.md
+
+- date: 2026-12-17
+  title: Made the whole two-level house walkable
+  tools: [blender, threejs]
+  detail: >-
+    The walk grew to both levels with 42 viewpoints, a working stair, a dusk switch and a map that follows the
+    visitor. Automated checks walked the stair both ways and reached every viewpoint before website release 9.
+  media: [mdl-walk-living-dusk, mdl-walk-house-preview]
+  ref: 13_House_Walkthrough/README.md
+
+- date: 2026-12-17
+  title: Researched other house sites and added the hidden floor, arrival and noon light
+  tools: [threejs, playwright]
+  detail: >-
+    A research note proposed three tests: reveal the floor hidden in the slope, offer a 20-second guided
+    arrival at dusk, and show what the 3 m roof overhang does at noon across the year. Release 10 built all
+    three, including 17 noon views from the same camera as the sun drops from 67 to 20 degrees.
+  media: [mdl-noon-june, mdl-noon-december]
+  ref: 14_Website_Research/MDL_Research_Website_v01.docx
+
+- date: 2026-12-17
+  title: Ran one aerial sweep through four video models
+  tools: [higgsfield, kling]
+  model: Kling 4.5 Preview, Muse Video 2.0, Happy Wan, Seedance 2.5
+  detail: >-
+    The same prompt and the same S03 aerial render went to four models, and each take was scored out of 10 for
+    the house, the flight, stability and framing. Kling 4.5 Preview won with 9.4 and became the establishing
+    shot.
+  prompt: aerial-sweep
+  media: [mdl-drone-four-way, mdl-drone-kling-still, mdl-drone-seedance-still]
+  ref: 06_Film/drone_sweep_v01/README.md
+
+- date: 2026-12-17
+  title: Generated nine new shots twice and kept the better take
+  tools: [higgsfield]
+  model: Seedance 2.5 draft (480p) and Muse Video 2.0
+  detail: >-
+    Nine new shot ideas were each made with a Seedance draft and a Muse take, scored side by side, and the
+    winners picked shot by shot. Muse won seven of the nine.
+  prompt: sky-court-descent
+  ref: 06_Film/social_sweep_v02/Edit.json
+
+- date: 2026-12-17
+  title: Cut Above the vines in widescreen and portrait
+  tools: [ffmpeg, real-esrgan]
+  detail: >-
+    A 48-second concept film runs from a low vineyard reveal to the house at dusk, with an original instrumental
+    score. The unstable sky court descent was cut to its steady overhead part and stabilised, and website
+    release 11 added both editions.
+  prompt: vineyard-reveal
+  media: [mdl-film-above-the-vines]
+  ref: 09_Website/_deploy/README.txt

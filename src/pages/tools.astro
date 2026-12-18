@@ -1,0 +1,80 @@
+---
+/*
+  Every tool in tools.yml: what it is, what we use it for, and the projects and steps that used it,
+  counted from the project files. A tool's real mark shows where one exists; otherwise its name alone.
+*/
+import Base from '../layouts/Base.astro';
+import { getSite } from '../lib/content';
+import { TOOL_KIND_LABEL, count, numberWord } from '../lib/format';
+import { iconAt } from '../lib/icons';
+
+const site = getSite();
+const uses = site.toolUses.filter(u => u.tool.known);
+const kinds = [...new Set(uses.map(u => u.tool.kind))];
+const groups = kinds.map(kind => ({ kind, list: uses.filter(u => u.tool.kind === kind) }));
+const used = uses.filter(u => u.steps > 0 || u.lessons > 0 || u.media > 0).length;
+const top = [...uses].sort((a, b) => b.steps - a.steps)[0];
+const sentence = (s: string) => s.charAt(0).toLowerCase() + s.slice(1).replace(/\.$/, '');
+---
+<Base title="Tools: Learning in the Open" description={`The ${uses.length} tools behind the projects: what each one is, what we use it for and the projects and steps that used it.`} current="tools">
+  <section class="hero page-head" data-enter aria-labelledby="tools-h">
+    <div class="wrap">
+      <div class="grid page-head__grid">
+        <div class="page-head__text span-8">
+          <p class="t-label">{uses.length} tools, {used} used so far</p>
+          <h1 id="tools-h">The tools behind every project</h1>
+          <p class="hero__lead">What each tool is, what we use it for and where it shows up in the record.{top && top.steps > 0 ? ` ${top.tool.name} has done the most, with ${count(top.steps, 'step')} across ${numberWord(top.projects.length)} ${top.projects.length === 1 ? 'project' : 'projects'}.` : ''}</p>
+        </div>
+      </div>
+      {groups.length > 1 && (
+        <nav class="jump" aria-label="Tool kinds">
+          <ul>{groups.map(g => <li><a href={`#kind-${g.kind}`}>{TOOL_KIND_LABEL[g.kind] ?? g.kind}</a></li>)}</ul>
+        </nav>
+      )}
+    </div>
+  </section>
+
+  <section class="section" id="all" aria-labelledby="all-h">
+    <div class="wrap">
+      <h2 id="all-h" class="sr-only">Every tool</h2>
+      {groups.map(g => (
+        <div class="group-block" id={`kind-${g.kind}`}>
+          <h3 class="subhead">{TOOL_KIND_LABEL[g.kind] ?? g.kind}</h3>
+          <ul class="toolrows">
+            {g.list.map(u => {
+              const icon = iconAt(u.tool.id, 28);
+              const idle = u.steps === 0 && u.lessons === 0 && u.media === 0;
+              return (
+                <li class:list={['toolrow', { 'toolrow--unused': idle }]} id={u.tool.id}>
+                  <div class="toolrow__name">
+                    {icon && <span class="tool-icon"><img class:list={{ 'ic-ink': icon.ink }} src={icon.src} alt="" width={icon.width} height={icon.height} loading="lazy" decoding="async" /></span>}
+                    <div>
+                      <h4>{u.tool.name}</h4>
+                      <a class="link" href={u.tool.url} rel="noopener">{u.tool.url.replace(/^https:\/\//, '').replace(/\/$/, '')}</a>
+                    </div>
+                  </div>
+                  <div class="toolrow__what">
+                    <p>{u.tool.what}</p>
+                    {u.tool.useFor && <p class="toolrow__use"><span>We use it for</span> {sentence(u.tool.useFor)}.</p>}
+                  </div>
+                  <div class="toolrow__projects">
+                    {idle
+                      ? <p>No steps recorded with it yet.</p>
+                      : <>
+                          <p>{count(u.steps, 'step')}{u.lessons ? `, ${count(u.lessons, 'lesson')}` : ''}{u.media ? `, ${count(u.media, 'picture or film', 'pictures and films')}` : ''}</p>
+                          {u.projects.length > 0 && (
+                            <ul>
+                              {u.projects.map(x => <li><a href={`/projects/${x.project.slug}/`}>{x.project.title}</a>{x.steps > 0 && <span class="muted"> {count(x.steps, 'step')}</span>}</li>)}
+                            </ul>
+                          )}
+                        </>}
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
+</Base>

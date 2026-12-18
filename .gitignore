@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.astro/
+.DS_Store
+.env
+.env.*
+*.local
+.private/
+.taste-skill/shots/
+.taste-skill/chrome-*/
+shots/
+.taste-skill/gate/
+.taste-skill/gate.json
+.taste-skill/build.json
+.taste-skill/build.done.json
+.taste-skill/gate-hook-missing.txt

@@ -1,0 +1,228 @@
+- date: 2026-09-23
+  title: A tool that writes from a brief will not draw that brief
+  kind: failed
+  body: >-
+    The NotebookLM deck and film showed a charcoal plinth, a square pavilion, a gabled window and a curved pool,
+    all contradicting the brief, plus watermarks, a Getty archive photograph and mispronounced place names. The
+    verdict was to keep the words and rebuild every visual.
+  tools: [notebooklm]
+  ref: 01_Brief/Maison_du_Lac_Plan_of_Action_v1.docx
+
+- date: 2026-09-23
+  title: Check the facts before making a single picture
+  kind: worked
+  body: >-
+    A sight-line check showed Mont Blanc is hidden from Lavaux and Lausanne but visible from La Côte, so the
+    site moved to the slopes above Rolle before any image was made. Only one of five reference projects could be
+    verified, so the rest were replaced.
+  tools: [claude]
+  ref: 01_Brief/Maison_du_Lac_Plan_of_Action_v1.docx
+
+- date: 2026-09-23
+  title: Build the house once and derive everything from it
+  kind: worked
+  body: >-
+    One scripted Blender model gave the clay pass (geometry and camera) for every image, the line pass for the
+    checks and the data for the drawings. Image models were only asked to add materials and light on top of it,
+    so drawings, renders and films all describe one building.
+  tools: [blender]
+  ref: CLAUDE.md
+
+- date: 2026-09-23
+  title: Pick one style anchor and match everything to it
+  kind: worked
+  body: >-
+    Four light studies of one shot were made first and V1, Serene editorial, was chosen. It then went into every
+    render as the second reference image, used for look and materials only, never composition.
+  tools: [codex]
+  ref: 07_Brochure_Deck/MDL_Brochure_v02.pdf
+
+- date: 2026-09-23
+  title: Image models enlarge mountains, so state the size
+  kind: failed
+  body: >-
+    All four S01 style frames enlarged the Mont Blanc summit. Prompts now say the mountains must stay as small and low as
+    the reference, and finals are checked against the computed skyline, where Mont Blanc sits only 2.69 degrees
+    above the horizon.
+  tools: [codex]
+  ref: 04_Renders/MDL_Gate1_Review_v01.pdf
+
+- date: 2026-09-23
+  title: Tell each camera what lies behind it
+  kind: failed
+  body: >-
+    The first exterior test put the lake behind the house, although that camera looks uphill. Each prompt now
+    carries a per-camera backdrop sentence (lake, west lake or hillside), and S02 says the lake and Alps are
+    behind the camera and must not appear.
+  tools: [codex]
+  ref: 04_Renders/MDL_Gate1_Review_v01.pdf
+
+- date: 2026-09-24
+  title: Codex image generation cannot set the output size
+  kind: failed
+  body: >-
+    The built-in tool returned 1672 x 941 every time, close to but not exactly 16:9, with no size parameter. Eight
+    renders are still at that size and print at only about 113 to 143 ppi full bleed.
+  tools: [codex]
+  ref: MDL_Whats_Next_v01.docx
+
+- date: 2026-09-24
+  title: Choose the model by what the clay pass looks like
+  kind: worked
+  body: >-
+    Nano Banana Pro held geometry best where the clay showed readable architecture (S03, S09, S12) but invented new
+    compositions twice on S10, whose clay is only flat bands. GPT Image 2.5 held every band of S10 to the pixel and
+    raised its edge F1 from 0.186 to 0.483.
+  tools: [higgsfield, nano-banana]
+  ref: 04_Renders/final/MDL_RND_log_C_v02.md
+
+- date: 2026-09-24
+  title: More corrective wording made Nano Banana Pro move the camera
+  kind: failed
+  body: >-
+    On S03 the first attempt won. Two retries with extra roof and site wording lowered or moved the camera and
+    lost the parapets and sky court. On S12 an added column note re-composed the whole view.
+  tools: [higgsfield, nano-banana]
+  ref: 04_Renders/final/MDL_RND_log_C_v02.md
+
+- date: 2026-09-24
+  title: Score against the line pass, then look anyway
+  kind: worked
+  tools: []
+  body: >-
+    An edge-F1 score against the model's line pass ranked candidates quickly, but vine rows, ripples and sun
+    patches count against it, and a missing shower barely moves it. A house-area score and a visual check
+    against the clay made the final calls.
+  ref: 04_Renders/final/MDL_RND_log_C_v02.md
+
+- date: 2026-09-24
+  title: A 4K still costs about 4 credits, retries included
+  kind: cost
+  body: >-
+    Nano Banana Pro cost 4.00 and GPT Image 2.5 4.25 Higgsfield credits per 4K image. Four hero fixes and the
+    section took 16 generations and 65 credits, one candidate over the cap through a counting error.
+  tools: [higgsfield]
+  ref: 04_Renders/final/MDL_RND_log_C_v02.md
+
+- date: 2026-09-24
+  title: Trust the transaction ledger, not the balance
+  kind: cost
+  body: >-
+    The Higgsfield balance did not refresh during the render session, so the cost of each generation was taken
+    from the transaction ledger, which matched the preflight cost check exactly.
+  tools: [higgsfield]
+  ref: 04_Renders/final/MDL_RND_log_C_v02.md
+
+- date: 2026-09-24
+  title: Seedance clips cost about 12 credits a second
+  kind: cost
+  body: >-
+    Twelve 1080p clips of 6 to 11 seconds cost 1,248 Higgsfield credits net: 1,140 for the first runs, 204 for
+    two resubmits and 108 for one retry, less 204 refunded.
+  tools: [higgsfield]
+  ref: 06_Film/clips/jobs_v01.txt
+
+- date: 2026-09-24
+  title: Ask for no music, and strip it anyway
+  kind: failed
+  body: >-
+    Two clips came back flagged (ip_detected) and were refunded; resubmitting with "natural ambient room tone
+    only, no music" fixed them. The film soundtracks then used each clip's own audio after a script removed the
+    generated music, ducked under the narration.
+  tools: [higgsfield, ffmpeg]
+  ref: 06_Film/clips/jobs_v01.txt
+
+- date: 2026-09-24
+  title: Long or vague moves invent architecture
+  kind: failed
+  body: >-
+    The first S05 clip opened on a hall with two square pillars that are not in the design and had to be redone
+    with a first-frame anchoring prompt. The S12 clip barely moves and is still on the list to regenerate.
+  tools: [higgsfield]
+  ref: 06_Film/clips/jobs_v01.txt
+
+- date: 2026-09-24
+  title: Keep the host's gzip off for video
+  kind: worked
+  body: >-
+    Coolify's gzip option breaks the byte-range requests that video seeking needs, so it stays off and nginx
+    compresses text itself. Each release also gets a new cache version on every asset URL so Cloudflare fetches
+    fresh copies.
+  tools: [coolify]
+  ref: 09_Website/_deploy/README.txt
+
+- date: 2026-10-04
+  title: Spend Higgsfield credits first
+  kind: cost
+  body: >-
+    Gray's standing instruction is to use Higgsfield credits first for stills and clips, pasting the key each
+    session and never storing it, because his ElevenLabs credits are limited.
+  tools: [higgsfield, elevenlabs]
+  ref: CLAUDE.md
+
+- date: 2026-12-15
+  title: Let the approved renders brief the 3D model
+  kind: worked
+  body: >-
+    The first Blender pavilion had its own sofa, a reading chair, a lamp and a large planter. Revision 02 copied the
+    sofa and table from the S05, S06 and S12 renders and removed the extras, so the walkthrough now matches the
+    images people had already seen.
+  tools: [blender]
+  ref: 11_Local_Walkthrough_v02/README.md
+
+- date: 2026-12-15
+  title: Wait for the old container to drain before checking a release
+  kind: failed
+  body: >-
+    Release 7 had to fix cached image errors during deployment. The release notes now say to wait for the old
+    container to drain before fetching the new asset URLs.
+  tools: [coolify]
+  ref: 09_Website/_deploy/README.txt
+
+- date: 2026-12-17
+  title: Test the walk like a visitor would
+  kind: worked
+  body: >-
+    Scripted browser checks walk the stair in both directions, test the glass clearances and reach all 42
+    viewpoints from the living room, with networking disabled and phone viewports emulated.
+  tools: [playwright, threejs]
+  ref: 13_House_Walkthrough/README.md
+
+- date: 2026-12-17
+  title: Score video takes against a written rubric
+  kind: worked
+  body: >-
+    Four models got the same prompt and frame and were scored on the house (4), flight (3), stability (2) and
+    framing (1). Kling 4.5 Preview scored 9.4 for about 1.38 USD; Seedance 2.5 scored lowest at 7.6 and cost the
+    most, about 4.56 USD.
+  tools: [higgsfield, kling]
+  ref: 06_Film/drone_sweep_v01/README.md
+
+- date: 2026-12-17
+  title: Muse moves more, Seedance holds detail
+  kind: worked
+  body: >-
+    In nine paired shots Muse Video 2.0 won seven, with bolder camera moves and finer light changes. Seedance won
+    the limestone focus pull and the pool skim, where Muse changed the stone texture and spread pool ripples
+    into the lake.
+  tools: [higgsfield]
+  ref: 06_Film/social_sweep_v02/Edit.json
+
+- date: 2026-12-17
+  title: Rescue a good shot by cutting to its steady part
+  kind: worked
+  body: >-
+    The Muse sky court descent scored 9.4 but wobbled through the tree canopy. The cut keeps only the steady
+    overhead part, levelled and retimed with motion interpolation, at no extra credit cost.
+  tools: [ffmpeg]
+  ref: 06_Film/social_sweep_v02/Edit.json
+
+- date: 2026-12-17
+  title: Frame for both widescreen and portrait in the prompt
+  kind: next
+  body: >-
+    Every shot prompt asked to keep the main subject near frame centre for a vertical crop, so one generation
+    served both the widescreen film and the portrait Reel. Do this from the first prompt on any film that will
+    also run as a Reel.
+  tools: [higgsfield]
+  ref: 06_Film/social_sweep_v01/shots/08_sky-court_muse.json

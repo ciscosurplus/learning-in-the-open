@@ -1,0 +1,352 @@
+- id: ka-living-hero
+  title: "The main room at dusk, over the back of the sofa"
+  kind: image
+  file: media/kuca-adria/ka-living-hero.jpg
+  thumb: media/kuca-adria/ka-living-hero-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_L0-LIVING-HERO_v08.png
+  date: 2026-12-09
+  tools: [codex]
+  model: "Codex image tool (ChatGPT subscription), from clay pass v02 with a style frame"
+  caption: "The cover picture, made from a clay pass of the measured model; the lead chose it over v06 because only it has the stair's glass balustrade and the throw where the model puts them. AI-assisted visualisation."
+  width: 1600
+  height: 900
+  featured: true
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-living-hero-clay
+  title: "Clay pass of the main room from the measured model"
+  kind: image
+  file: media/kuca-adria/ka-living-hero-clay.jpg
+  thumb: media/kuca-adria/ka-living-hero-clay-thumb.jpg
+  original: ~/Downloads/kuca-adria/02_Model/passes/KA_PASS_L0-LIVING-HERO_clay_v02.png
+  date: 2026-12-07
+  tools: [blender]
+  model: "Blender, model v03 from bible draft d03"
+  caption: "The grey clay render that fixes the camera, the furniture and the coastline before any image model is used."
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-maison-living
+  title: "Maison du Lac's main room, the starting point"
+  kind: image
+  file: media/kuca-adria/ka-maison-living.jpg
+  thumb: media/kuca-adria/ka-maison-living-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/final/MDL_RND_S06_v01.png
+  date: 2026-09-24
+  tools: [codex]
+  model: "Codex built-in image generation (V1)"
+  caption: "The V1 room the client's requirements answered: a sofa modelled as a plain slab with no back or arms, a lake view and sparse furnishing. AI-assisted visualisation."
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-living-side-first
+  title: "Living room from the side, first attempt"
+  kind: image
+  file: media/kuca-adria/ka-living-side-first.jpg
+  thumb: media/kuca-adria/ka-living-side-first-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_L0-LIVING-SIDE_v01.png
+  date: 2026-12-07
+  tools: [codex]
+  model: "Codex image tool (ChatGPT subscription)"
+  caption: "Rejected because every upholstered piece and the rug carried a maze-like jacquard pattern instead of plain linen. AI-assisted visualisation."
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-living-side-final
+  title: "Living room from the side, accepted version 15"
+  kind: image
+  file: media/kuca-adria/ka-living-side-final.jpg
+  thumb: media/kuca-adria/ka-living-side-final-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_L0-LIVING-SIDE_v15.png
+  date: 2026-12-09
+  tools: [codex, higgsfield]
+  model: "Codex image tool (base picture v11), then two Seedream 5.5 edits on the Higgsfield connector"
+  caption: "After four free attempts failed, two paid edits changed only the upholstery, then only the throw and one cushion, so the column, glazing joint, weave and throw are right together. AI-assisted visualisation."
+  width: 1600
+  height: 904
+  featured: true
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-kitchen-before
+  title: "Kitchen with a plain stone island, before the decisions"
+  kind: image
+  file: media/kuca-adria/ka-kitchen-before.jpg
+  thumb: media/kuca-adria/ka-kitchen-before-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_L0-KITCHEN_v01.png
+  date: 2026-12-07
+  tools: [codex]
+  model: "Codex image tool (ChatGPT subscription)"
+  caption: "The first kitchen had no hob and no sink in the main room; cooking was left to the scullery. AI-assisted visualisation."
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-kitchen-after
+  title: "Cooking kitchen with a flush hob, after the decisions"
+  kind: image
+  file: media/kuca-adria/ka-kitchen-after.jpg
+  thumb: media/kuca-adria/ka-kitchen-after-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_L0-KITCHEN_v04.png
+  date: 2026-12-09
+  tools: [codex]
+  model: "Codex image tool (ChatGPT subscription), from a re-set camera in bible d08"
+  caption: "Decision D2 made it a cooking kitchen with a flush induction hob and a covered prep sink, nothing standing above the island. AI-assisted visualisation."
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-plan-lower-drawing
+  title: "Measured plan of the lower level, text-free"
+  kind: image
+  file: media/kuca-adria/ka-plan-lower-drawing.jpg
+  thumb: media/kuca-adria/ka-plan-lower-drawing-thumb.jpg
+  original: ~/Downloads/kuca-adria/03_Drawings/KA_DWG_PLAN-L-1_clean_v05.png
+  date: 2026-12-09
+  tools: [claude-code]
+  model: "Drawn by script from bible draft d07"
+  caption: "The clean plan, drawn from the design bible with no words on it, that was given to the image tool as its only reference."
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-plan-lower-render
+  title: "Presentation render of the lower-level plan"
+  kind: image
+  file: media/kuca-adria/ka-plan-lower-render.jpg
+  thumb: media/kuca-adria/ka-plan-lower-render-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_PLAN-L-1_codex_v04.png
+  date: 2026-12-09
+  tools: [codex]
+  model: "Codex image tool (ChatGPT subscription)"
+  caption: "Stone, oak, plant and pool added to the measured plan without moving a wall; room names were added afterwards by script from the bible. AI-assisted visualisation."
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-pool-house-codex
+  title: "The house from the pool, Codex image tool"
+  kind: image
+  file: media/kuca-adria/ka-pool-house-codex.jpg
+  thumb: media/kuca-adria/ka-pool-house-codex-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/_compare/KA_RND_EXT-POOL-HOUSE_cmp-codex_v01.png
+  date: 2026-12-08
+  tools: [codex]
+  model: "Codex image tool (ChatGPT subscription)"
+  caption: "One of three tools given the same clay pass and prompt; the only one to keep the sun wedge in the loggia, but with heavier columns and an invented sofa shape. Edge F1 0.601. AI-assisted visualisation."
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-pool-house-flow
+  title: "The house from the pool, Nano Banana 3 in Google Flow"
+  kind: image
+  file: media/kuca-adria/ka-pool-house-flow.jpg
+  thumb: media/kuca-adria/ka-pool-house-flow-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/_compare/KA_RND_EXT-POOL-HOUSE_cmp-flow_v01.png
+  date: 2026-12-08
+  tools: [google-flow, nano-banana]
+  model: "Nano Banana 3, Flow manual mode, 2K, thinking High"
+  caption: "Closest to the clay and the sharpest of the three (2,720 px), with slim columns in the right places, but flatter light and an added rug. Edge F1 0.679. AI-assisted visualisation."
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-arrival-court
+  title: "The entrance court as first pictured"
+  kind: image
+  file: media/kuca-adria/ka-arrival-court.jpg
+  thumb: media/kuca-adria/ka-arrival-court-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_EXT-ARRIVAL_v02.png
+  date: 2026-12-07
+  tools: [codex]
+  model: "Codex image tool (ChatGPT subscription)"
+  caption: "The arrival in the base design: a blank walled court and a plain door, with no shelter on the way in. AI-assisted visualisation."
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-arrival-sheltered
+  title: "The sheltered entrance study"
+  kind: image
+  file: media/kuca-adria/ka-arrival-sheltered.jpg
+  thumb: media/kuca-adria/ka-arrival-sheltered-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_B_arrival_public_v01.png
+  date: 2026-12-11
+  tools: [blender]
+  model: "Blender 5.3 Cycles on Metal, from a separate study model"
+  caption: "A low canopy, an oak pivot door, an oak screen and a planter with a bench, rendered directly in Cycles with no image model. AI-assisted design study."
+  width: 1600
+  height: 1000
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-wardrobe-study
+  title: "Open oak walk-in wardrobe, Gray's study"
+  kind: image
+  file: media/kuca-adria/ka-wardrobe-study.jpg
+  thumb: media/kuca-adria/ka-wardrobe-study-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_L0-DRESSING-WALKIN_v01.png
+  date: 2026-12-11
+  tools: [gemini]
+  model: "Gemini (model not recorded)"
+  caption: "A picture Gray made in Gemini and supplied for the website, showing open rails and shelves where the measured model has closed oak doors. AI-assisted visualisation."
+  width: 1344
+  height: 756
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-aerial-hillside
+  title: "The house from the air on its hillside"
+  kind: image
+  file: media/kuca-adria/ka-aerial-hillside.jpg
+  thumb: media/kuca-adria/ka-aerial-hillside-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_AIR-SW_v07.png
+  date: 2026-12-09
+  tools: [codex]
+  model: "Codex image tool (ChatGPT subscription), from clay pass v06 of bible d08"
+  caption: "The glass pavilion on its pale plinth, with the garage forecourt and the photovoltaic panels on the garage roof that the decisions added. AI-assisted visualisation."
+  width: 1600
+  height: 900
+  featured: true
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-pool-house-dusk
+  title: "The house from the pool at dusk"
+  kind: image
+  file: media/kuca-adria/ka-pool-house-dusk.jpg
+  thumb: media/kuca-adria/ka-pool-house-dusk-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_EXT-POOL-HOUSE-DUSK_v06.png
+  date: 2026-12-09
+  tools: [codex]
+  model: "Codex image tool (ChatGPT subscription)"
+  caption: "The accepted dusk view, kept after later attempts and paid edits failed; its recorded faults are a roof edge drawn low and one column standing on a glass joint. AI-assisted visualisation."
+  width: 1600
+  height: 900
+  featured: true
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-dining-dusk
+  title: "The dining table at dusk"
+  kind: image
+  file: media/kuca-adria/ka-dining-dusk.jpg
+  thumb: media/kuca-adria/ka-dining-dusk-thumb.jpg
+  original: ~/Downloads/kuca-adria/04_Renders/KA_RND_L0-DINING_v03.png
+  date: 2026-12-09
+  tools: [codex]
+  model: "Codex image tool (ChatGPT subscription)"
+  caption: "The dining end of the main room, with plain pillar candles, which the furnishing rules allow on the dining table only. AI-assisted visualisation."
+  width: 1600
+  height: 900
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-brochure-pages
+  title: "The public brochure, all 46 pages"
+  kind: image
+  file: media/kuca-adria/ka-brochure-pages.jpg
+  thumb: media/kuca-adria/ka-brochure-pages-thumb.jpg
+  original: ~/Downloads/kuca-adria/07_Brochure_Deck/KA_Brochure_public_v04_contact.jpg
+  date: 2026-12-09
+  tools: [claude-code]
+  model: "Brochure builder v08 from bible d08"
+  caption: "The contact sheet of the public edition: plans, a page per room, the digital house, materials and the method, built by script from the design bible."
+  width: 1588
+  height: 1600
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-film-living-clay
+  title: "Film move, clay video half-way through"
+  kind: image
+  file: media/kuca-adria/ka-film-living-clay.jpg
+  thumb: media/kuca-adria/ka-film-living-clay-thumb.jpg
+  original: ~/Downloads/kuca-adria/02_Model/passes/film/KA_PASS_L0-LIVING-SIDE_move_clay_v02.mp4
+  date: 2026-12-09
+  tools: [blender, ffmpeg]
+  model: "Blender clay video of the 2.0 m move towards the hearth; frame 128 of 240"
+  caption: "A still from the clay video that sets the camera path for the living-room shot, taken at the point the check matched to the generated clip."
+  width: 1280
+  height: 720
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-film-living-clip
+  title: "Film move, generated clip half-way through"
+  kind: image
+  file: media/kuca-adria/ka-film-living-clip.jpg
+  thumb: media/kuca-adria/ka-film-living-clip-thumb.jpg
+  original: ~/Downloads/kuca-adria/06_Film/clips/KA_CLIP_b05_final_v02.mp4
+  date: 2026-12-09
+  tools: [higgsfield, ffmpeg]
+  model: "Seedance 2.5 image-to-video on the Higgsfield API, 1080p finish; frame 84 of 169"
+  caption: "The matching frame of the finished clip, made from a first and a last picture and one sentence; the check measured edge F1 between 0.68 and 0.81 against the clay along the move. AI-assisted visualisation."
+  width: 1600
+  height: 904
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-film-tour
+  title: "Video brochure, from the air to the plan"
+  kind: video
+  file: media/kuca-adria/ka-film-tour.mp4
+  thumb: media/kuca-adria/ka-film-tour-poster.jpg
+  original: ~/Downloads/kuca-adria/06_Film/KA_FILM_brochure_public_v03.mp4
+  date: 2026-12-09
+  tools: [higgsfield, elevenlabs, hyperframes, ffmpeg]
+  model: "Seedance 2.5 clips, ElevenLabs narration (Oliver) and ElevenLabs Music, edited in HyperFrames"
+  caption: "Seconds 12 to 36 of the two-minute public cut: a push towards the house from the air, a track along the pool, then the pavilion plan drawing itself. AI-assisted concept visualisation."
+  width: 1280
+  height: 720
+  duration: 24.0
+  featured: true
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-journey-home
+  title: "The Journey Home, lower hall to the loggia"
+  kind: video
+  file: media/kuca-adria/ka-journey-home.mp4
+  thumb: media/kuca-adria/ka-journey-home-poster.jpg
+  original: ~/Downloads/kuca-adria/06_Film/KA_Cinema_v01/masters/KA_FILM_journey_v02.mp4
+  date: 2026-12-11
+  tools: [higgsfield, ffmpeg]
+  model: "Seedance 2.5 on the Higgsfield API; score synthesised locally"
+  caption: "Seconds 45 to 60 of the score-only feature: one uninterrupted generated move from the lower hall out to the loggia, slowing short of the water. AI-assisted concept visualisation."
+  width: 1280
+  height: 720
+  duration: 15.0
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."
+
+- id: ka-making-of
+  title: "The Making of Kuća Adria, model to picture"
+  kind: video
+  file: media/kuca-adria/ka-making-of.mp4
+  thumb: media/kuca-adria/ka-making-of-poster.jpg
+  original: ~/Downloads/kuca-adria/06_Film/KA_Cinema_v01/masters/KA_FILM_making_v01.mp4
+  date: 2026-12-11
+  tools: [blender, codex, higgsfield, ffmpeg]
+  model: "Edited by script with Pillow and FFmpeg from line and clay passes, accepted pictures and Seedance clips"
+  caption: "Seconds 16 to 40 of the silent making-of film: the aerial view from line pass to clay to finished picture to moving shot, then the sofa as drawing, clay model and material. AI-assisted concept visualisation."
+  width: 1280
+  height: 720
+  duration: 24.0
+  approval: needed
+  approval_reason: "Client work: Gray must approve before any public release."

@@ -1,0 +1,11 @@
+node_modules
+dist
+.astro
+.git
+.github
+.taste-skill
+shots
+research/*.pdf
+*.local
+.env
+.env.*

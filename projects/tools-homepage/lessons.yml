@@ -1,0 +1,161 @@
+# Lessons from PLAN.md, README.md, CLAUDE.md, the data files and
+# photo-video-tool-playbook.md in ~/Downloads/tools-homepage.
+# Percentages and savings quoted from the playbook are its own estimates.
+
+# Building the site
+
+- date: 2026-12-08
+  title: A build that fails on bad data makes adding a tool safe
+  kind: worked
+  body: A static Astro site was chosen over a hand-written page that loads JSON, because the build stops on a missing field, an unknown group, a duplicate id or a missing icon. A typo shows up at build time instead of as a broken page in production.
+  tools: [claude-code]
+  ref: PLAN.md
+
+- date: 2026-12-09
+  title: The page should explain each tool, not just link to it
+  kind: worked
+  body: The plan was a grid of icon tiles, but Gray asked for a page that says what each tool is and when to use it. Every entry gained a required description and a "Use it for" line, checked against the vendor's own site.
+  tools: [claude-code]
+  ref: PLAN.md
+
+- date: 2026-12-09
+  title: Matching group names made the filter find the wrong tools
+  kind: failed
+  body: The plan said the filter would match group names, but then "video" found X through the "Social and video" group. The filter now matches only a tool's own words, and Enter opens the best match rather than the first row.
+  tools: [claude-code]
+  ref: PLAN.md
+
+- date: 2026-12-09
+  title: Basic auth covers every path, including the health check
+  kind: failed
+  body: The plan expected /healthz to answer without a login, but the proxy applies basic auth to every path, so it returns 401 from outside. Coolify's own health check runs inside the container and is unaffected.
+  tools: [coolify]
+  ref: PLAN.md
+
+- date: 2026-12-09
+  title: The Coolify CLI could not deploy on this server version
+  kind: failed
+  body: The coolify deploy command returned 405 against Coolify 4.7.10. Deploying by hand works through the Coolify API or the Deploy button in the dashboard.
+  tools: [coolify]
+  ref: PLAN.md
+
+- date: 2026-12-09
+  title: A strict content policy silently blocks inline scripts
+  kind: worked
+  body: The Content-Security-Policy allows only same-origin files, so anything inline is blocked in production without an error on the page. Scripts live as files in public/ and per-group colour is a class, not an inline style.
+  tools: [claude-code]
+  ref: CLAUDE.md
+
+- date: 2026-12-12
+  title: A paid chat feature needs its own hard budget
+  kind: cost
+  body: Ask AI has a combined monthly budget, US$5 by default, and reserves the most a call could cost before sending it, then adjusts to the tokens actually used. Only Send makes a paid request, so drafting a question costs nothing.
+  tools: [claude, gemini]
+  ref: README.md
+
+- date: 2026-12-15
+  title: Recheck allowances when a plan changes
+  kind: next
+  body: Higgsfield was recorded at 1,800 credits on 12 December and corrected to 3,000 credits every 30 days on 15 December. The reset calendar is kept by hand, so it needs checking whenever a plan changes.
+  tools: [higgsfield]
+  ref: src/data/tools.yaml
+
+# Which tool for what, from the playbook and the model guide
+
+- date: 2026-12-12
+  title: Gemini for realistic images, ChatGPT for text inside images
+  kind: worked
+  body: Nano Banana in Gemini is the default for photorealism, consistent characters, transparent cutouts and anything heading into Google Flow or YouTube. GPT Image in ChatGPT is the default for crisp typography, product mock-ups and edits made over several turns.
+  tools: [gemini, nano-banana, chatgpt]
+  ref: photo-video-tool-playbook.md
+
+- date: 2026-12-12
+  title: Google Flow for multi-shot scenes, Higgsfield for stylised ads and effects
+  kind: worked
+  body: Multi-shot AI film with consistent characters starts in Google Flow on the daily Veo credits. Stylised effects, camera moves and ad creatives go to Higgsfield, with Kling and Seedance as the models.
+  tools: [google-flow, veo, higgsfield, kling]
+  ref: photo-video-tool-playbook.md
+
+- date: 2026-12-12
+  title: Draft cheaply, then render the hero shot
+  kind: cost
+  body: Tighten the prompt in Claude, lock the first frame in Gemini or ChatGPT, test the movement on Google Flow's daily credits or a free Seedance 2.5 Draft, and only then render the final clip in Veo, Seedance or HeyGen Pro. The playbook estimates this cuts monthly video credit use by 50 to 70 per cent.
+  tools: [claude, gemini, chatgpt, google-flow, higgsfield, veo, heygen]
+  ref: photo-video-tool-playbook.md
+
+- date: 2026-12-12
+  title: CapCut for short clips, Descript only for long recordings
+  kind: cost
+  body: Shorts, Reels and TikToks with captions are cut in CapCut, which is unlimited on the plan. Descript is kept for long talking-head, podcast and screen recordings, and the footage is trimmed locally first because every uploaded minute counts against its monthly media hours.
+  tools: [capcut, descript]
+  ref: photo-video-tool-playbook.md
+
+- date: 2026-12-12
+  title: Lock the script before HeyGen, because retakes cost full credits
+  kind: cost
+  body: Discarded HeyGen takes use credits just like finished ones. Proofread and time the script in Claude, preview a paragraph on Turbo to catch mispronounced names, and switch to Pro only for the final take.
+  tools: [heygen, claude]
+  ref: photo-video-tool-playbook.md
+
+- date: 2026-12-12
+  title: Rough voiceovers in CapCut, final ones in ElevenLabs
+  kind: cost
+  body: CapCut's built-in text to speech is enough to check that a script fits the cut. ElevenLabs is kept for final narration, voice clones and sound effects, because its credits roll over for up to two months and are shared with its API.
+  tools: [capcut, elevenlabs]
+  ref: photo-video-tool-playbook.md
+
+- date: 2026-12-12
+  title: Picsart for cutouts and batches, Canva for layout
+  kind: worked
+  body: Picsart handles cutouts, retouching and batch edits of up to 50 photos, and its monthly AI credits go on Enhance, Expand and Replace. Canva is for layout, decks and thumbnails, while raw AI images are made in Gemini or ChatGPT to save Canva's small allowance of premium AI uses.
+  tools: [picsart, canva, gemini, chatgpt]
+  ref: photo-video-tool-playbook.md
+
+- date: 2026-12-12
+  title: Web credits do not pay for API calls
+  kind: cost
+  body: Higgsfield, HeyGen, Grok, OpenAI and Picsart bill their APIs separately from the web plan. Only ElevenLabs and Napkin.ai draw API use from the same credits as the subscription.
+  tools: [higgsfield, heygen, chatgpt, picsart, elevenlabs, napkin]
+  ref: photo-video-tool-playbook.md
+
+- date: 2026-12-12
+  title: Spend expiring credits first and protect the ones that roll over
+  kind: cost
+  body: Google Flow's 50 daily credits, Higgsfield's monthly credits and Picsart's 500 monthly AI credits vanish at each reset, so they go first. HeyGen and ElevenLabs credits roll over, so those pools are kept for hero work.
+  tools: [google-flow, higgsfield, picsart, heygen, elevenlabs]
+  ref: photo-video-tool-playbook.md
+
+- date: 2026-12-12
+  title: Claim included API credits before paying for any API
+  kind: cost
+  body: The Claude plan includes linked API credits each month and Google AI Ultra includes Cloud credits in Google AI Studio. Automations and batch image calls should go through those before any pay-as-you-go API.
+  tools: [claude, ai-studio]
+  ref: photo-video-tool-playbook.md
+
+- date: 2026-12-12
+  title: Route AI video away from ChatGPT
+  kind: next
+  body: The playbook records that OpenAI discontinued the Sora app and API, so ChatGPT is used for images and scripts only. AI video goes to Google Flow, Gemini, Higgsfield, HeyGen and CapCut.
+  tools: [chatgpt, google-flow, gemini, higgsfield, heygen, capcut]
+  ref: photo-video-tool-playbook.md
+
+- date: 2026-12-15
+  title: Test motion for free in Seedance 2.5 Draft
+  kind: cost
+  body: On the Higgsfield Max plan, Seedance 2.5 Draft uses no credits for 365 days. Check composition and movement there, and check the credit cost before switching to Flash or the full model for the final clip.
+  tools: [higgsfield]
+  ref: src/data/tools.yaml
+
+- date: 2026-12-15
+  title: Move long projects off Nano Banana Pro in Flow
+  kind: next
+  body: The model guide notes that Google plans to remove Nano Banana Pro from Google Flow on 22 December 2026. Projects that will run longer should use Nano Banana 3.
+  tools: [nano-banana, google-flow]
+  ref: src/data/images.json
+
+- date: 2026-12-15
+  title: Try a song idea in v6-mini before finishing it in v6.1
+  kind: worked
+  body: Try the same hook at two speeds in Suno v6-mini, pick the better one, then build the full song in v6.1. Preview it in Suno before spending a download, because unused monthly credits and downloads expire.
+  tools: [suno]
+  ref: src/data/music.json

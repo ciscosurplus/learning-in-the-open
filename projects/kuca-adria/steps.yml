@@ -1,0 +1,339 @@
+- date: 2026-12-07
+  title: Turned the client's requirements into a change plan
+  tools: [claude-code, antigravity, gemini, codex, grok]
+  model: Claude Fable 5.2 (lead), Gemini 4 Neon (research), GPT-6 through Codex and Grok 4.7 (reviews)
+  detail: >-
+    The client asked for the Maison du Lac house moved to a Croatian hillside with a sea view, fewer
+    rooms, a structured sofa, more furnishing and a digital house (requirements R1 to R7). The lead
+    wrote change plan v01 from the V1 design bible, Gemini did the coastal desk research, and ChatGPT
+    and Grok reviewed it. Two earlier AI briefs (about 400 m² and about 240 m²) were set aside because
+    they broke the client's requirements.
+  media: [ka-maison-living]
+  ref: KA_Change_Plan_v01.md
+
+- date: 2026-12-07
+  title: Recorded the Gate 0 decisions in change plan v02
+  tools: [claude-code]
+  model: Claude Fable 5.2
+  detail: >-
+    Gray approved the plan and its decisions: the name Kuća Adria, three hillsides to study, the
+    removed rooms turned into a shaded porch and pool loggia, a small wine room, the same stone colour
+    and the enclosed garage. v01 was kept as the version approved from.
+  ref: KA_Change_Plan_v02.md
+
+- date: 2026-12-07
+  title: Made the V1 scripts runnable and scaffolded the bible generator
+  tools: [codex, claude-code]
+  model: GPT-6 through Codex (working kit, reviewed by Claude Opus 5.5); Claude Opus 5.5 (bible generator, reviewed by Codex)
+  detail: >-
+    Phase 0 unpacked the Maison du Lac build kit, removed dead paths and wrote a new design-bible
+    generator, proved on the V1 data, so every later plan, picture and page reads one JSON file. Each
+    piece was reviewed by the model that did not write it.
+  ref: 11_Research/KA_REV_kit_opus_v01.md
+
+- date: 2026-12-07
+  title: Computed skylines and sun for thirteen viewpoints and chose the hillside
+  tools: [claude-code, codex]
+  model: Claude Opus 5.5 subagent (study), GPT-6 through Codex (re-check)
+  detail: >-
+    Skylines with earth curvature and refraction were computed from 30 m satellite terrain for
+    thirteen viewpoints on three stretches of coast, with the sun through the year. Codex re-checked the
+    arithmetic and the Gate 1 paper went to version 3. Gray confirmed the recommended hillside on
+    9 December. The site figures stay private.
+  ref: KA_Gate1_Site_Choice_v03.md
+
+- date: 2026-12-07
+  title: Drew the measured floor plans from bible draft d02
+  tools: [claude-code, codex]
+  model: Claude Opus 5.5 subagent, reviewed by Codex
+  detail: >-
+    Every room and wall went into the bible and the plans were drawn from it, with areas computed from
+    the enclosure (556.4 m², provisional). Codex's review caught errors that were corrected in d02.
+  ref: 11_Research/KA_REV_plans_codex_v01.md
+
+- date: 2026-12-07
+  title: Tested AI presentation renders of the floor plans
+  tools: [codex, antigravity]
+  model: Codex image tool; Antigravity image generator
+  detail: >-
+    On Gray's request the measured plans were given to two image tools as text-free references. Codex
+    kept the geometry and invented nothing; Antigravity kept the lines but added fixtures. Room names
+    were then added from the bible by script, never by the image model.
+  ref: 04_Renders/_method/KA_RND_PLAN-L0_prompt_v01.txt
+
+- date: 2026-12-07
+  title: Built the Blender model with real furniture and 25 cameras
+  tools: [blender, claude-code, codex]
+  model: Claude Opus 5.5 subagent, reviewed by Codex
+  detail: >-
+    Model v03 was built from the bible with a furniture parts library (the sofa with its straight back,
+    three boxed cushions and plinth base), the terrain, the sea and 25 cameras, each rendered as a clay
+    pass and a line pass. In V1 the sofa had been a plain slab, which is why the pictures showed a
+    shapeless one.
+  media: [ka-living-hero-clay]
+  ref: 11_Research/KA_RES_model_notes_v01.md
+
+- date: 2026-12-07
+  title: Made a picture of every room from its clay pass
+  tools: [codex, grok, claude-code]
+  model: Codex image tool (ChatGPT subscription); prompts reviewed by Grok 4.7
+  detail: >-
+    Prompts were generated from the bible for each camera, Grok reviewed the pack, and the Codex image
+    tool turned each clay pass into a picture with a style frame as the second reference. Each result
+    was scored against its line pass (edge F1) and checked by eye; 26 views had an accepted picture by
+    the end of the day.
+  prompt: ka-style-frame-living-side
+  media: [ka-kitchen-before, ka-living-side-first, ka-arrival-court]
+  ref: 04_Renders/_method/KA_room_prompts_notes_v01.md
+
+- date: 2026-12-07
+  title: Built the first presentation PDF and had it reviewed
+  tools: [claude-code, codex, antigravity]
+  model: Claude Opus 5.5 subagent (builder), Codex and Gemini 4 Neon (reviews)
+  detail: >-
+    A builder made a 40-page PDF from the bible, the accepted pictures and the plans. Codex and Gemini
+    each reviewed it and the lead recorded a decision on every finding.
+  ref: 11_Research/KA_RES_brochure_notes_v01.md
+
+- date: 2026-12-08
+  title: Added four rooms and remade 20 pictures from bible d05
+  tools: [blender, codex, claude-code]
+  model: Codex image tool
+  detail: >-
+    Model round 4 added fittings, vanities, the wine store and made-up beds, and four new cameras (30 in
+    all). Twenty views were made again or new, each judged against its clay pass. The garage picture
+    was later withdrawn because its clay pass showed uncut ground in the door reveal.
+  ref: 04_Renders/_method/KA_room_prompts_notes_v04.md
+
+- date: 2026-12-08
+  title: Sent the 45-page PDF after two review rounds
+  tools: [claude-code, codex, antigravity]
+  model: Claude Fable 5.2 (lead)
+  detail: >-
+    PDF v04 carried the corrections of review round 2 and stated the known differences between
+    pictures and model. Gray approved it as a private draft on 8 December ("looks really good").
+  ref: AGENTS.md
+
+- date: 2026-12-08
+  title: Storyboarded the video brochure and cut it from stills
+  tools: [hyperframes, claude-code, codex, antigravity]
+  model: Claude Fable 5.2 (storyboard), Codex GPT-6.2 (advice), Gemini 4 Neon (review)
+  detail: >-
+    Gray asked for a video brochure. The lead wrote the storyboard, priced the clips from the published
+    API rates, and built a silent 91-second cut in HyperFrames from the stills and three drawings that
+    draw themselves, before anything was generated.
+  ref: 06_Film/KA_FILM_storyboard_v02.md
+
+- date: 2026-12-08
+  title: Recorded the narration and the music
+  tools: [elevenlabs, higgsfield]
+  model: ElevenLabs voice "Oliver, Warm British Narrator"; ElevenLabs Music through the Higgsfield connector
+  detail: >-
+    Gray asked for narration and camera movement. Two narration takes were made and checked word for
+    word by speech-to-text, and one 125-second instrumental cue was made. The narrated cut ran to
+    121 seconds.
+  ref: 06_Film/KA_FILM_storyboard_v04.md
+
+- date: 2026-12-08
+  title: Compared three image tools on the same view
+  tools: [codex, antigravity, google-flow, nano-banana]
+  model: Codex image tool; Antigravity image generator (model not named); Nano Banana 3 in Google Flow
+  detail: >-
+    The pool-house view was made once in each tool from the same clay pass, style frame and prompt,
+    then scored and eye-checked. Flow was closest to the clay and the sharpest; Codex alone kept the
+    sun wedge in the loggia. None replaced the accepted picture, and nothing was billed.
+  prompt: ka-pool-house-flow
+  media: [ka-pool-house-codex, ka-pool-house-flow]
+  ref: 04_Renders/_compare/KA_RND_EXT-POOL-HOUSE_cmp-flow_v01_check.json
+
+- date: 2026-12-08
+  title: Made eleven moving shots from first and last frames
+  tools: [blender, codex, higgsfield, ffmpeg]
+  model: Seedance 2.5 image-to-video on the Higgsfield API
+  detail: >-
+    Each move was set in the model and rendered as a clay video; a last-frame picture was made from
+    the clay pass at the end of the move. Seedance made a 480p draft from both frames and one sentence;
+    drafts that followed the clay video were finished at 1080p and conformed to 30 frames a second.
+    Ten of eleven passed on the first draft.
+  ref: 06_Film/KA_FILM_storyboard_v04.md
+
+- date: 2026-12-09
+  title: Ran a correction round on bible d06 and d07
+  tools: [blender, claude-code, codex]
+  model: Claude Opus 5.5 subagents, reviewed by Codex GPT-6.2
+  detail: >-
+    With the site confirmed, the bible gained the garage forecourt and slab, wall-hung WCs, the sky
+    court bed, the rower and the keypad buttons, plus seven new cameras (37 in all). Plans went to v05
+    in private, public and clean sets.
+  ref: 11_Research/KA_RES_model_notes_v05.md
+
+- date: 2026-12-09
+  title: Wrote Design Brief v3
+  tools: [claude-code, codex, grok]
+  model: Claude Opus 5.5 subagent, reviewed by Codex GPT-6.2 and Grok
+  detail: >-
+    A subagent generated the brief from the bible with build and check scripts, so every figure traces
+    back to it. The first page of issue v04 (31 pages) listed the decisions still open.
+  ref: 01_Brief/KA_Design_Brief_v04.md
+
+- date: 2026-12-09
+  title: Presentation plans rendered from the clean drawings
+  tools: [codex, claude-code]
+  model: Codex image tool
+  detail: >-
+    The text-free clean plans v05 were padded to 16:9 and rendered with oak floors and stone; labels
+    came from the bible by script. Three attempts at the pavilion level later failed on d08 details,
+    so the measured plan stands in for that one.
+  prompt: ka-plan-lower-render
+  media: [ka-plan-lower-drawing, ka-plan-lower-render]
+  ref: 04_Renders/_method/KA_RND_PLAN-L-1_prompt_v04.txt
+
+- date: 2026-12-09
+  title: Remade 19 pictures on bible d07 with Gemini as second reviewer
+  tools: [codex, antigravity, claude-code]
+  model: Codex image tool; Gemini 4 Neon (review)
+  detail: >-
+    The picture round made the new and changed views. Gemini reviewed each against its clay pass and
+    found faults the author missed; the lead accepted v08 as the cover because only it had the stair's
+    glass balustrade and the throw where the model has them.
+  prompt: ka-living-hero-cover
+  media: [ka-living-hero]
+  ref: 11_Research/KA_REV_pictures_gemini_v01.md
+
+- date: 2026-12-09
+  title: Built the website and deployed it behind a password
+  tools: [claude-code, codex, antigravity, coolify]
+  model: Claude Opus 5.5 subagent (build), Codex and Gemini (reviews)
+  detail: >-
+    A Python generator built a one-page site from the bible, pictures, film and public brochure, with
+    a check that fails on any private site fact and browser tests in three engines. Gray asked for it
+    on Coolify; the lead put it behind a password because the publication points were not cleared.
+  ref: 09_Website/KA_site_notes_v02.md
+
+- date: 2026-12-09
+  title: Made the website public on Gray's word
+  tools: [coolify]
+  detail: >-
+    Gray replied the same day: "Remove it it's a public website please". The password came off and
+    the lead took this as his clearance of the coastal views.
+  ref: AGENTS.md
+
+- date: 2026-12-09
+  title: Settled the open decisions on best practice
+  tools: [claude-code, codex, antigravity]
+  model: Claude Fable 5.2 (lead), advised by Codex and Gemini 4 Neon
+  detail: >-
+    Gray answered the list of open decisions with "Apply best practice on decisions and use
+    subscriptions or credits to improve this". The lead took advice from two models and decided D1 to
+    D11, recorded as the lead's and open to overrule: among them a cooking kitchen with a flush hob,
+    an unlit stainless hall plate and photovoltaic panels on the garage roof.
+  media: [ka-kitchen-after]
+  ref: 01_Brief/KA_Decisions_v02.md
+
+- date: 2026-12-09
+  title: Tested upscalers and kept only a faithful one
+  tools: [swinir, higgsfield]
+  model: SwinIR-M classical x2 (local); Real-ESRGAN and Bytedance Image Upscale tried
+  detail: >-
+    Eight ways to enlarge the 1,672 px pictures were compared. Every generative upscaler repainted
+    materials, and the paid one reshaped islands. SwinIR classical x2 ran free on the Mac and later
+    made faithful 2x copies of 35 of the 37 pictures.
+  ref: 04_Renders/_method/KA_picture_upscale_notes_v01.md
+
+- date: 2026-12-09
+  title: Recorded an audio description and remixed the film
+  tools: [elevenlabs, ffmpeg, antigravity]
+  model: ElevenLabs; Gemini 4 Neon (listening review)
+  detail: >-
+    A described version of the film (224.6 seconds) pauses on held frames while a second voice
+    describes them. The mix was set to about -16 LUFS with the music at least 12 dB under every line,
+    by measurement and Gemini's ear, because no one on the team could hear it.
+  ref: 06_Film/KA_FILM_storyboard_v06.md
+
+- date: 2026-12-09
+  title: Remade twelve views for bible d08, two by paid edits
+  tools: [codex, higgsfield, antigravity]
+  model: Codex image tool; Seedream 5.5 image edit on the Higgsfield connector
+  detail: >-
+    The north aerial was accepted for the first time. The living room from the side never came right
+    in free attempts, so a paid Seedream edit changed only the upholstery, and a second fixed the throw
+    and a missing cushion. Four edits of the terrace and pool-house views asking for exact edges failed.
+  prompt: ka-living-side-throw-edit
+  media: [ka-living-side-final, ka-aerial-hillside, ka-pool-house-dusk, ka-dining-dusk]
+  ref: 11_Research/KA_REV_pictures_gemini_v02.md
+
+- date: 2026-12-09
+  title: Built the brochure in private and public editions
+  tools: [claude-code, codex]
+  model: Claude Opus 5.5 subagent, reviewed by Codex
+  detail: >-
+    Brochure v08 (48 pages, private) and public v04 (46 pages) were built from bible d08 with the 2x
+    picture copies. The public build fails if any place name, site figure or time word beside a
+    sunlit picture appears.
+  media: [ka-brochure-pages]
+  ref: 11_Research/KA_RES_brochure_notes_v06.md
+
+- date: 2026-12-09
+  title: Remade four film shots for the new pictures
+  tools: [blender, codex, higgsfield, hyperframes, ffmpeg, antigravity]
+  model: Seedance 2.5 on the Higgsfield API; Gemini 4 Neon (review)
+  detail: >-
+    The aerial, pool-house, living and kitchen shots were remade so the film matched bible d08. The
+    aerial's first draft dissolved the hillside; the fix was a last frame made by enlarging the first
+    frame by the clay video's own zoom. Every clip was checked frame by frame against its clay video.
+  prompt: ka-film-living-move
+  media: [ka-film-living-clay, ka-film-living-clip, ka-film-tour]
+  ref: 06_Film/KA_FILM_storyboard_v07.md
+
+- date: 2026-12-09
+  title: Put website v03 live and indexable
+  tools: [claude-code, codex, coolify]
+  model: Claude Opus 5.5 subagent; Codex (review)
+  detail: >-
+    Version 3 took in bible d08, the 2x pictures, the public film with its described version and the
+    public brochure. Its check was proved with 95 planted faults before deployment.
+  ref: 09_Website/KA_site_notes_v03.md
+
+- date: 2026-12-11
+  title: Studied three ways to live on the hillside
+  tools: [blender, claude-code, antigravity]
+  model: Blender Cycles; reviews by Claude Opus 5.5 and Gemini 4 Neon
+  detail: >-
+    After comparing the house with the Maison du Lac archive, three reversible options were modelled
+    and rendered directly in Cycles: a herb court, a sheltered arrival and a pool gallery, in a
+    five-page study. The lead recommended the sheltered arrival, subject to a section test.
+  ref: 01_Brief/KA_Concepts_v01.md
+
+- date: 2026-12-11
+  title: Developed the sheltered arrival and opened the site on the sea
+  tools: [blender, coolify]
+  model: Blender 5.3 Cycles
+  detail: >-
+    Gray asked for the recommended direction. The canopy, oak door and planter were modelled in a
+    separate file and rendered in Cycles; a metadata-stripped copy went on website v04, which now
+    opens on the Adriatic. No claim of step-free access is made.
+  media: [ka-arrival-sheltered]
+  ref: 11_Research/KA_RES_arrival_v01.md
+
+- date: 2026-12-11
+  title: Made a private cinema of five films and seven loops
+  tools: [higgsfield, elevenlabs, blender, ffmpeg, antigravity]
+  model: Seedance 2.5 on the Higgsfield API; ElevenLabs Oliver voice (eleven_v4); Gemini 4 Neon (review)
+  detail: >-
+    With credit choices delegated, the lead made The Journey Home (90 seconds, narrated and score-only
+    editions) from six new Seedance shots and seven existing ones, plus three silent films (a Metal
+    walkthrough, a daylight study and a making-of) and seven ten-second loops. The score was
+    synthesised locally.
+  media: [ka-journey-home, ka-making-of]
+  ref: 06_Film/KA_Cinema_v01/README.md
+
+- date: 2026-12-11
+  title: Published the films and Gray's wardrobe study
+  tools: [gemini, coolify, ffmpeg]
+  model: Gemini (model not recorded)
+  detail: >-
+    Gray approved the cinema collection and supplied a Gemini picture of an open oak walk-in wardrobe.
+    Website v05 added both, with the wardrobe shown as a study because the model still has closed
+    wardrobes.
+  media: [ka-wardrobe-study]
+  ref: 09_Website/KA_site_notes_v05.md

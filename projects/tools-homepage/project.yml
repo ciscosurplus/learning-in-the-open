@@ -1,0 +1,19 @@
+slug: tools-homepage
+title: Toolbox, the tools homepage
+summary: A private start page that says what each of Gray's AI tools is for, when its credits reset and which model to pick for a job. Building it with Claude Code turned a pile of subscriptions into a clear order of which tool to open first and which credits to spend before they expire.
+kind: website
+status: live
+started: 2026-12-08
+updated: 2026-12-15
+order: 6
+# The live site sits behind a login (HTTP basic auth on Coolify), so the link
+# asks for a password and only Gray can open it.
+live_url: https://tools.ngnc.net
+source:
+  - ~/Downloads/tools-homepage
+  - ~/Downloads/Toolbox-preview
+repo: ciscosurplus/tools-homepage
+tools: [claude-code, claude, gemini, coolify]
+cover: th-launcher-day
+approval: needed
+approval_reason: "Private site behind a login; it lists Gray's subscriptions and plan prices"

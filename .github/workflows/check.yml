@@ -1,0 +1,39 @@
+name: Check and build
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Repo guard (size, secrets, house style)
+        run: npm run check
+      - name: Private build
+        run: npm run build
+      - name: Public build leaves out work awaiting approval
+        run: |
+          npm run build:public
+          if grep -rlE 'kuca-adria|/Users/|~/Downloads' dist; then
+            echo "The public build contains work that needs approval or a local path." >&2
+            exit 1
+          fi
+      - name: No inline scripts or styles (the CSP blocks them)
+        run: |
+          npm run build
+          if grep -rnE 'style="|<script>|<script [^>]*>[^<]' dist --include='*.html'; then
+            echo "Inline script or style found." >&2
+            exit 1
+          fi

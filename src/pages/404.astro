@@ -1,0 +1,21 @@
+---
+/* The page for an address that does not exist. */
+import Base from '../layouts/Base.astro';
+---
+<Base title="Page not found: Learning in the Open" description="This address does not lead to a page on Learning in the Open.">
+  <section class="hero page-head page-head--short" data-enter aria-labelledby="nf-h">
+    <div class="wrap">
+      <div class="grid page-head__grid">
+        <div class="page-head__text span-8">
+          <p class="t-label">Error 404</p>
+          <h1 id="nf-h">This page is not here</h1>
+          <p class="hero__lead">The address may be mistyped, or the page may have moved when a project was renamed.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="/">Go to the home page</a>
+            <a class="btn btn--secondary" href="/lessons/">Read the lessons</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>

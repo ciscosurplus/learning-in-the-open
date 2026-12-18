@@ -1,0 +1,21 @@
+slug: kuca-adria
+title: Kuća Adria
+summary: >-
+  A concept house for a client on a hillside above the Adriatic in Croatia: the Maison du Lac
+  glass pavilion reworked to the client's seven requirements and taken from site choice to a
+  measured model, drawings, 37 room pictures, films, a brochure and a public website in five days.
+  It taught that geometry first, a second model's review of every picture and paid edits kept to a
+  single material are what keep AI pictures honest.
+kind: concept-house
+status: live
+started: 2026-12-07
+updated: 2026-12-11
+order: 4
+live_url: https://adria.ngnc.net
+source:
+  - ~/Downloads/kuca-adria
+repo: ciscosurplus/kuca-adria
+tools: [claude-code, codex, gemini, antigravity, grok, blender, google-flow, nano-banana, higgsfield, elevenlabs, hyperframes, ffmpeg, swinir, coolify]
+cover: ka-living-hero
+approval: needed
+approval_reason: "Client work: Gray must approve before any public release."

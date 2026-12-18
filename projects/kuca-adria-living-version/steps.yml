@@ -1,0 +1,127 @@
+- date: 2026-12-14
+  title: Copied Kuća Adria to start a second version
+  tools: [claude-code]
+  detail: "The Living Version began as a full copy of the original Kuća Adria project (bible d08, the 556.4 m² house, website v05), taken from the adria-v2 branch at commit 2dea91d, so the house could be reworked from client feedback without touching the original. The earlier history of the house is recorded in the Kuća Adria project; the original's folder, repositories and website stayed off limits from here."
+  ref: README.md
+
+- date: 2026-12-14
+  title: Planned a smaller house from the client's feedback
+  tools: [claude-code, codex, antigravity, grok]
+  model: Claude Fable 5.2 (lead), GPT-6.3 Astra, Gemini 4 Neon, Grok 4.7
+  detail: "The client liked the house but found it too large and asked for something more practical, with a smaller garage, an outdoor shower and less built-in storage. The lead wrote change plan v03 with an independent test fit by Astra, an asset inventory by Neon, a red-team pass by Grok and a hard review by Astra, recommending a block-plan house of about 448 m² with the pavilion ending where the plinth ends."
+  ref: KA_Change_Plan_v03.md
+
+- date: 2026-12-14
+  title: Wrote the kick-off prompt and a guard to protect the original
+  tools: [claude-code, codex, grok]
+  model: Claude Fable 5.2
+  detail: "The kick-off prompt set out five decisions, smaller defaults and spending ceilings for Gray to approve; during the run he confirmed US$100 of Higgsfield API credit, 4,000 ElevenLabs credits and 40 connector credits, and chose a public release as an unpaid proof of concept. Work package 0 wrote a destination guard that allows only the new project's own targets; an independent suite proved 158 planted refusals and Astra reviewed it."
+  prompt: kalv-kickoff
+  ref: 11_Research/KA_RES_LV_runlog_v01.md
+
+- date: 2026-12-14
+  title: Measured the new plan as bible d09, with a door to every room
+  tools: [claude-code, antigravity, codex]
+  model: Claude Fable 5.2, Gemini 4 Neon, GPT-6.3 Astra
+  detail: "The block plan was turned into a measured bible, draft d09, with measured plans and a section. The measured total came to 446.9 m² against the block plan's 447.9 m²; an alternative with larger guest bedrooms (about 461.7 m²) and Astra's 492.3 m² fit were set beside it for comparison."
+  media: [kalv-plan-pavilion]
+  ref: 01_Brief/KA_LV_GateA_v01.md
+
+- date: 2026-12-14
+  title: Built the d09 model and 36 clay and line pairs
+  tools: [blender, claude-code, antigravity, codex]
+  model: Claude Fable 5.2 (lead), Gemini 4 Neon, GPT-6.3 Astra (review)
+  detail: "The Blender model was rebuilt from d09, with parts for the sauna, the konoba counter and oil jars, the outdoor shower and flush clothes cupboards, and every camera rendered as a clay and line pass at 1920 by 1080. The first visibility survey logged 27 failures and the final one none unresolved, after four shots in the frozen main room were reframed for remaking and three rulings were recorded."
+  media: [kalv-clay-air-sw-d09]
+  ref: 11_Research/KA_RES_LV_runlog_v01.md
+
+- date: 2026-12-14
+  title: Passed Gate A on clay views before any picture was made
+  tools: [claude-code]
+  model: Claude Fable 5.2
+  detail: "A 12-page Gate A paper showed the measured plans, the section, six clay views and same-camera clay comparisons of the old and new house. Gray approved d09 at 446.9 m², about one fifth less enclosed floor than the original, and asked in addition for an immersive walking tour."
+  media: [kalv-clay-air-sw-d08, kalv-clay-air-sw-d09]
+  ref: 01_Brief/KA_LV_GateA_v01.md
+
+- date: 2026-12-14
+  title: Remade the pictures from the new clay passes
+  tools: [chatgpt, antigravity, nano-banana]
+  model: ChatGPT Images through the Codex CLI (subscription); Nano Banana 3 edit through Antigravity for the terrace
+  detail: "36 views were accepted. Six original pictures were kept after checking them against the new clay passes; the other 30 were made with ChatGPT Images from their clay views, each checked against its pass by a different model. The terrace needed a single Nano Banana 3 edit of the distant ground after four ChatGPT attempts were set aside."
+  prompt: kalv-picture-aerial
+  media: [kalv-air-sw-d09, kalv-pool-house-d09, kalv-bedroom-view-d09, kalv-wellness-d09, kalv-konoba-d09, kalv-outdoor-shower, kalv-study, kalv-terrace]
+  ref: 04_Renders/KA_LV_v01
+
+- date: 2026-12-14
+  title: Drew the plans by script instead of generating them
+  tools: [claude-code, codex]
+  model: GPT-6.3 Astra (review)
+  detail: "Two generated presentation plans were reviewed and held out: one turned a planted bed into timber, the other made the cistern look like a second pool. Deterministic oak and limestone plans drawn from the bible replaced them, and the final 21 drawing outputs reproduced byte for byte."
+  media: [kalv-plan-pavilion]
+  ref: 11_Research/KA_REV_LV_drawings_astra_v01.md
+
+- date: 2026-12-14
+  title: Rendered a 66-second walk through the model on the Mac
+  tools: [blender, ffmpeg]
+  detail: "A continuous eye-level walk in five legs (1,980 frames) was traced through the d09 Blender geometry with a native Metal ray tracer and given a stereo soundtrack timed to the route. No generation credits were spent on it."
+  media: [kalv-walk-textured-still]
+  ref: 06_Film/KA_LV_Walk_v01/README.md
+
+- date: 2026-12-14
+  title: Made 13 moving shots with Happy Wan, draft first
+  tools: [higgsfield]
+  model: Happy Wan image-to-video (alibaba/happy-wan) on the Higgsfield API
+  detail: "Each shot was quoted in the run log, made as a 480p draft at US$0.05 a second, then finished at 1080p at US$0.20 a second, with start and end frames from the approved d09 pictures. All 26 jobs completed with no failures: 84 seconds at each resolution, about US$21 against the US$100 ceiling."
+  prompt: kalv-motion-tighten
+  media: [kalv-motion-pool-dusk]
+  ref: 11_Research/KA_RES_LV_runlog_v01.md
+
+- date: 2026-12-14
+  title: Recorded only the new lines and re-cut the films
+  tools: [elevenlabs, ffmpeg]
+  model: ElevenLabs v4 (Oliver, Alice)
+  detail: "Four new tour lines and the replacement audio-description lines were recorded as single takes (687.5 credits in all, including an audition that was set aside) and spliced with the original word-indexed narration. The 118-second narrated tour, its audio-described edition, The Journey Home and three companion films were re-cut offline on d09 material, mastered to about -16 LUFS."
+  media: [kalv-tour-lower-floor, kalv-journey-home, kalv-making-of]
+  ref: 06_Film/KA_LV_Tour_v01/README.md
+
+- date: 2026-12-14
+  title: Deployed a protected preview, then published on Gray's word
+  tools: [coolify]
+  detail: "The new site went to its own Coolify app and private site repository behind a password, checked live in three browsers. Gray then approved removing the password, and the Living Version went public at its own address with no link to the original site."
+  ref: 11_Research/KA_RES_LV_runlog_v01.md
+
+- date: 2026-12-14
+  title: Asked four models what would make the site award-worthy
+  tools: [claude-code, codex, antigravity, grok]
+  model: Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Neon, Grok 4.7
+  detail: "All four reviewers reached the same verdict independently: the engineering was of award standard but invisible, and the experience read as a careful, conventional property brochure. The lead adopted the direction 'Measured, then imagined', letting every picture be peeled back to its line drawing and white model."
+  ref: 11_Research/KA_REV_LV_site_awards_v01.md
+
+- date: 2026-12-14
+  title: Re-rendered the walk as a white model and added drawing and model layers
+  tools: [blender, ffmpeg, claude-code, antigravity]
+  model: Claude Opus 5.5 (walk and layers), Gemini 4 Neon (site build)
+  detail: "The same walk, route, cuts and soundtrack were rendered again as a matte white card model so that it no longer read as a weak photograph beside the stills. Issue 07 of the site added line drawing and white-model layers for 30 of the 36 views, with the landscape masked or left out where it showed the site more exactly than the pictures."
+  media: [kalv-walk-white-model, kalv-walk-white-model-still, kalv-outdoor-shower-line]
+  ref: 06_Film/KA_LV_Walk_v02/README.md
+
+- date: 2026-12-15
+  title: Published issue 07 after an independent clearance
+  tools: [coolify, codex]
+  model: GPT-6.3 Astra (clearance)
+  detail: "Gray approved issue 07 as built. Astra cleared the exact inventory, the release checker had been hardened after a Grok red team (41 accepted faults down to 5, each ruled), and the live site passed 353 anonymous path checks."
+  ref: 09_Website/KA_site_notes_v07.md
+
+- date: 2026-12-15
+  title: Showed the house on its own terms in issue 09
+  tools: [claude-code, antigravity]
+  model: Claude Fable 5.2, Gemini 4 Neon
+  detail: "Gray asked for the editorial quality of Maison du Lac and for the comparison story to go. Issue 09 dropped the earlier plan, comparison slider and reduction figures, and added an interactive 2D and 3D cutaway of both levels, an illustrative light study and a 32-page page-turning brochure."
+  ref: 09_Website/KA_site_notes_v09.md
+
+- date: 2026-12-15
+  title: Added a requested detail to one bedroom picture in issue 10
+  tools: [chatgpt, coolify]
+  model: Codex image tool (subscription)
+  detail: "Two small book details were made with the built-in Codex image tool as separate website layers over the enlarged principal bedroom picture, leaving the approved picture, plans, films and brochures unchanged. Gray approved and issue 10 was published, about sixteen hours after the copy was taken."
+  ref: 09_Website/KA_site_notes_v10.md

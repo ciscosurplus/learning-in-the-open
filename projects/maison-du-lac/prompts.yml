@@ -1,0 +1,289 @@
+- id: s01-style-anchor
+  title: "The Test, style frame V1 (the anchor)"
+  date: 2026-09-23
+  tools: [codex]
+  model: "Codex built-in image generation"
+  prompt: >-
+    Photorealistic architectural photograph, medium-format camera, tilt-shift lens, level verticals, natural fine
+    grain, no CGI look. Interior of the living room looking straight out through the south glass wall to the lake
+    and Mont Blanc, as in the clay render: a long low oak-and-linen sofa, a stone coffee table, the limestone
+    floor running out to the covered terrace and a frameless glass balustrade. A contemporary Swiss lakeside villa
+    on La Cote above Rolle, Canton de Vaud: a single-storey glass pavilion under a thin, perfectly flat white roof
+    plane with a deep 3 m overhang and a crisp 300 mm fascia, resting on a smooth warm-white rendered plinth set
+    into a steep vineyard slope above Lac Leman (Lake Geneva). Materials: smooth mineral render in warm white (RAL
+    9010) with sharp arrises; honed pale beige Jura limestone floors in large 900 x 600 mm slabs running
+    continuously from inside to the terraces with flush thresholds; near-frameless floor-to-ceiling triple glazing
+    with very slim frames; slender round brushed stainless steel columns; European oak joinery in a matte natural
+    oil finish; no skirtings, 10 mm shadow gaps. The view is honest and specific: a wide, calm lake about 100 m
+    below and 900 m away beyond terraced vineyards; the far shore 14 km away reads as a low, hazy line of
+    blue-grey hills only a few degrees high; exactly on the centre axis the small white summit dome of Mont Blanc
+    just breaks the ridgeline. The mountains must stay as small and low as in the reference render. Lighting and
+    mood (Serene editorial): Civil dusk. Soft, neutral, quiet light; the Mont Blanc dome carries a faint pink
+    alpenglow; the lake is pale silver-blue; inside, only concealed warm (2700K) cove and floor-washer light at a
+    low level; limestone catches soft reflections. Restrained, calm, natural colour. Treat the attached clay
+    render as the exact geometry and camera. Keep the camera position, focal length, horizon height, every
+    architectural edge, the position and count of columns and glazing joints, the ceiling height, the floor and
+    terrace levels, the balustrade line and the furniture positions exactly as they are. Only add materials,
+    light, texture and realistic detail. Keep all verticals perfectly vertical. Do not add: dark, charcoal or
+    black plinth; pitched, gabled or faceted roof; heavy black window frames or a mullion grid; timber cladding;
+    curved pool; railings with metal balusters; large, close or dramatic mountains; a Mont Blanc bigger than the
+    reference; text, logos, signatures or watermarks; people; lens flare; fisheye distortion; converging
+    verticals.
+  notes: >-
+    Used verbatim as an edit of the S01 clay pass, with a dusk colour reference on the first attempt and the
+    clay alone on the retry. The retry was kept. Every later render prompt reuses this vocabulary: house, view,
+    materials, geometry lock and the never-show list.
+  media: [mdl-s01-test-v1]
+  ref: 04_Renders/style_frames/MDL_SF_prompts_v01.txt
+
+- id: s02-uphill-correction
+  title: "Exterior from the vineyards, uphill correction"
+  date: 2026-09-23
+  tools: [codex]
+  model: "Codex built-in image generation"
+  prompt: >-
+    Photorealistic architectural photograph, medium-format camera, tilt-shift lens, level verticals, natural fine
+    grain, no CGI look. Exterior seen from the vineyard rows directly below, looking uphill and slightly
+    north-north-west: the long, low house reads as one horizontal line on the slope: the glass pavilion under the
+    floating white roof plane, above the solid white rendered plinth with deep-set openings and the infinity pool
+    edge in front. The house sits on a steep hillside: vine rows fill the foreground and rise towards the house;
+    the ground continues to rise behind the house. [...] Behind the house the vineyard slope keeps rising to a
+    band of woodland and, far beyond, the long, low, wooded ridge of the Jura. The lake and the Alps are behind
+    the camera and must not appear. Lighting and mood: Blue hour, about twenty-five minutes after sunset. The sky
+    behind the house is the darker northern sky, deep blue fading to soft lilac low over the hill; the warm
+    interior (2700K) glows through the glass pavilion; the deep-set plinth openings glow softly; the pool edge is
+    lit from below. Quiet, restrained, natural colour, editorial rather than commercial. [...]
+  notes: >-
+    The first S02 attempts put the lake and Alps behind the house. This version spells out that the camera looks
+    uphill and that the lake is behind it. Both attempts kept the lake out of frame; the first was chosen for
+    calmer light.
+  media: [mdl-s02-first-test, mdl-s02-vineyards-blue-hour]
+  ref: 04_Renders/style_frames/MDL_SF_prompt_S02_V1b.txt
+
+- id: s10-held-bands
+  title: "Infinity pool, corrections in frame percentages"
+  date: 2026-09-24
+  tools: [higgsfield]
+  model: "GPT Image 2.5 (flare, high, 4K)"
+  prompt: >-
+    Reference images: image 1 is the clay render of the 3D model and is the exact geometry and camera; keep its
+    framing, perspective, horizon height and every edge where it is. Image 2 is the style anchor; use it only for
+    photographic look, colour, light quality and materials, and do not copy its composition or content. [...] On
+    the pool terrace behind the 12 x 4 m infinity pool at summer midday: its vanishing edge dissolves into the
+    lake far below; honed limestone surround, two low loungers; the white plinth with deep-set openings to one
+    side; hazy summer air over the lake. [...] Corrections that must hold, taken from the model: the far edge of
+    the pool water (the pool coping) is a dead-level straight line at 69 percent of the frame height from the top,
+    exactly where image 1 shows the edge between the water and the pale band. Above it the honed limestone terrace
+    is a broad band that runs from 58 percent to 69 percent of the frame height, as deep as the pale band in image
+    1; do not make it narrower and do not lower the pool edge. Above the terrace edge, the lake runs up to a level
+    horizon at 45 percent of the frame height, with the low hazy far-shore hills just above it, their tops no
+    higher than 38 percent. In this camera view the loungers and the plinth are outside the frame: show only the
+    pool water in the lower third, the clear limestone terrace band, the lake, the low far hills and the sky.
+  notes: >-
+    The clay pass for S10 is only flat bands. From this prompt Nano Banana Pro set the horizon and pool edge too
+    high, and a more literal version made it invent a pavilion corner. GPT Image 2.5 put every band where the
+    model has it (edge F1 0.483 against 0.186 for v01).
+  media: [mdl-s10-pool-v01, mdl-s10-pool-v02]
+  ref: 04_Renders/final/MDL_RND_prompts_v02.txt
+
+- id: s12-winter-fix
+  title: "Winter sun deep into the plan, winning fix"
+  date: 2026-09-24
+  tools: [higgsfield, nano-banana]
+  model: "Nano Banana Pro (4K)"
+  prompt: >-
+    The living room at winter noon: the low sun, about 20 degrees high, reaches deep under the roof overhang and
+    lays long bright rectangles of light across the limestone floor and the sofa; frost on the vineyards below;
+    the lake steely blue; snow on the distant hills; crisp air. [...] Corrections that must hold: the furniture
+    has the exact crisp outlines of the blocks in image 1: a long, low, rectangular sofa with straight edges and
+    tight square corners, a low rectangular stone coffee table with sharp arrises, and the rectangular kitchen
+    island; tailored upholstery, no rounded, pillowy or soft-edged shapes, no extra cushions breaking the
+    outlines. The winter sun is low, about 20 degrees above the horizon, shining in from the lake side through the
+    glass wall, so long, sharply defined bright parallelograms of sunlight stretch deep across the limestone
+    floor, far past the columns and up onto the sofa, with long crisp shadows of each column and of the furniture.
+    The columns stay exactly where image 1 has them, slim, round and brushed stainless steel. Furniture detail:
+    the sofa is one continuous, low, rectangular upholstered block exactly the length and position of the long
+    block in image 1, with a flat top plane, straight vertical sides and knife-sharp square corners; no loose
+    cushions, no rounded arms, no bolsters, no visible timber base. The coffee table is a plain honed limestone
+    slab block and the island a plain rectangular limestone block. The far shore reads as low, hazy, blue-grey
+    hills with only a light dusting of snow, no big white Alpine range; the small Mont Blanc dome on the centre
+    axis only just breaks the ridge.
+  notes: >-
+    Attempt a gave a pillowy sofa on a timber base, square dark mullions and a big snowy Alpine range. This
+    attempt b added the furniture detail and the low far shore and won. Attempt c added one more column note and
+    re-composed the whole view.
+  media: [mdl-s12-winter-v01, mdl-s12-winter-v02]
+  ref: 04_Renders/final/MDL_RND_prompts_v02.txt
+
+- id: s03-overcorrected
+  title: "Aerial, the retry that made things worse"
+  date: 2026-09-24
+  tools: [higgsfield, nano-banana]
+  model: "Nano Banana Pro (4K)"
+  prompt: >-
+    [...] Roof finish: one smooth, seamless warm-white roof surface like a single sheet of white render, with no
+    gravel, no grey ballast and no pebbles; the dark PV field sits flush in it, framed by the white margin. Site:
+    the house is dug into a steep south-facing vineyard slope that rises from the bottom of the frame to the top;
+    the vine rows run along the contours in gentle curves around the house, right up to pale dry-stone retaining
+    walls and the limestone terrace edges; no lawn, no bare-earth clearing, no gravel yard around the house. On
+    the upper terrace at the east end of the glass pavilion a shallow reflecting pool, its water flush with the
+    limestone, catches the sky.
+  notes: >-
+    Added to the winning S03 prompt to fix a gravel-looking roof and a grassy apron. Instead the camera dropped,
+    the pool moved and the parapets and sky court were lost. The first attempt, without this text, stayed the
+    winner.
+  media: [mdl-s03-aerial]
+  ref: 04_Renders/final/MDL_RND_prompts_v02.txt
+
+- id: s13-section
+  title: "Section perspective through plinth and pavilion"
+  date: 2026-09-24
+  tools: [higgsfield]
+  model: "GPT Image 2.5 (flare, high, 4K)"
+  prompt: >-
+    Architectural section perspective of a contemporary Swiss lakeside villa on La Cote above Rolle, the classic
+    award-board image of the earth and sky idea: the house and the hillside are sliced open along one vertical cut
+    plane facing the camera (35 mm lens, looking west along the cut, one-point perspective, horizon one third down
+    the frame). Photoreal materials and light inside the rooms, while the cut itself reads as a clean
+    architectural drawing. The cut: every cut surface of the roof, the floor slabs, the walls, the pool walls and
+    the terrace masses, that is every solid white shape lying in the cut plane in image 1, is flat, crisp
+    warm-white poche with razor-sharp edges, no texture, no shading and no bevels. The cut earth, the whole lower
+    part of the frame below the ground line, is one flat, calm, darker warm earth tone with at most a very subtle
+    horizontal stratification; graphic rather than photographic, with no stones, roots or grass in the section.
+    Composition, exactly as image 1: the lake side on the left, the uphill road side on the right. Above the
+    horizon a soft neutral sky. On the left at the horizon a thin strip of Lac Leman with the far shore a low hazy
+    band of hills, and the vineyard slope below falling away towards the water. The ground line rises from bottom
+    left to right at about 1 in 4 and the lower 40 percent of the frame is earth in section. The white plinth sits
+    in the earth, cut open: from left to right a full-height glazed opening, a guest bedroom, its en-suite, a
+    narrow corridor that stays a dark slot exactly as in image 1, and a lower hall with a slender steel stair
+    rising to the pavilion, closed on the north by a retaining wall. In front of the plinth, lower left, the pool
+    terrace and the infinity pool in section: a clear block of water 1.5 m deep seen in section, with its
+    vanishing edge, held by white poche walls. Above, the pavilion floor slab with the principal terrace and a
+    frameless glass balustrade, then the full-height glass wall with one slim round brushed stainless steel
+    column, and the living room seen in depth with the kitchen island and the dining table beyond and the far
+    glass wall looking along the lake. To its right the stair well, a small cloakroom in section and the north
+    wall, then the open entrance court with a low wall and the plain white wall of the garage. Over everything the
+    thin, perfectly flat roof plane, 300 mm thick in section, overhanging the terrace by 3 m. [...] Furniture and
+    light corrections: keep the principal terrace and the pool terrace clear of furniture, as in image 1; the sofa
+    group stands inside the glass wall in the living room; the back wall of the lower hall stays a plain
+    warm-white wall; no direct sun patches anywhere, only soft overcast light and the warm interior glow.
+    Landscape correction: on the left the lake is only a thin strip at the horizon; below it the vineyard slope
+    with vine rows falls away towards the water and fills the left side down to the ground line, exactly where
+    image 1 shows the pale green-grey slope.
+  notes: >-
+    Written from a coordinator's brief and the bible vocabulary. Two Nano Banana Pro attempts invented furniture
+    or replaced the vineyard with lake; this third attempt on GPT Image 2.5 matched the poché mask almost
+    exactly (boundary recall 0.988).
+  media: [mdl-s13-clay, mdl-s13-section]
+  ref: 04_Renders/final/MDL_RND_prompts_S13_v01.txt
+
+- id: aerial-sweep
+  title: "Aerial drone sweep, one prompt for four models"
+  date: 2026-12-17
+  tools: [higgsfield, kling]
+  model: "Kling 4.5 Preview, Muse Video 2.0, Happy Wan, Seedance 2.5"
+  prompt: >-
+    One continuous high-altitude cinematic drone sweep over a Swiss vineyard villa. Open exactly on the supplied
+    aerial frame, already in motion. Fly steadily to camera right on a wide 30-degree arc around the front of the
+    house, rising from 30 to 45 metres and pulling gently back. The gimbal smoothly pans left and tilts down to
+    keep the entire villa and pool centred as the foreground vines slide left faster than the distant vineyard.
+    Finish on a higher, wider, nearly front-on view showing the roof plan and surrounding rows of vines. Constant
+    fluid speed, fixed focal length, level horizon, no cuts. Keep the architecture completely rigid and identical
+    throughout: one thin white roof with a dark flush solar array and a small rectangular courtyard opening, one
+    glass pavilion, one white base, straight terraces and the same rectangular turquoise pool with steps. Preserve
+    vineyard paths, warm daylight and shadows. Subtle water ripples. Photographic realism. No other buildings,
+    lake, people, vehicles, text, music or speech.
+  notes: >-
+    Sent unchanged with the S03 render as the first frame (or as a reference for Muse). Kling 4.5 Preview made
+    the most even rising arc and scored 9.4 out of 10.
+  media: [mdl-drone-four-way, mdl-drone-kling-still, mdl-drone-seedance-still]
+  ref: 06_Film/drone_sweep_v01/generation.json
+
+- id: vineyard-reveal
+  title: "Vineyard reveal at blue hour"
+  date: 2026-12-17
+  tools: [higgsfield]
+  model: "Seedance 2.5 (omni reference, 480p draft)"
+  prompt: >-
+    One continuous, cinematic drone reveal at blue hour in a Swiss hillside vineyard. Begin low inside the vines,
+    70 cm above a narrow grassy aisle. Close dark green grape leaves and trellises on both sides of the lens
+    completely conceal the house beyond the crest. Glide forward uphill between the rows with strong, smooth
+    foreground parallax. Two seconds in, begin a graceful vertical lift while still travelling forward. The leaves
+    fall below the lens and the thin white roofline emerges first, followed by the warmly glowing glass pavilion,
+    then the white lower storey and the illuminated infinity pool edge. Gently level off above the vines. For the
+    last two seconds let the entire villa breathe in a wide, steady frontal composition matching the supplied
+    final frame, the straight vineyard rows leading the eye to the house. Precisely preserve the villa, window
+    spacing, flat roof, cantilever, warm lights, wooded ridge and violet dusk sky. Soft natural exposure,
+    realistic motion blur, stable level gimbal, fixed lens. The reveal comes solely from the moving camera
+    clearing real foliage. No cuts, dissolves, zoom, speed ramps, buildings growing, people, text, vehicles or
+    visible drone.
+  notes: >-
+    The S02 render was given as the end image, so the shot finishes on an approved frame. The 480p draft scored
+    9.2 and opens Above the vines after a local upscale.
+  media: [mdl-film-above-the-vines]
+  ref: 06_Film/vineyard_reveal_v01/generation.json
+
+- id: sky-court-descent
+  title: "Descent into the sky court"
+  date: 2026-12-17
+  tools: [higgsfield]
+  model: "Muse Video 2.0"
+  prompt: >-
+    A tiny drone descends vertically into the private open-air courtyard of this modern home. The reference shows
+    the exact courtyard, its single delicate green tree, pebbled ground and sunlit white walls seen from the
+    adjacent bedroom. Start outside directly above the rectangular opening cut into a perfectly flat warm white
+    roof. Look down through the opening at the small airy tree, pale gravel and moving leaf shadows. Descend
+    through the opening just to the side of its canopy without touching leaves, gently tilting to face the trunk.
+    Finish inside the serene little courtyard at eye level in dappled sun. Keep the single courtyard tree and
+    minimal white walls central, no bedroom furniture outdoors, no other buildings, no flying through solid
+    surfaces. One continuous photoreal architectural film shot. Keep the main subject near frame centre throughout
+    for a vertical crop. Level horizon, constant focal length, realistic parallax. Keep the reference design and
+    materials rigid. No cuts, transitions, distortion, text, watermarks, people, music or speech.
+  notes: >-
+    Muse scored 9.4 against 3 for Seedance, but the move through the canopy was unstable, so only the steady
+    overhead part was used, stabilised and retimed.
+  media: [mdl-room-sky-court]
+  ref: 06_Film/social_sweep_v01/shots/08_sky-court_muse.json
+
+- id: pool-skim
+  title: "Skim across the pool to the lake"
+  date: 2026-12-17
+  tools: [higgsfield]
+  model: "Seedance 2.5 (omni reference, 480p draft)"
+  prompt: >-
+    Skim straight out towards Lake Geneva at water level. Begin exactly on the supplied pool view, in motion. A
+    stabilized miniature drone flies forward just 20 cm over the turquoise water. Small ripples and sun glints
+    slide quickly beneath the lens while distant hazy mountains stay almost fixed. Cross the flush pale limestone
+    coping after four seconds and glide just beyond the infinity edge to reveal the wide blue lake below. Hold the
+    far shoreline level, a vast quiet expanse of water. No buildings, boats, extra pools or waterfalls. One
+    continuous photoreal architectural film shot. Keep the main subject near frame centre throughout for a
+    vertical crop. Level horizon, constant focal length, realistic parallax. Keep the reference design and
+    materials rigid. No cuts, transitions, distortion, text, watermarks, people, music or speech.
+  notes: >-
+    Seedance kept the lake ripples distinct from the brighter pool water and beat Muse 8.6 to 7.9. Everything
+    from One continuous photoreal architectural film shot onwards is the shared ending used on every shot in
+    this set.
+  media: []
+  ref: 06_Film/social_sweep_v01/shots/02_pool-skim_seed.json
+
+- id: bedroom-study
+  title: "Principal bedroom study for the floor plans"
+  date: 2026-12-15
+  tools: [codex]
+  model: "Codex built-in image generation"
+  prompt: >-
+    Create a single photorealistic editorial architecture photograph in landscape 16:9. Maison du Lac, a serene
+    modernist Swiss pavilion above the vineyards at Rolle. Honed pale Jura limestone tiles with fine seams, warm
+    white mineral plaster, natural oiled European oak, tactile quiet minimalism. Straight verticals, realistic
+    scale, sophisticated Swiss architecture magazine photography on a tilt shift lens. No text, logos or people.
+    Principal bedroom, 4.8 m wide by 6.6 m deep, ceiling 3.3 m. Look south from near the back towards Lake Geneva.
+    Full height minimal silver framed glass across the far wall and entire left wall meeting at a frameless
+    corner, thin round stainless column halfway along left wall. Flat white roof overhang. A low oak bed with
+    casually draped ivory linen against solid right wall projects from right to left. Quiet pale peach dawn light
+    through the glass. The horizontal blue lake is a ribbon below a very distant and low blue ridge, no tall
+    mountains.
+  notes: >-
+    One of the additional interior studies for the website plans. These rooms have no design-bible camera or
+    clay pass, so the room size and the low, distant view are written into the prompt.
+  media: []
+  ref: 04_Renders/final/MDL_RND_rooms_v01.md

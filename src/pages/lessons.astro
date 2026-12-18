@@ -1,0 +1,81 @@
+---
+/*
+  Every lesson from every project, grouped by kind, newest first in each group. The filter (by kind,
+  project and tool) is site.js's: without the script the form stays hidden and every lesson shows.
+*/
+import Base from '../layouts/Base.astro';
+import LessonItem from '../components/LessonItem.astro';
+import { getSite, LESSON_KINDS } from '../lib/content';
+import { LESSON_LABEL, LESSON_SHORT, count, numberWord } from '../lib/format';
+
+const site = getSite();
+const lessons = site.lessons;
+const groups = LESSON_KINDS.map(kind => ({ kind, list: lessons.filter(l => l.kind === kind) })).filter(g => g.list.length);
+const projects = site.projects.filter(p => p.lessons.length);
+const toolIds = new Set(lessons.flatMap(l => l.tools));
+const tools = site.tools.filter(t => toolIds.has(t.id));
+const failed = lessons.filter(l => l.kind === 'failed').length;
+---
+<Base title="Lessons: Learning in the Open" description={`${lessons.length} lessons from ${projects.length} projects: what worked, what failed, what it cost and what we would change, filterable by project and tool.`} current="lessons">
+  <section class="hero page-head" data-enter aria-labelledby="lessons-h">
+    <div class="wrap">
+      <div class="grid page-head__grid">
+        <div class="page-head__text span-8">
+          <p class="t-label">{count(lessons.length, 'lesson')} from {numberWord(projects.length)} projects</p>
+          <h1 id="lessons-h">Every lesson from every project</h1>
+          <p class="hero__lead">What worked, what failed, what it cost and what we would change. {failed} of them are things that went wrong, kept so we do not repeat them.</p>
+        </div>
+      </div>
+      {groups.length > 1 && (
+        <nav class="jump" aria-label="Lesson kinds">
+          <ul>{groups.map(g => <li><a href={`#${g.kind}`}>{LESSON_LABEL[g.kind]} ({g.list.length})</a></li>)}</ul>
+        </nav>
+      )}
+    </div>
+  </section>
+
+  <section class="section" id="all" aria-labelledby="all-h">
+    <div class="wrap">
+      <h2 id="all-h" class="sr-only">All lessons</h2>
+      <form class="filters" data-filter hidden aria-label="Filter the lessons">
+        <div class="filters__row">
+          <fieldset class="kind-switch">
+            <legend>Kind</legend>
+            {groups.map(g => (
+              <label><input type="checkbox" name="kind" value={g.kind} checked /> {LESSON_SHORT[g.kind]}</label>
+            ))}
+          </fieldset>
+        </div>
+        <div class="filters__row">
+          <div class="field">
+            <label for="f-project">Project</label>
+            <select id="f-project" name="project">
+              <option value="">Every project</option>
+              {projects.map(p => <option value={p.slug}>{p.title}</option>)}
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-tool">Tool</label>
+            <select id="f-tool" name="tool">
+              <option value="">Every tool</option>
+              {tools.map(t => <option value={t.id}>{t.name}</option>)}
+            </select>
+          </div>
+          <button class="filters__reset" type="button" data-filter-reset>Clear the filter</button>
+        </div>
+        <p class="filters__status" data-filter-status role="status" aria-live="polite"></p>
+      </form>
+
+      <div data-filter-list>
+        {groups.map(g => (
+          <div class="group-block lesson-group" id={g.kind} data-group={g.kind}>
+            <h3 class="subhead">{LESSON_LABEL[g.kind]} <span class="lesson-group__count" data-group-count>{g.list.length}</span></h3>
+            <ul class="lessons lessons--grid">
+              {g.list.map(l => <LessonItem lesson={l} level="h4" />)}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,125 @@
+- date: 2026-12-14
+  title: Made a New Year musical card of the family
+  tools: [higgsfield]
+  detail: >-
+    A 32 second vertical card in a stylised 3D look: the couple, their dog, cheese, fizz and fireworks, with
+    sung lyrics as captions. It ends on a Higgsfield Musical Cards card. The model and prompt were not recorded,
+    and it was later left out of the elf film's complete edition.
+  media: [fs-musical-card-dog]
+  ref: ~/Downloads/hf_893507cc-85a7-4b94-818f-5f62506ca84c.mp4
+
+- date: 2026-12-14
+  title: Started Film Studio
+  tools: [claude-code]
+  model: Claude Opus 5.5
+  detail: >-
+    A private place to turn an idea into a finished photo or short film. It exists because of what slowed the
+    elf film down: stutters at joins, files that would not open, a character who changed height, a skirt that
+    vanished, takes lost in Downloads and no timeline to go back to.
+  ref: README.md
+
+- date: 2026-12-14
+  title: Built the studio command
+  tools: [claude-code, ffmpeg]
+  model: Claude Opus 5.5
+  detail: >-
+    One command to import a take from Downloads with a proper name and log, check it for size, frame rate,
+    sound and built-in stutter, join a film from a text edit list, export the shapes for each network, prepare
+    Higgsfield requests and Postiz posts, and guard private words at commit.
+  ref: README.md
+
+- date: 2026-12-14
+  title: Added HyperFrames and Remotion title starters
+  tools: [hyperframes, remotion]
+  detail: >-
+    A four second end card in HyperFrames and a three second opening title in Remotion in four shapes, both
+    free on the Mac. The starter credit was later made neutral, "A film by Your Name".
+  media: [fs-endcard-starter, fs-title-starter]
+  ref: docs/titles.md
+
+- date: 2026-12-14
+  title: Wrote a guide for each way of making a shot
+  tools: [claude-code]
+  model: Claude Opus 5.5
+  detail: >-
+    Higgsfield by hand, through the MCP connector and through the API, Google Flow, titles and posting, plus a
+    production template. Spend goes in a fixed order: free and flat-rate tools, then credits that expire
+    soonest, then paid API calls.
+  ref: AGENTS.md
+
+- date: 2026-12-14
+  title: Rebuilt the elf film from a text timeline and checked every join
+  tools: [claude-code, ffmpeg]
+  model: Claude Opus 5.5
+  detail: >-
+    The elf film became the first production. Its rebuilt cut matched the film frame for frame, three real
+    takes joined cleanly, and a deliberately bad join failed the check. A takes sheet puts the first, middle
+    and last frame of every take on one page.
+  media: [fs-joins-sheet, fs-takes-sheet, fs-bad-join, fs-clean-join]
+  ref: exports/version-1-report.md
+
+- date: 2026-12-14
+  title: Exported the four social shapes
+  tools: [ffmpeg]
+  detail: >-
+    16:9, 9:16, 1:1 and 4:5 with the sound levelled. A straight 9:16 crop cut both faces in the goodbye, so the
+    rule became a blurred background unless a crop loses 8% or less.
+  media: [fs-four-shapes, fs-916-crop, fs-916-blur]
+  ref: exports/version-1-report.md
+
+- date: 2026-12-14
+  title: Locked spending and posting
+  tools: [higgsfield, postiz]
+  detail: >-
+    Nothing is spent without a limit in the film's spend file and nothing is posted without Gray approving that
+    exact post. With a fake key, both the Higgsfield and Postiz scripts refused. Nine offline tests passed.
+  ref: exports/version-1-report.md
+
+- date: 2026-12-15
+  title: Added study, transcript, clips and storyboard commands
+  tools: [claude-code, whisper]
+  model: Claude Opus 5.5
+  detail: >-
+    Study measures a reference video on the Mac; transcript uses whisper with word times; clips cuts vertical
+    clips on whole words with captions; storyboard lists paid shots against the limit, with Gray's decision
+    and a check before each paid take. Six new offline tests.
+  ref: git log, 2026-12-15, "Add study, transcript, clips and storyboard commands"
+
+- date: 2026-12-15
+  title: Shared the studio's skills with every agent
+  tools: [claude-code]
+  model: Claude Opus 5.5
+  detail: >-
+    One copy each of the reference-video, storyboard-approval and clip-factory skills, with links so Claude
+    Code, Codex, Gemini CLI and others read the same files. Ideas from OpenMontage were noted, with nothing
+    copied, because it is AGPL licensed.
+  ref: docs/ideas-from-openmontage.md
+
+- date: 2026-12-15
+  title: Made camera tests with a realistic man
+  tools: [higgsfield]
+  detail: >-
+    A 10 second orbit round a man in a coat on a concrete plaza, and an 8 second fisheye shot of the same man
+    leaping above two geese among office workers. Neither model nor prompt was recorded.
+  media: [fs-plaza-orbit, fs-geese-fisheye]
+  ref: ~/Downloads/hf_20261215_091048_e14cc314-41d3-4fe9-99a7-cf28fe9ea46b.mp4
+
+- date: 2026-12-15
+  title: Made a 45 second neon city short
+  tools: [higgsfield]
+  detail: >-
+    A giant woman walks through a neon city at night, picks up a tiny man from the street, holds him over the
+    rooftops and sets him down. 1920 x 1080, 24 fps, with sound. A 6 second vertical clip from earlier that
+    morning shows a woman in the same outfit. Neither model nor prompt was recorded.
+  media: [fs-neon-city]
+  ref: ~/Downloads/hf_20261215_131133_548c866f-63c9-4637-8ae3-3759bd509f46.mp4
+
+- date: 2026-12-15
+  title: Cut a 21 second goodbye scene
+  tools: [higgsfield]
+  detail: >-
+    A man with a suitcase says goodbye to a woman at the front door in blue half-light, with spoken lines. It
+    uses a Higgsfield door take from that afternoon and is cut at 992 x 432, 24 fps, the elf film's frame. The
+    file is named as the final after a mouth fix; the version before the fix is not among the files.
+  media: [fs-goodbye-short]
+  ref: ~/Downloads/goodbye_mouth_final.mp4

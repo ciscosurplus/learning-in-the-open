@@ -1,0 +1,74 @@
+- date: 2026-12-08
+  tools: [higgsfield]
+  amount: 61.12
+  unit: USD
+  what: >-
+    Seedance 2.5 on the Higgsfield API for the video brochure: thirteen 480p drafts ($10.94) and eleven
+    1080p finished clips ($50.18), inside a ceiling of $89.00. The runner's estimate per request at the
+    published rates ($0.1177 a second for drafts, $0.6518 for finishes).
+  ref: 06_Film/KA_FILM_storyboard_v04.md
+
+- date: 2026-12-08
+  tools: [elevenlabs]
+  amount: 2696
+  unit: credits
+  what: >-
+    Two narration takes. Quoted at 2,210 credits on the draft script; the corrected script was longer
+    and was not quoted again before generating.
+  ref: 06_Film/KA_FILM_storyboard_v04.md
+
+- date: 2026-12-08
+  tools: [higgsfield]
+  amount: 36.34
+  unit: credits
+  what: ElevenLabs Music through the Higgsfield connector, two takes charged and one delivered (estimate about 55).
+  ref: 06_Film/KA_FILM_storyboard_v04.md
+
+- date: 2026-12-09
+  tools: [elevenlabs]
+  amount: 1899
+  unit: credits
+  what: The recorded audio description of the film, inside a ceiling of 3,000 credits for the round.
+  ref: AGENTS.md
+
+- date: 2026-12-09
+  tools: [higgsfield]
+  amount: 6
+  unit: credits
+  what: The paid upscaler in the picture size study (Bytedance Image Upscale on the connector), rejected because it repainted materials and reshaped islands.
+  ref: AGENTS.md
+
+- date: 2026-12-09
+  tools: [higgsfield]
+  amount: 10.5
+  unit: credits
+  what: >-
+    Seven Seedream 5.5 picture edits on the connector at 1.5 credits each: the living room from the
+    side (v13 and v15 kept, v14 rejected) and four follow-up edits of the terrace and pool-house views,
+    all rejected.
+  ref: AGENTS.md
+
+- date: 2026-12-09
+  tools: [higgsfield]
+  amount: 21.96
+  unit: USD
+  what: >-
+    Four film shots remade for bible d08: nine Seedance 2.5 requests (five drafts and four finishes),
+    inside a ceiling of $35.00. Runner's estimate at the published rates.
+  ref: 06_Film/KA_FILM_storyboard_v07.md
+
+- date: 2026-12-11
+  tools: [higgsfield]
+  amount: 40.78
+  unit: USD
+  what: >-
+    Six new Seedance shots for the cinema collection, drafts and finishes of 53 seconds each, inside a
+    ceiling of $45. A rate calculation (US$40.7835), not a verified invoice.
+  ref: 06_Film/KA_Cinema_v01/README.md
+
+- date: 2026-12-11
+  tools: [elevenlabs]
+  amount: 259
+  unit: credits
+  what: The narration of The Journey Home, as reported by the ElevenLabs connector.
+  ref: 06_Film/KA_Cinema_v01/README.md

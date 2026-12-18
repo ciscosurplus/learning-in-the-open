@@ -1,0 +1,104 @@
+# Dated log, oldest first. Facts come from `git log` in ~/Downloads/tools-homepage,
+# PLAN.md, README.md and CLAUDE.md. Where a commit carries a Claude co-author
+# line, the model named there is recorded. Commits without one do not say
+# which tool made them, so their tools list is left empty.
+
+- date: 2026-12-08
+  title: Wrote the build plan and the rules for coding agents
+  tools: [claude-code]
+  model: Claude Fable 5.2
+  detail: Planned a private start page built as a static Astro site from one YAML data file, served by nginx from a Dockerfile on Coolify at tools.ngnc.net behind basic auth. The plan compared two stacks and two ways to keep the page private, set six milestones and listed nine open questions for Gray.
+  ref: PLAN.md
+
+- date: 2026-12-09
+  title: Built version 1, the site, the data file and the container
+  tools: [claude-code]
+  model: Claude Fable 5.2
+  detail: One static page listed 18 tools in four groups, each with a direct link, what it does and a "Use it for" line, all read from src/data/tools.yaml and checked at build time. It filters by name or task, has keyboard shortcuts, light and dark themes and a phone layout, and works without JavaScript.
+  ref: src/data/tools.yaml
+
+- date: 2026-12-09
+  title: Hardened validation after a code review
+  tools: [claude-code]
+  model: Claude Fable 5.2
+  detail: Icons are now rebuilt from an allow-list of SVG elements, URLs must be plain https addresses with no login in them, and currency codes are checked. The web manifest is requested with credentials so it still loads behind basic auth.
+  ref: PLAN.md
+
+- date: 2026-12-09
+  title: Tightened the page after a design review
+  tools: [claude-code]
+  model: Claude Fable 5.2
+  detail: The list moved about 250 px higher, Enter now opens the best match rather than the first row, and the single-key typing shortcuts can be switched off. The "Use it for" lines were sharpened and the task shortcuts cut from eleven to nine.
+  ref: PLAN.md
+
+- date: 2026-12-09
+  title: Deployed to Coolify behind basic auth
+  tools: [coolify]
+  detail: Version 1 went live at tools.ngnc.net from the private repository, with a push to main deploying through a webhook. The login applies to every path, and deploying by hand goes through the Coolify API because the CLI command fails on this server version.
+  ref: PLAN.md
+
+- date: 2026-12-09
+  title: Added API and MCP links for every tool
+  tools: [claude-code]
+  model: Claude Fable 5.2
+  detail: Each link goes to the vendor's own documentation, checked that day. Google Flow has neither an API nor an MCP server, and YouTube has no official MCP server.
+  ref: src/data/tools.yaml
+
+- date: 2026-12-09
+  title: Added Picsart, Canva and CapCut
+  tools: [claude-code]
+  model: Claude Fable 5.2
+  detail: Descriptions, links and API and MCP facts came from each vendor's own pages. CapCut has no public API or MCP server.
+  ref: src/data/tools.yaml
+
+- date: 2026-12-12
+  title: Wrote the photo and video tool playbook
+  tools: []
+  detail: A guide to which tool to open first for each image, video and audio job, built on a three-tier rule. Flat-rate and bundled plans come first, expiring credit pools second, and pay-as-you-go APIs only for repeatable batch work.
+  ref: photo-video-tool-playbook.md
+
+- date: 2026-12-12
+  title: Added plans, allowances and a credits and usage view
+  tools: []
+  detail: The Higgsfield Max plan came first with a new /usage/ page, then verified plans, allowances and an exact reset calendar for every tool. The page shows what each plan includes for free, how many credits it gives, when they reset and whether they roll over.
+  ref: src/pages/usage.astro
+
+- date: 2026-12-12
+  title: Redesigned the page as Toolbox, with an illustrated launcher
+  tools: []
+  detail: The rows became cards under a wide alpine banner that switches between a day and a night version with the theme, with favourites, a grid or list layout and filterable credits. Both banners came from an image generator; the night one is an edit of the day one.
+  prompt: th-alpine-day
+  media: [th-launcher-day, th-launcher-night]
+  ref: README.md
+
+- date: 2026-12-12
+  title: Added Ask AI with Claude and Gemini
+  tools: [claude, gemini]
+  detail: A chat panel that drafts a workflow from the current search, sending the whole tool catalogue as context. Provider keys stay on the server, only Send makes a paid request, and a monthly budget caps the spend.
+  ref: README.md
+
+- date: 2026-12-12
+  title: Added Uptime Kuma and Immich to the self-hosted group
+  tools: [claude-code, coolify]
+  model: Claude Fable 5.2
+  detail: Uptime Kuma runs as its own Coolify service and watches the other self-hosted tools and this page; that commit is co-authored by Claude Fable 5.2. Immich joined in a second commit as the library for generated keyframes, B-roll and finished exports.
+  ref: src/data/tools.yaml
+
+- date: 2026-12-15
+  title: Added a searchable model guide
+  tools: []
+  detail: A Models page with five categories (text, images, video, voice, music), each entry naming the model, a short job, practical advice, a reference and the tools that offer it, best first. It is a snapshot of saved plans, connected catalogues and vendor guides on 15 December 2026, and the Suno plan was added the same day.
+  ref: src/data/videos.json
+
+- date: 2026-12-15
+  title: Corrected Higgsfield to 3,000 credits and pointed to Seedance 2.5 Draft
+  tools: []
+  detail: The Higgsfield allowance, recorded as 1,800 credits on 12 December, was corrected to 3,000 credits every 30 days. The tip now says to test movement and timing in Seedance 2.5 Draft, which costs no credits on this plan, before paying for the final clip.
+  ref: src/data/tools.yaml
+
+- date: 2026-12-15
+  title: Added Ask AI to the model guide
+  tools: [claude, gemini]
+  model: Claude Sonnet 5.5 and Gemini 4 Neon
+  detail: Ask AI now works on the Models page too, with the full guide as context and a budget that allows for the model chosen. On Auto, comparisons and longer questions go to Claude Sonnet 5.5 with Gemini 4 Neon as the fallback, and quick questions go to Claude Haiku 5.5 with Gemini 3.5 Flash-Lite.
+  ref: README.md
