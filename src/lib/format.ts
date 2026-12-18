@@ -129,3 +129,6 @@ export function firstSentence(text: string): string {
 export function slugify(text: string): string {
   return text.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 }
+
+export const lessonId = (lesson: { project: string; title: string }) =>
+  `lesson-${lesson.project}-${slugify(lesson.title)}`;

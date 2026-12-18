@@ -1,106 +1,84 @@
-/*
-  What the home page shows, picked from the content so the page follows the projects as they grow:
-  the hero film, the chapters of one project from first frame to final, the latest steps, a few
-  recent lessons, the photograph that develops beside them and the tools. No picture is used twice
-  on the page. Only items that need no approval lead the page, so the private and public builds
-  open on the same work.
-*/
-import type { Media, Project, Site, Step, Lesson } from './content';
-import { landscape } from './media';
+import type { Project } from './content';
 
-// the films and renders to open on, in order of preference, when they exist (chosen by eye from the
-// featured media); anything else falls back to the first featured landscape film, then image
-const HERO_PREFERENCE = ['mdl-film-dusk', 'mdl-film-hero-loop', 'mdl-film-above-the-vines'];
-const DEVELOP_PREFERENCE = ['mdl-s01-v4-cinematic', 'mdl-s02-vineyards-blue-hour', 'mdl-s10-pool-v02', 'mdl-s03-aerial'];
+// Each exercise has one observable test. The comparison and source material come
+// from the filtered project so a withheld image never enters a public page.
+type Exercise = {
+  topic: string;
+  title: string;
+  question: string;
+  answer: string;
+  tryIt: string;
+  comparison?: string;
+  prompt?: string;
+  image?: string;
+};
 
-const open = (m: Media, p?: Project) => m.approval !== 'needed' && (!p || p.approval !== 'needed');
+export const exercises: Record<string, Exercise> = {
+  'chippy-and-tinker': {
+    topic: 'Film', title: 'Keep characters consistent between shots',
+    comparison: 'ct-goodbye-height', prompt: 'ct-s07-goodbye',
+    question: 'Which elf changed height?',
+    answer: 'Look at the eyes and shoulders. Chippy shrank in the dance and stayed short in the first goodbye. The hats make it hard to tell. We remade the dance first, then used its final frame to start the goodbye.',
+    tryIt: 'Pause your last good take. Check the feet, eye lines and clothes. Export that frame as the next reference. If you replace a shot, replace its reference too.',
+  },
+  'maison-du-lac': {
+    topic: 'Architecture', title: 'Turn a 3D model into a sunlit interior',
+    comparison: 'mdl-cmp-s01-clay-anchor', prompt: 's01-style-anchor', image: 'mdl-s02-vineyards-blue-hour',
+    question: 'Which lines moved when the light changed?',
+    answer: 'The lake horizon holds, but the ceiling edge shifts and the mountain grows. A convincing render can still change the design.',
+    tryIt: 'Mark three edges on a clay render. Ask for a change of materials and light only, then overlay the result and check those edges before making the next view.',
+  },
+  'mara-veyre': {
+    topic: 'Characters', title: 'Keep a face recognisable across models',
+    comparison: 'mv-identity-hold', prompt: 'mv-anchor', image: 'mv-ep02-loft-flare',
+    question: 'What tells you this is the same person?',
+    answer: 'The light and the room change. The freckles, hazel eyes, copper-brown hair and hoops stay put. The second model got the same identity description and three reference images.',
+    tryIt: 'Write a short list of fixed features. Reuse the exact wording in a different scene, then check each feature before you animate the still.',
+  },
+  'meraki-espresso': {
+    topic: 'Web & apps', title: 'Prototype an espresso dashboard with simulated data',
+    image: 'me-brewing', comparison: 'me-idle-to-brewing',
+    question: 'Can you tell when the shot is running?',
+    answer: 'The cup is the main clue. Look again at the left hopper. Its rim shifts too, because the two images were generated separately. Even a small movement can make a stationary machine look as if it jumps.',
+    tryIt: 'Draw idle, brewing and finished screens for one machine. Keep the controls still. Ask someone to point to the current state without reading a label.',
+  },
+  'tools-homepage': {
+    topic: 'Web & apps', title: 'Find creative tools by the job they do',
+    image: 'th-tools-home', comparison: 'th-search-by-task',
+    question: 'What if you know the job but forget the app?',
+    answer: 'Searching for “voiceover” narrows 26 tools to two. ElevenLabs fits a narration job. A keyword also brings up Suno, a music tool. Every extra match costs the reader a decision.',
+    tryIt: 'Take five apps you use. Give each two everyday tasks as search terms, then try to find a tool using just a verb or a job.',
+  },
+  'film-studio': {
+    topic: 'Film', title: 'Reframe a wide film for a phone',
+    comparison: 'fs-crop-vs-blur', image: 'fs-neon-city',
+    question: 'What gets lost in a full-height crop?',
+    answer: 'The source is more than twice as wide as it is tall. A portrait crop cuts into both faces. A blurred copy fills the extra space while the original shot stays intact.',
+    tryIt: 'Preview the widest shot in a vertical frame. Check every face at both ends of the shot before applying the crop to the rest of the film.',
+  },
+  'kuca-adria': {
+    topic: 'Architecture', title: 'Render a plan without moving the walls',
+    comparison: 'ka-cmp-plan-drawing-render', prompt: 'ka-plan-lower-render',
+    question: 'Which details would you add after rendering?',
+    answer: 'Room names came last. A clean plan fixed the geometry, the image model added finishes, and a script placed the labels from the measured plan.',
+    tryIt: 'Remove labels from a plan, describe the materials room by room and compare each opening with the original. Add the text only when the walls match.',
+  },
+  'kuca-adria-living-version': {
+    topic: 'Architecture', title: 'Check a redesign from the same viewpoint',
+    comparison: 'kalv-cmp-clay-aerial', prompt: 'kalv-picture-aerial',
+    question: 'Where did the extra floor area go?',
+    answer: 'The pavilion shortened from 30.6 to 25.8 metres and the family room disappeared from the west end. The camera stayed fixed, so the change in footprint is visible.',
+    tryIt: 'Save your camera position before revising a model. Render the same untextured view after the edit and mark what moved before paying for polished pictures.',
+  },
+  muse: {
+    prompt: 'ibiza-sunset-dj-set',
+    topic: 'Film', title: 'Direct a DJ set with a one-line brief',
+    question: 'Would this clip fit the screen you have in mind?',
+    answer: 'The warehouse set came back portrait and the Ibiza set landscape. Both ran for 20 seconds. The Ibiza prompt left the frame shape open.',
+    tryIt: 'Name the venue, time of day, crowd, performers and frame shape in one sentence. Change only the venue for the second take and check the framing.',
+  },
+};
 
-export interface Chapter { step: Step; media: Media }
-export interface Home {
-  hero?: Media; // a video (its poster in the frame) or an image
-  chapters: { project: Project; list: Chapter[] } | null;
-  latest: { step: Step; media?: Media }[];
-  latestPic?: Media;
-  lessons: Lesson[];
-  develop?: Media;
-  covers: Set<string>;
-}
-
-export function pickHome(site: Site): Home {
-  const used = new Set<string>();
-  const projectOf = (m: Media) => site.project(m.project);
-  const all = [...site.media.values()];
-
-  // the project cards show their covers: those are taken first
-  const covers = new Set<string>();
-  for (const p of site.projects) {
-    const c = p.media.find(m => m.id === p.cover) ?? p.media.find(m => m.featured && m.kind === 'image') ?? p.media[0];
-    if (c) { covers.add(c.id); used.add(c.id); }
-  }
-
-  // the hero: the strongest film, never one that needs approval
-  const openFeatured = all.filter(m => m.featured && open(m, projectOf(m)) && landscape(m));
-  const hero = HERO_PREFERENCE.map(id => site.media.get(id)).find(m => m && open(m, projectOf(m)))
-    ?? openFeatured.find(m => m.kind === 'video')
-    ?? openFeatured.find(m => m.kind === 'image');
-  if (hero) used.add(hero.id);
-
-  // the chapters: the open project whose steps carry the most landscape images, three or four of its
-  // steps from the first to the last, each with a picture not used elsewhere on the page
-  let chapters: Home['chapters'] = null;
-  const candidates = site.projects
-    .filter(p => p.approval !== 'needed')
-    .map(p => {
-      const withPics = p.steps.map(step => ({ step, media: step.media.map(id => site.media.get(id)).find(m => m && m.kind === 'image' && landscape(m) && open(m, p) && !used.has(m.id)) }))
-        .filter((c): c is Chapter => !!c.media);
-      return { project: p, withPics };
-    })
-    .filter(c => c.withPics.length >= 3)
-    .sort((a, b) => b.withPics.length - a.withPics.length || a.project.order - b.project.order);
-  if (candidates.length) {
-    const { project, withPics } = candidates[0];
-    const n = Math.min(4, withPics.length);
-    const picks: Chapter[] = [];
-    const seenMedia = new Set<string>();
-    for (let i = 0; i < n; i++) {
-      // spread evenly from the first to the last step that has a picture
-      const at = Math.round((i * (withPics.length - 1)) / (n - 1));
-      const c = withPics[at];
-      if (!seenMedia.has(c.media.id)) { picks.push(c); seenMedia.add(c.media.id); }
-    }
-    if (picks.length >= 3) {
-      picks.forEach(c => used.add(c.media.id));
-      chapters = { project, list: picks };
-    }
-  }
-
-  // the photograph that develops beside the lessons: a strong render from another part of the work
-  const develop = DEVELOP_PREFERENCE.map(id => site.media.get(id)).find(m => m && open(m, projectOf(m)) && !used.has(m.id))
-    ?? all.find(m => m.featured && m.kind === 'image' && landscape(m) && open(m, projectOf(m)) && !used.has(m.id) && m.project !== chapters?.project.slug)
-    ?? all.find(m => m.kind === 'image' && landscape(m) && open(m, projectOf(m)) && !used.has(m.id));
-  if (develop) used.add(develop.id);
-
-  // the latest steps, newest first, beside one picture: the newest of theirs that is open and wide, else
-  // the newest open render not shown above
-  const latest = site.steps.slice(0, 4).map(step => ({ step, media: undefined as Media | undefined }));
-  const fromSteps = site.steps.slice(0, 12).flatMap(st => st.media.map(id => site.media.get(id)))
-    .find((m): m is Media => !!m && m.kind === 'image' && landscape(m) && open(m, projectOf(m)) && !used.has(m.id));
-  const latestPic = fromSteps
-    ?? [...all].sort((a, b) => (a.date < b.date ? 1 : -1)).find(m => m.kind === 'image' && landscape(m) && open(m, projectOf(m)) && !used.has(m.id));
-  if (latestPic) used.add(latestPic.id);
-
-  // a few recent lessons: newest first, short enough to read whole, a different kind each where they can be
-  const shortOnes = site.lessons.filter(l => l.body.length <= 220 && l.title.length <= 70);
-  const lessons: Lesson[] = [];
-  for (const l of shortOnes) {
-    if (lessons.length >= 3) break;
-    if (!lessons.some(x => x.kind === l.kind)) lessons.push(l);
-  }
-  for (const l of shortOnes) {
-    if (lessons.length >= 3) break;
-    if (!lessons.includes(l)) lessons.push(l);
-  }
-  lessons.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
-
-  return { hero, chapters, latest, latestPic, lessons, develop, covers };
+export function topic(p: Project) {
+  return exercises[p.slug]?.topic ?? 'Other';
 }

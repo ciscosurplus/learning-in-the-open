@@ -266,6 +266,35 @@
   duration: 14.0
   featured: true
 
+- id: mv-relaunch-trailer
+  title: Mara introduces Maison du Lac
+  kind: video
+  file: media/mara-veyre/mv-relaunch-trailer.mp4
+  thumb: media/mara-veyre/mv-relaunch-trailer-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/instagram/relaunch/final/Trailer_v01.mp4
+  date: 2026-12-15
+  tools: [elevenlabs, heygen, ffmpeg]
+  model: ElevenLabs v3, HeyGen Avatar 6 Turbo
+  caption: Watch the roof at 11 seconds. The drawing gives way to a matching aerial view just as Mara asks whether the house could be built.
+  width: 720
+  height: 1280
+  duration: 20.0
+  featured: true
+
+- id: mv-relaunch-lighting
+  title: One living room, four moods
+  kind: video
+  file: media/mara-veyre/mv-relaunch-lighting.mp4
+  thumb: media/mara-veyre/mv-relaunch-lighting-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/instagram/relaunch/final/Lighting_v01.mp4
+  date: 2026-12-15
+  tools: [codex, ffmpeg]
+  caption: Compare the sky and the light on the table in four views of the same room. Which would you choose for the rest of the house?
+  width: 720
+  height: 1280
+  duration: 12.0
+  featured: true
+
 - id: mv-ep08-reel-elise
   title: Episode 8, Where will your lorries turn?
   kind: video

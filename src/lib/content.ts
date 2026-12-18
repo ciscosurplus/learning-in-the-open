@@ -38,6 +38,7 @@ export interface Media {
   tools: string[];
   model?: string;
   caption?: string;
+  captions?: string; // English WebVTT track
   width: number;
   height: number;
   duration?: number;
@@ -391,6 +392,7 @@ function readProject(slug: string, P: Problems): Project | null {
       tools: e.list('tools'),
       model: e.opt('model'),
       caption: e.opt('caption'),
+      captions: e.opt('captions') ? sitePath(e.str('captions')) : undefined,
       width: e.num('width') ?? 0,
       height: e.num('height') ?? 0,
       duration: e.num('duration', false),
@@ -399,8 +401,10 @@ function readProject(slug: string, P: Problems): Project | null {
       approvalReason: e.opt('approval_reason'),
     };
     if (m.width <= 0 || m.height <= 0) { if (e.data.width !== undefined && e.data.height !== undefined) P.error(e.where, '"width" and "height" must be above 0'); }
-    for (const key of ['file', 'thumb'] as const) {
+    if (m.captions && (m.kind !== 'video' || !m.captions.endsWith('.vtt'))) P.error(e.where, 'captions require a video and a .vtt file');
+    for (const key of ['file', 'thumb', 'captions'] as const) {
       const p = m[key];
+      if (!p) continue;
       if (p === '/') continue;
       if (p.includes('..')) { P.error(e.where, `"${key}" must stay under public/ (found "${p}")`); continue; }
       if (!fs.existsSync(path.join(PUBLIC_DIR, p))) P.error(e.where, `"${key}" points at public${p}, which does not exist`);

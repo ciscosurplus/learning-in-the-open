@@ -102,3 +102,10 @@
   model: Claude Sonnet 5.5 and Gemini 4 Neon
   detail: Ask AI now works on the Models page too, with the full guide as context and a budget that allows for the model chosen. On Auto, comparisons and longer questions go to Claude Sonnet 5.5 with Gemini 4 Neon as the fallback, and quick questions go to Claude Haiku 5.5 with Gemini 3.5 Flash-Lite.
   ref: README.md
+
+- date: 2026-12-18
+  title: Updated the catalogue and tried a search by task
+  tools: []
+  detail: The December update added Genspark, recorded the end date for CapCut Pro and separated the cloud balance from recurring allowances. We tried “voiceover” in the updated catalogue and got two matches from 26 tools. The screen previews hide personal plan badges.
+  media: [th-tools-home, th-voiceover]
+  ref: src/data/tools.yaml

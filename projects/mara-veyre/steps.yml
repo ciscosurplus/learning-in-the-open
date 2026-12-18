@@ -163,12 +163,13 @@
 
 - date: 2026-12-15
   title: Relaunched the Instagram profile
-  tools: [instagram, elevenlabs, heygen]
+  tools: [instagram, elevenlabs, heygen, ffmpeg]
   model: HeyGen Avatar 6 Turbo
   detail: >-
-    The display name became "Mara Veyre | AI Dream Home", the bio and all five captions were
-    rewritten, and a 20 s trailer and a 12 s four-moods comparison went live. The trailer used
-    one short voice session and a six-second talking insert.
+    We rewrote the bio and all five captions under the new display name "Mara Veyre | AI Dream Home".
+    The 20-second trailer combined a short voice session and a six-second talking take with existing
+    house footage. A second Reel turned four lighting studies from Maison du Lac into a 12-second vote.
+  media: [mv-relaunch-trailer, mv-relaunch-lighting]
   ref: ~/Downloads/maison-du-lac/10_Creator/instagram/relaunch/README.md
 
 - date: 2026-12-16

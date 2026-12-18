@@ -1,0 +1,8 @@
+---
+interface Props { href: string; title: string; label?: boolean }
+const { href, title, label } = Astro.props;
+---
+<button type="button" class="save" data-save={href} data-title={title} aria-pressed="false" aria-label={`Save ${title}`} hidden>
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a1 1 0 011-1h12a1 1 0 011 1v17l-7-4.6L5 21z"/></svg>
+  {label && <span>Save</span>}
+</button>

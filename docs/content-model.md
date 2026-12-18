@@ -1,6 +1,6 @@
 # Content model
 
-Everything the site shows comes from plain YAML files in `projects/<slug>/` and from `tools.yml`. Media files live in `public/media/<slug>/`. One folder per project; nothing else needs touching to add a project.
+Everything the site shows comes from plain YAML files in `projects/<slug>/` and from `tools.yml`. Media files live in `public/media/<slug>/`. One folder per project. For a guided exercise, add the project slug, question, explanation and optional comparison and prompt IDs in `src/lib/home.ts`. Other projects still appear in the library.
 
 House style for all text: British English, no em dashes (use a comma, colon or full stop), no emojis, plain sentences. Dates are ISO `YYYY-MM-DD`.
 
@@ -89,6 +89,7 @@ approval_reason: ""              # e.g. "Client work" or "Shows a real person's 
   caption: One sentence a visitor would want to know.
   width: 1600
   height: 900
+  captions: media/maison-du-lac/film.vtt  # optional English WebVTT track for a video
   duration: 8.0                   # videos only, seconds
   featured: true                  # optional: shows in the project's best-of strip
   approval: needed                # optional: needed for client work or a real person's likeness
@@ -122,7 +123,7 @@ Models (Veo 3.1, Nano Banana Pro, Kling 2.5, Soul, Seedance and so on) go in the
 
 - Only curated, compressed web versions are committed. Originals stay on the Mac and are referenced by `original:`.
 - Use `scripts/add-media.sh` to make web versions: images become a JPEG at most 1600 px on the long edge plus a 640 px thumb; videos become H.264 at most 1280 px on the long edge plus a poster frame. Metadata (including GPS) is stripped.
-- Budget: `public/media` stays under 250 MB, the whole repo under 300 MB. Per project: maison-du-lac 55 MB, mara-veyre 25 MB, film-studio 60 MB, kuca-adria 35 MB, kuca-adria-living-version 35 MB, tools-homepage 5 MB, muse 25 MB. No single file over 8 MB. Trim long videos to the best 10 to 30 seconds.
+- Budget: `public/media` stays under 250 MB, the whole repo under 300 MB. Per project: maison-du-lac 55 MB, mara-veyre 25 MB, film-studio 60 MB, kuca-adria 35 MB, kuca-adria-living-version 35 MB, tools-homepage 5 MB, muse 25 MB. No single file over 8 MB. Use short excerpts by default. A full viewing copy can fit the same limits by lowering its bitrate or resolution. Check the full picture and audio for private material before adding it.
 - Privacy: no children's names from the elf film anywhere in the repo, no real children's faces, nothing from NTT DATA, Pacelayer, Wispnet, research-studio or any client-confidential repo, and no keys, tokens or passwords.
 - Kuća Adria (both versions) is client work: `approval: needed` on the project and on every media item.
 - Anything showing a real person's likeness: `approval: needed` with the reason.

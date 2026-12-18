@@ -84,9 +84,9 @@
   ref: photo-video-tool-playbook.md
 
 - date: 2026-12-12
-  title: CapCut for short clips, Descript only for long recordings
+  title: Trim a recording before spending transcription time
   kind: cost
-  body: Shorts, Reels and TikToks with captions are cut in CapCut, which is unlimited on the plan. Descript is kept for long talking-head, podcast and screen recordings, and the footage is trimmed locally first because every uploaded minute counts against its monthly media hours.
+  body: We used CapCut for short clips and kept Descript for long recordings. Trimming the false starts and dead air locally first meant fewer uploaded minutes counted against the monthly allowance.
   tools: [capcut, descript]
   ref: photo-video-tool-playbook.md
 
@@ -159,3 +159,17 @@
   body: Try the same hook at two speeds in Suno v6-mini, pick the better one, then build the full song in v6.1. Preview it in Suno before spending a download, because unused monthly credits and downloads expire.
   tools: [suno]
   ref: src/data/music.json
+
+- date: 2026-12-18
+  title: Test a search with a job you actually need to do
+  kind: next
+  body: Searching for “voiceover” brought back ElevenLabs and Suno. The first card says “Voiceovers”, while the second offers music and matches through a keyword. Try five everyday tasks on your own list, then remove any keyword you cannot explain from the result card.
+  tools: [elevenlabs, suno]
+  ref: src/data/tools.yaml
+
+- date: 2026-12-18
+  title: Keep a balance separate from a monthly allowance
+  kind: cost
+  body: A balance tells you what is available on the day you check. An allowance tells you what comes back at the next reset. Label the first with a date and the second with its reset rule so you do not budget the same credits twice.
+  tools: [ai-studio]
+  ref: photo-video-tool-playbook.md

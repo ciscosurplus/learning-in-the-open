@@ -379,3 +379,36 @@
   caption: The second pass replaced still pictures in the credits with moments from the film playing in gold ovals.
   width: 1600
   height: 900
+
+- id: ct-final
+  title: Home for Christmas, final cut
+  kind: video
+  file: media/chippy-and-tinker/ct-final.mp4
+  thumb: media/chippy-and-tinker/ct-farewell-v3.jpg
+  captions: media/chippy-and-tinker/ct-final.vtt
+  original: ~/Downloads/film-studio/media/chippy-and-tinker/original-folder/Chippy-and-Tinker-Home-for-Christmas.mp4
+  date: 2026-12-14
+  tools: [higgsfield, ffmpeg]
+  model: Seedance 2.5
+  caption: All 1,056 frames of the final cut. Listen for the chime as the star lights up. The elves say their goodbyes at the end.
+  width: 1280
+  height: 558
+  duration: 44
+  approval: needed
+  approval_reason: Family film approved for the password-protected site only.
+
+- id: ct-complete
+  title: Home for Christmas, complete edition
+  kind: video
+  file: media/chippy-and-tinker/ct-complete.mp4
+  thumb: media/chippy-and-tinker/ct-title-card.jpg
+  captions: media/chippy-and-tinker/ct-complete.vtt
+  original: ~/Downloads/film-studio/exports/chippy-and-tinker/Chippy-and-Tinker-Home-for-Christmas-complete.mp4
+  date: 2026-12-14
+  tools: [hyperframes, codex, real-esrgan, higgsfield, ffmpeg]
+  caption: The opening titles and three greetings lead into the full film at 0:57, followed by the animated credits. Watch how the still portraits in the credits come to life.
+  width: 960
+  height: 540
+  duration: 126
+  approval: needed
+  approval_reason: Family film approved for the password-protected site only.

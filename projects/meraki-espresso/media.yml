@@ -1,0 +1,76 @@
+# The two screens come from the static sample-data preview, rendered at
+# 1200 CSS pixels wide with the project's bundled Bricolage Grotesque.
+- id: me-brewing-screen
+  title: The iPad preview, 18 seconds into a simulated espresso
+  kind: image
+  file: media/meraki-espresso/me-brewing-screen.jpg
+  thumb: media/meraki-espresso/me-brewing-screen-thumb.jpg
+  original: ~/Downloads/meraki-espresso-ha/www/mock/index.html
+  date: 2026-12-07
+  tools: [claude-code, codex]
+  caption: The early preview uses sample readings. The “brew” label changed after the warm-up test.
+  width: 1200
+  height: 830
+  featured: true
+  approval: needed
+  approval_reason: Private prototype with generated product images.
+
+- id: me-journal
+  title: Shot journal showing two espresso curves above a pump timeline
+  kind: image
+  file: media/meraki-espresso/me-journal.jpg
+  thumb: media/meraki-espresso/me-journal-thumb.jpg
+  original: ~/Downloads/meraki-espresso-ha/www/mock/index.html
+  date: 2026-12-07
+  tools: [claude-code]
+  caption: In this sample, the amber shot finishes 3.5 seconds sooner than the blue one, with only 0.6 g between them.
+  width: 1152
+  height: 848
+  featured: true
+  approval: needed
+  approval_reason: Private prototype with sample data.
+
+- id: me-idle
+  title: The espresso machine with an empty tray
+  kind: image
+  file: media/meraki-espresso/me-idle.jpg
+  thumb: media/meraki-espresso/me-idle-thumb.jpg
+  original: ~/Downloads/meraki-espresso-ha/www/assets/machine-idle.jpg
+  date: 2026-12-07
+  tools: [codex]
+  caption: The dark surfaces leave space for the app to draw the current readings.
+  width: 1122
+  height: 1402
+  featured: true
+  approval: needed
+  approval_reason: Generated view of the manufacturer's product.
+
+- id: me-brewing
+  title: Espresso pouring into a glass cup
+  kind: image
+  file: media/meraki-espresso/me-brewing.jpg
+  thumb: media/meraki-espresso/me-brewing-thumb.jpg
+  original: ~/Downloads/meraki-espresso-ha/www/assets/machine-brewing.jpg
+  date: 2026-12-07
+  tools: [codex]
+  caption: The stream of coffee and the glass give a second cue beside the timer.
+  width: 1122
+  height: 1402
+  featured: true
+  approval: needed
+  approval_reason: Generated view of the manufacturer's product.
+
+- id: me-steaming
+  title: A milk jug under the steam wand
+  kind: image
+  file: media/meraki-espresso/me-steaming.jpg
+  thumb: media/meraki-espresso/me-steaming-thumb.jpg
+  original: ~/Downloads/meraki-espresso-ha/www/assets/machine-steaming.jpg
+  date: 2026-12-07
+  tools: [codex]
+  caption: In the third view the jug draws the eye to the steam wand on the right.
+  width: 1122
+  height: 1402
+  featured: true
+  approval: needed
+  approval_reason: Generated view of the manufacturer's product.

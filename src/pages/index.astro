@@ -2,172 +2,86 @@
 import Base from '../layouts/Base.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import StepItem from '../components/StepItem.astro';
-import LessonItem from '../components/LessonItem.astro';
+import Compare from '../components/Compare.astro';
 import { getSite } from '../lib/content';
-import { pickHome } from '../lib/home';
-import { day, duration, firstSentence, numberWord } from '../lib/format';
-import { fullSize, thumbSize } from '../lib/media';
-import { iconAt } from '../lib/icons';
+import { topic } from '../lib/home';
+import { films } from '../lib/films';
+import { duration } from '../lib/format';
 
 const site = getSite();
-const home = pickHome(site);
-const projects = site.projects;
-const stepsTotal = projects.reduce((n, p) => n + p.steps.length, 0);
-const lessonsTotal = site.lessons.length;
-
-// the tools that did the most steps, named in the hero's line and shown in the tools strip
-const byUse = site.toolUses.filter(u => u.steps > 0 && u.tool.known).sort((a, b) => b.steps - a.steps || b.projects.length - a.projects.length);
-// the AI creative tools the record is about (Gray's list), named in the hero in the order of how much they did
-const CREATIVE = new Set(['higgsfield', 'google-flow', 'veo', 'nano-banana', 'heygen', 'hyperframes', 'remotion', 'elevenlabs', 'blender', 'muse', 'kling']);
-const named = byUse.filter(u => CREATIVE.has(u.tool.id)).slice(0, 4).map(u => u.tool.name);
-const toolList = named.length > 1 ? `${named.slice(0, -1).join(', ')} and ${named[named.length - 1]}` : named[0] ?? 'AI tools';
-const strip = byUse.slice(0, 12);
-const uses = site.toolUses.filter(u => u.tool.known);
-
-const hero = home.hero;
-const heroPoster = hero ? (hero.kind === 'video' ? { src: hero.thumb, ...fullSize(hero) } : { src: hero.file, ...fullSize(hero) }) : null;
-const heroProject = hero ? site.project(hero.project) : undefined;
-
-// two rows of project cards over two screens from five projects up, one screen below that
-const twoRows = projects.length > 4;
-const firstRow = twoRows ? projects.slice(0, Math.ceil(projects.length / 2)) : projects;
-const secondRow = twoRows ? projects.slice(Math.ceil(projects.length / 2)) : [];
-const span = (n: number) => `span-${12 / Math.max(1, Math.min(4, n)) | 0}`;
-
-const moments = [home.chapters ? 'photo-chapters' : '', home.develop ? 'picture-develops' : ''].filter(Boolean);
-const title = 'Learning in the Open: what we made learning AI creative tools';
-const description = `${numberWord(projects.length, true)} projects in concept houses, films and websites, with ${stepsTotal} dated steps, every prompt and ${lessonsTotal} lessons on what worked and what failed.`;
+const feature = site.project('chippy-and-tinker') ?? site.project('maison-du-lac')!;
+const elves = feature.slug === 'chippy-and-tinker';
+const film = films(site)[0];
+const clip = site.media.get(elves ? 'ct-teaser' : 'mdl-film-dusk')!;
+const poster = elves ? site.media.get('ct-goodbye-final')!.file : clip.thumb;
+const href = `/projects/${feature.slug}/`;
+const topics = [...new Set(site.projects.map(topic))];
+const order = ['maison-du-lac', 'mara-veyre', 'meraki-espresso', 'chippy-and-tinker',
+  'tools-homepage', 'film-studio', 'kuca-adria', 'muse', 'kuca-adria-living-version'];
+const rank = (slug: string) => order.includes(slug) ? order.indexOf(slug) : order.length;
+const projects = [...site.projects].sort((a,b) => rank(a.slug) - rank(b.slug));
+const example = site.comparisons.find(c => c.id === 'mdl-cmp-drone-kling-seedance');
+const drone = site.media.get('mdl-drone-four-way');
 ---
-<Base title={title} description={description} page="home" moments={moments} close>
-  <section class="hero hero--film" data-enter aria-labelledby="hero-h">
-    <div class="wrap"><div class="hero-text hero__in">
-      <div class="hero__media hero__fill">
-        {heroPoster && hero && <img src={heroPoster.src} alt={hero.title} width={heroPoster.width} height={heroPoster.height} fetchpriority="high" />}
-        <div class="hero__over">
-          <div>
-            <h1 id="hero-h">What we made learning AI creative tools</h1>
-            <p class="hero__lead">{numberWord(projects.length, true)} projects, {stepsTotal} dated steps and {lessonsTotal} lessons from {toolList}, each kept with its prompts and what it cost.</p>
-            <div class="btn-row">
-              <a class="btn btn--primary" href="/lessons/">Read the lessons</a>
-              <a class="btn btn--secondary" href="#projects">See the projects</a>
-            </div>
-          </div>
-          {hero && hero.kind === 'video' && (
-            <button class="ly-play" type="button" data-film={hero.file}>
-              <span class="ly-play__disc"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor" /></svg></span>
-              <span class="ly-play__label">Play the film<small>{heroProject?.title}{hero.duration ? `, ${duration(hero.duration)}` : ''}</small></span>
-            </button>
-          )}
-          {hero && hero.kind === 'image' && heroProject && (
-            <a class="ly-play" href={`/projects/${heroProject.slug}/`}>
-              <span class="ly-play__label">See how it was made<small>{heroProject.title}</small></span>
-            </a>
-          )}
-        </div>
-      </div>
-    </div></div>
-  </section>
-
-  <section class:list={['section', { g2: twoRows }]} id="projects" aria-labelledby="projects-h">
+<Base title="Learning in the Open | Creative AI projects and lessons"
+  description={`Learn creative AI techniques from ${projects.length} projects. Compare takes, borrow prompts and see what we changed after each mistake.`}
+  page="home" current="home">
+  <section class="hero feature" data-enter aria-labelledby="feature-title">
     <div class="wrap">
-      <div class="group">
-        <div class="section-head">
-          <h2 id="projects-h">{numberWord(projects.length, true)} projects so far</h2>
-          <p>Concept houses, films, a creator series and the websites around them. Each keeps its steps in order, what it taught us and its best frames.</p>
-        </div>
-        <div class="grid pgrid">
-          {firstRow.map(p => <ProjectCard project={p} class={span(firstRow.length)} />)}
-        </div>
-      </div>
-      <div class="group">
-        {twoRows && (
-          <div class="grid pgrid fill">
-            {secondRow.map(p => <ProjectCard project={p} class={span(secondRow.length)} />)}
-          </div>
-        )}
-        <div class="toolstrip">
-          <div class="toolstrip__head">
-            <h3>The tools behind the work</h3>
-            <a class="link" href="/tools/">All {uses.length} tools, with what each is for</a>
-          </div>
-          <ul class="toolstrip__list">
-            {strip.map(u => {
-              const icon = iconAt(u.tool.id, 20);
-              return (
-                <li>
-                  <a class="toolchip" href={`/tools/#${u.tool.id}`}>
-                    {icon && <img class:list={['toolchip__icon', { 'ic-ink': icon.ink }]} src={icon.src} alt="" width={icon.width} height={icon.height} loading="lazy" decoding="async" />}
-                    <span class="toolchip__name">{u.tool.name}</span>
-                    <span class="toolchip__count">{u.steps}</span>
-                  </a>
-                </li>
-              );
-            })}
-          </ul>
+      <div class="feature-copy">
+        <p class="kicker"><svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M10 0v20M0 10h20M3 3l14 14M3 17 17 3"/></svg> Featured lesson</p>
+        <h1 id="feature-title">{elves ? <>Keeping AI characters <em>consistent</em></> : <>From clay model to <em>sunlight</em></>}</h1>
+        <p class="intro">{elves ? 'One elf shrank. The other lost her skirt mid-spin. See how a single reference frame fixed the next shot in Chippy and Tinker.' : 'See how we took a house from a plain Blender model to a lakeside interior, and which lines moved along the way.'}</p>
+        <div class="feature-links">
+          <a class="ink-button" href={href+'#practice'}>Start lesson <span aria-hidden="true">→</span></a>
+          <a class="plain-link" href={href}>View project <span aria-hidden="true">↗</span></a>
         </div>
       </div>
+      <a class="screen" href={film?.src ?? clip.file} data-play data-captions={film?.captions} data-enter-media>
+        <img src={poster} alt="" width="1280" height="720" fetchpriority="high"/>
+        <div class="screen-info">
+          <span class="play"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.8Q6 3 8 4l13 7q2 1 0 2L8 20q-2 1-2-1z"/></svg></span>
+          <div><strong>{elves ? 'Chippy & Tinker' : 'Maison du Lac'}</strong>
+            <span>{film ? `Watch the ${film.title.toLowerCase()}` : elves ? 'Watch the teaser' : 'Watch the dusk excerpt'}</span></div>
+          <time>{film?.length ?? duration(clip.duration)}</time>
+        </div>
+      </a>
     </div>
   </section>
 
-  {home.chapters && (
-    <section class="section" id="making" data-moment="photo-chapters" aria-labelledby="making-h">
-      <div class="wrap mo-ph">
-        <div class="mo-ph__head">
-          <h2 id="making-h">{home.chapters.project.title}: the work from first frame to final</h2>
-          <p>{numberWord(home.chapters.list.length, true)} of its {home.chapters.project.steps.length} steps, in the order we took them.</p>
+  <section id="projects" class="shelf" aria-labelledby="project-heading">
+    <div class="wrap">
+      <div class="shelf-head">
+        <h2 id="project-heading">Project library</h2>
+        <div data-topics hidden role="group" aria-label="Filter projects by subject">
+          {['All', ...topics].map(t => <button type="button" data-category={t} aria-pressed={t==='All' ? 'true' : 'false'}>{t}</button>)}
         </div>
-        <ol class="mo-ph__list">
-          {home.chapters.list.map(c => (
-            <li class="mo-ph__ch">
-              <figure class="mo-ph__pic"><img src={c.media.file} alt={c.media.title} width={fullSize(c.media).width} height={fullSize(c.media).height} loading="lazy" decoding="async" /></figure>
-              <h3>{c.step.title}</h3>
-              <p>{day(c.step.date)}. {firstSentence(c.step.detail)}</p>
-            </li>
-          ))}
-        </ol>
-      </div>
-    </section>
-  )}
-
-  <section class:list={['section split-home', { g2m: !!home.latestPic }]} id="latest" aria-labelledby="latest-h">
-    <div class="wrap grid">
-      <div class="group span-7">
-        <div class="section-head">
-          <h2 id="latest-h">The latest steps</h2>
-          <p>What we did most recently, across every project, newest first.</p>
+        <div class="views" role="group" aria-label="Project layout" hidden>
+          <button data-view="grid" aria-pressed="true" aria-label="Grid view"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M2 2h7v7H2zm9 0h7v7h-7zM2 11h7v7H2zm9 0h7v7h-7z"/></svg></button>
+          <button data-view="list" aria-pressed="false" aria-label="List view"><svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 4h16M2 10h16M2 16h16"/></svg></button>
         </div>
-        <ol class="timeline timeline--home">
-          {home.latest.map(({ step }) => <StepItem step={{ ...step, media: [] }} compact level="p" />)}
-        </ol>
       </div>
-      {home.latestPic && (
-        <figure class="split-home__pic span-5 start-8"><img src={home.latestPic.file} alt={home.latestPic.title} width={fullSize(home.latestPic).width} height={fullSize(home.latestPic).height} loading="lazy" decoding="async" /></figure>
-      )}
+      <p class="sr-only" role="status" data-project-status></p>
+      <div class="library">{projects.map(project => <ProjectCard {project}/>)}</div>
     </div>
   </section>
 
-  <section class:list={['section split-home', { g2m: !!home.develop }]} id="lessons" aria-labelledby="lessons-h">
-    <div class="wrap grid">
-      <div class="group span-7">
-        <div class="section-head">
-          <h2 id="lessons-h">What the latest work taught us</h2>
-          <p>What worked, what failed, what it cost and what we would do differently next time.</p>
-        </div>
-        <ul class="lessons lessons--home">
-          {home.lessons.map(l => <LessonItem lesson={l} showKind compact level="p" />)}
-        </ul>
+  {example && <section class="shelf" id="making" aria-labelledby="test-title">
+    <div class="wrap test">
+      <div>
+        <p class="kicker">Model test</p>
+        <h2 id="test-title">Which drone shot would you pay for?</h2>
+        <p>We asked four models for the same rising arc. Watch the roofline in the four takes, then compare the two frames here at 6.5 seconds.</p>
+        {drone && <a class="ink-button" data-play href={drone.file}>Watch all four takes <span aria-hidden="true">↗</span></a>}
+        <a class="plain-link" href="/compare/">All comparisons →</a>
       </div>
-      {home.develop && (
-        <figure class="develop split-home__pic span-5 start-8" data-moment="picture-develops"><img src={home.develop.file} alt={home.develop.title} width={fullSize(home.develop).width} height={fullSize(home.develop).height} loading="lazy" decoding="async" /></figure>
-      )}
+      <Compare comparison={example} />
+    </div>
+  </section>}
+  <section class="shelf" id="latest" aria-labelledby="latest-h">
+    <div class="wrap">
+      <div class="shelf-head"><h2 id="latest-h">From the workbench</h2><a class="plain-link" href="/lessons/">Browse {site.lessons.length} lessons →</a></div>
+      <ol class="timeline">{site.steps.slice(0,4).map(step => <StepItem {step} compact level="h3"/>)}</ol>
     </div>
   </section>
-
-  <div class="closing__cta close--type" slot="close">
-    <div class="section-head">
-      <h2 id="close-h">Every lesson from every project</h2>
-      <p>{lessonsTotal} lessons, grouped by what worked, what failed, what it cost and what we would change. Filter them by project or tool.</p>
-    </div>
-    <a class="btn btn--primary btn--xl" href="/lessons/">Read the lessons<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8" /><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" /></svg></a>
-  </div>
 </Base>

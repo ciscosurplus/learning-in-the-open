@@ -17,20 +17,11 @@ const tools = site.tools.filter(t => toolIds.has(t.id));
 const failed = lessons.filter(l => l.kind === 'failed').length;
 ---
 <Base title="Lessons: Learning in the Open" description={`${lessons.length} lessons from ${projects.length} projects: what worked, what failed, what it cost and what we would change, filterable by project and tool.`} current="lessons">
-  <section class="hero page-head" data-enter aria-labelledby="lessons-h">
+  <section class="hero page-head lessons-head" data-enter aria-labelledby="lessons-h">
     <div class="wrap">
-      <div class="grid page-head__grid">
-        <div class="page-head__text span-8">
-          <p class="t-label">{count(lessons.length, 'lesson')} from {numberWord(projects.length)} projects</p>
-          <h1 id="lessons-h">Every lesson from every project</h1>
-          <p class="hero__lead">What worked, what failed, what it cost and what we would change. {failed} of them are things that went wrong, kept so we do not repeat them.</p>
-        </div>
-      </div>
-      {groups.length > 1 && (
-        <nav class="jump" aria-label="Lesson kinds">
-          <ul>{groups.map(g => <li><a href={`#${g.kind}`}>{LESSON_LABEL[g.kind]} ({g.list.length})</a></li>)}</ul>
-        </nav>
-      )}
+      <p class="kicker">{count(lessons.length, 'lesson')} from {numberWord(projects.length)} projects</p>
+      <h1 id="lessons-h">Lesson library</h1>
+      <p>Looking for a fix? Start with <a href="?kind=failed">the {failed} things that went wrong</a>.</p>
     </div>
   </section>
 
@@ -39,14 +30,16 @@ const failed = lessons.filter(l => l.kind === 'failed').length;
       <h2 id="all-h" class="sr-only">All lessons</h2>
       <form class="filters" data-filter hidden aria-label="Filter the lessons">
         <div class="filters__row">
+          <div class="field">
+            <label for="f-text">Search lessons</label>
+            <input id="f-text" name="q" type="search" placeholder="Try lighting or voice" />
+          </div>
           <fieldset class="kind-switch">
-            <legend>Kind</legend>
+            <legend>Include</legend>
             {groups.map(g => (
               <label><input type="checkbox" name="kind" value={g.kind} checked /> {LESSON_SHORT[g.kind]}</label>
             ))}
           </fieldset>
-        </div>
-        <div class="filters__row">
           <div class="field">
             <label for="f-project">Project</label>
             <select id="f-project" name="project">
@@ -61,7 +54,7 @@ const failed = lessons.filter(l => l.kind === 'failed').length;
               {tools.map(t => <option value={t.id}>{t.name}</option>)}
             </select>
           </div>
-          <button class="filters__reset" type="button" data-filter-reset>Clear the filter</button>
+          <button class="filters__reset" type="button" data-filter-reset>Clear filters</button>
         </div>
         <p class="filters__status" data-filter-status role="status" aria-live="polite"></p>
       </form>

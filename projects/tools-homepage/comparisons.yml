@@ -1,3 +1,14 @@
+- id: th-search-by-task
+  title: What does a search for “voiceover” bring back?
+  kind: other
+  before: th-tools-home
+  after: th-voiceover
+  before_label: All 26 tools
+  after_label: Two matches
+  note: Compare the first cards under the search box. ElevenLabs is the direct match for narration. Suno appears because a keyword links it to the task. Would you keep that keyword if you were looking for a speaking voice?
+  approval: needed
+  approval_reason: Private website preview with plan badges hidden.
+
 - id: th-banner-day-night
   title: Launcher banner, day against night
   kind: other

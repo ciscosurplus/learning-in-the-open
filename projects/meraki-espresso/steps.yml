@@ -1,0 +1,38 @@
+# The coding model comes from the co-author lines of commits e61c557,
+# 0d8196f, 646c12c and 076b810. The image model was not recorded.
+- date: 2026-12-07
+  title: Made three views of the same machine
+  tools: [codex]
+  detail: Product photos gave us a reference for the shape, but the angles and props varied. We used the image tool in Codex to make a matching set for the machine at rest, pouring an espresso and steaming milk.
+  media: [me-idle, me-brewing, me-steaming]
+  ref: docs/decisions.md
+
+- date: 2026-12-07
+  title: Tried the interface with sample readings
+  tools: [claude-code]
+  model: Claude Fable 5.2
+  detail: In the preview, tapping Brewing swaps the picture and puts the elapsed time in the headline. We placed the readings over the part each one describes, then numbered the three choices a person makes in order, from bean to drink to recipe.
+  media: [me-brewing-screen]
+  ref: www/mock/index.html
+
+- date: 2026-12-07
+  title: Built a shot journal around a comparison
+  tools: [claude-code]
+  model: Claude Fable 5.2
+  detail: We drew the selected shot and the previous one against the same clock. A separate strip underneath shows what the pump was doing. A simulator supplied the readings so we could test the app without running the machine.
+  media: [me-journal]
+  ref: docs/ui-spec.md
+
+- date: 2026-12-07
+  title: Tested what happens when someone takes the cup away
+  tools: [claude-code]
+  model: Claude Fable 5.2
+  detail: We replayed a recorded shot with two different endings. In one the scale went back to zero and in the other it fell below zero. Both tests check that the finished shot keeps its weight and duration.
+  ref: relay/tests/test_relay.py
+
+- date: 2026-12-08
+  title: Corrected a temperature label after watching the machine warm up
+  tools: [claude-code]
+  model: Claude Fable 5.2
+  detail: The early preview says “brew”. The warm-up readings gave us no basis for treating that number as the temperature of the water reaching the coffee. The app now shows separate readings for the group and the water heater.
+  ref: www/app/machine.js

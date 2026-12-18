@@ -21,7 +21,7 @@ function pruneMedia() {
     name: 'lito-prune-media',
     hooks: {
       'astro:build:done': async ({ dir, logger }) => {
-        if (process.env.LITO_PUBLIC !== '1') return;
+        if (!/^(1|true|yes)$/i.test(process.env.LITO_PUBLIC ?? '')) return;
         const root = fileURLToPath(dir);
         const used = new Set();
         for (const file of (await walk(root)).filter((f) => f.endsWith('.html'))) {
@@ -53,6 +53,10 @@ function pruneMedia() {
 // (script-src 'self'; style-src 'self') with no hashes or 'unsafe-inline'.
 export default defineConfig({
   output: 'static',
+  vite: {
+    // Local working files stay outside the development server.
+    server: { fs: { deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/.private/**'] } },
+  },
   trailingSlash: 'always',
   build: {
     format: 'directory',

@@ -134,6 +134,16 @@
   tools: [elevenlabs, heygen, higgsfield]
   ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep05/final/MDL_CR_Ep05_production_notes_v01.md
 
+- date: 2026-12-15
+  title: Turn lighting tests into a choice for viewers
+  kind: worked
+  body: >-
+    The four early Maison du Lac studies showed the same living room from the same camera.
+    The Reel paired each wide view with a close-up, then put all four back on screen with letters
+    A to D. Try it with your own test frames and ask which light feels most like home.
+  tools: [codex, ffmpeg, instagram]
+  ref: ~/Downloads/maison-du-lac/10_Creator/instagram/relaunch/build/lighting.py
+
 - date: 2026-12-16
   title: Listen to place names in context before locking audio
   kind: failed

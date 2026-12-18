@@ -1,0 +1,34 @@
+- date: 2026-12-07
+  title: Give the picture a job
+  kind: worked
+  body: Cover the headline and see if you can still tell what the machine is doing. An empty tray, a cup under the spout and a jug under the steam wand each tell a different story, even at thumbnail size.
+  tools: [codex]
+  ref: docs/ui-spec.md
+
+- date: 2026-12-07
+  title: Compare two shots on the same clock
+  kind: worked
+  body: In the sample journal, the amber line reaches 40.6 g in 30.5 seconds. The blue line reaches 41.2 g in 34 seconds. The weights look almost identical on their own, but the gap between the curves shows how much faster the amber shot ran.
+  tools: [claude-code]
+  ref: www/mock/index.html
+
+- date: 2026-12-07
+  title: Keep the last drops when the cup leaves the scale
+  kind: failed
+  body: If you use the last reading as the final weight, lifting the cup can turn a full espresso into zero grams. We kept the highest weight from the end of pumping onwards. We checked the result with the cup in place, with the cup removed and after resetting the scale.
+  tools: [claude-code]
+  ref: relay/shots.py
+
+- date: 2026-12-08
+  title: Check what a number measures before naming it
+  kind: failed
+  body: The early screen put “brew” next to a plausible temperature. The warm-up test showed why that was misleading. We changed the label and stopped using that reading to judge whether the recipe had reached its target.
+  tools: [claude-code]
+  ref: docs/ui-spec.md
+
+- date: 2026-12-08
+  title: Check the edges when an image changes state
+  kind: next
+  body: Move the comparison line over the bean hopper on the left. Its rim shifts a little between pictures. For the next set, keep the original machine as a fixed layer and change just the cup, liquid or jug.
+  tools: [codex]
+  ref: www/assets/machine-brewing.jpg

@@ -2,22 +2,21 @@
 /* Every comparison from every project, newest first, each a before and after slider. */
 import Base from '../layouts/Base.astro';
 import Compare from '../components/Compare.astro';
-import { getSite, COMPARISON_KINDS } from '../lib/content';
-import { COMPARISON_LABEL, count, numberWord } from '../lib/format';
+import { getSite } from '../lib/content';
+import { count, numberWord } from '../lib/format';
 
 const site = getSite();
 const list = site.comparisons;
 const projects = new Set(list.map(c => c.project));
-const kinds = COMPARISON_KINDS.map(kind => ({ kind, n: list.filter(c => c.kind === kind).length })).filter(k => k.n);
 ---
 <Base title="Comparisons: Learning in the Open" description={`${list.length} side-by-side comparisons from ${projects.size} projects: first attempts against finals, drawings against renders and one model against another.`} current="compare">
-  <section class="hero page-head" data-enter aria-labelledby="compare-h">
+  <section class="hero page-head compare-head" data-enter aria-labelledby="compare-h">
     <div class="wrap">
       <div class="grid page-head__grid">
         <div class="page-head__text span-8">
-          <p class="t-label">{count(list.length, 'comparison')} from {numberWord(projects.size)} {projects.size === 1 ? 'project' : 'projects'}</p>
-          <h1 id="compare-h">Every comparison, side by side</h1>
-          <p class="hero__lead">{kinds.map(k => `${COMPARISON_LABEL[k.kind]}: ${k.n}`).join('. ')}{kinds.length ? '.' : ''} Drag the line or use the arrow keys to move between the two pictures.</p>
+          <p class="kicker">{count(list.length, 'comparison')} from {numberWord(projects.size)} {projects.size === 1 ? 'project' : 'projects'}</p>
+          <h1 id="compare-h">Before and after</h1>
+          <p class="hero__lead">Drag the line to see what changed between two takes, from a first sketch to a finished room, or when two models got the same prompt.</p>
         </div>
       </div>
     </div>
@@ -26,6 +25,14 @@ const kinds = COMPARISON_KINDS.map(kind => ({ kind, n: list.filter(c => c.kind =
   <section class="section" id="all" aria-labelledby="all-h">
     <div class="wrap">
       <h2 id="all-h" class="sr-only">All comparisons</h2>
+      <div class="compare-nav" hidden>
+        <label for="compare-project">Compare by project</label>
+        <select id="compare-project">
+          <option value="">All projects</option>
+          {site.projects.filter(p => projects.has(p.slug)).map(p => <option value={p.slug}>{p.title}</option>)}
+        </select>
+        <span role="status"></span>
+      </div>
       {list.length
         ? <div class="stack-list">{list.map(c => <Compare comparison={c} showProject />)}</div>
         : <p>No comparisons recorded yet.</p>}

@@ -72,7 +72,7 @@ for (const f of files) {
 }
 
 // 3. Text scans.
-const TEXT = new Set(['.md', '.yml', '.yaml', '.json', '.mjs', '.js', '.ts', '.astro', '.css', '.html', '.txt', '.sh', '.svg', '.conf', '']);
+const TEXT = new Set(['.md', '.yml', '.yaml', '.json', '.mjs', '.js', '.ts', '.astro', '.css', '.html', '.vtt', '.txt', '.sh', '.svg', '.conf', '']);
 const textFiles = files.filter((f) => TEXT.has(extname(f).toLowerCase()) && !f.endsWith('package-lock.json'));
 
 const SECRET_PATTERNS = [
@@ -130,7 +130,7 @@ for (const f of textFiles) {
 // 4. Every media file under public/media is listed in a manifest, and the reverse.
 const listed = new Set();
 for (const f of files.filter((p) => /^projects\/[^/]+\/media\.ya?ml$/.test(p))) {
-  for (const m of readFileSync(join(root, f), 'utf8').matchAll(/^\s+(?:file|thumb):\s*(\S+)/gm)) {
+  for (const m of readFileSync(join(root, f), 'utf8').matchAll(/^\s+(?:file|thumb|captions):\s*(\S+)/gm)) {
     const rel = m[1].replace(/^['"]|['"]$/g, '');
     listed.add(`public/${rel}`);
     if (!existsSync(join(root, 'public', rel))) fail(`${f} points at public/${rel}, which does not exist`);

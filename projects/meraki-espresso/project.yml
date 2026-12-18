@@ -1,0 +1,15 @@
+slug: meraki-espresso
+title: Meraki Espresso
+summary: What can you tell about a coffee in one glance? This iPad web app uses three generated pictures to show the machine at work and a pair of curves to explain the last shot. It runs on simulated data.
+kind: website
+status: in-progress
+started: 2026-12-07
+updated: 2026-12-08
+order: 9
+source:
+  - ~/Downloads/meraki-espresso-ha
+repo: ciscosurplus/meraki-espresso-ha
+tools: [claude-code, codex]
+cover: me-brewing-screen
+approval: needed
+approval_reason: Private prototype. Review the generated depictions of the manufacturer's product before publication.

@@ -4,6 +4,9 @@
   date order with tools, model, prompt and pictures; its comparisons as sliders; its lessons by kind;
   its prompts and costs; then every picture and film it holds.
 */
+import { exercises } from '../../lib/home';
+import { films } from '../../lib/films';
+import Save from '../../components/Save.astro';
 import Base from '../../layouts/Base.astro';
 import ToolChips from '../../components/ToolChips.astro';
 import Approval from '../../components/Approval.astro';
@@ -32,18 +35,21 @@ const lessonGroups = LESSON_KINDS.map(kind => ({ kind, list: p.lessons.filter(l 
 const usedPrompts = p.prompts;
 const host = (url: string) => url.replace(/^https:\/\//, '').replace(/\/$/, '');
 
-// costs: one total per unit
-const totals = new Map<string, number>();
-for (const c of p.costs) totals.set(c.unit, (totals.get(c.unit) ?? 0) + c.amount);
-const totalLine = [...totals].map(([unit, n]) => money(n, unit)).join(' and ');
+const editions = p.slug === 'chippy-and-tinker' ? films(site) : [];
+const exercise = exercises[p.slug];
+const example = p.comparisons.find(c => c.id === exercise?.comparison);
+const practice = exercise && (!exercise.comparison || example) ? exercise : null;
+const prompt = p.prompts.find(pr => pr.id === exercise?.prompt);
+const url = `/projects/${p.slug}/`;
 
 const sections = [
+  practice ? { id: 'practice', label: 'Try it' } : null,
   best.length ? { id: 'best', label: 'Best frames' } : null,
   p.steps.length ? { id: 'steps', label: 'Steps' } : null,
   p.comparisons.length ? { id: 'compare', label: 'Comparisons' } : null,
   lessonGroups.length ? { id: 'lessons', label: 'Lessons' } : null,
-  usedPrompts.length || p.costs.length ? { id: 'prompts', label: usedPrompts.length ? 'Prompts' : 'Costs' } : null,
-  p.media.length ? { id: 'gallery', label: 'Every picture' } : null,
+  usedPrompts.length || p.costs.length ? { id: 'prompts', label: usedPrompts.length ? (p.costs.length ? 'Prompts & costs' : 'Prompts') : 'Costs' } : null,
+  p.media.length ? { id: 'gallery', label: 'Gallery' } : null,
 ].filter((s): s is { id: string; label: string } => !!s);
 
 const description = `${p.title}: ${p.summary}`.slice(0, 300);
@@ -53,26 +59,42 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
     <div class="wrap">
       <div class="grid page-head__grid">
         <div class="page-head__text span-6">
-          <p class="t-label">{KIND_LABEL[p.kind] ?? p.kind} <span class={`status status--${p.status}`}>{STATUS_LABEL[p.status] ?? p.status}</span></p>
+          <div class="back-row">
+            <a class="project-back" href="/#projects">← Project library</a>
+            {p.approval === 'needed' && <span>Private</span>}
+          </div>
           <h1 id="project-h">{p.title}</h1>
           <p class="hero__lead">{p.summary}</p>
-          <dl class="facts">
-            <div><dt>Dates</dt><dd><time datetime={p.started}>{day(p.started)}</time> to <time datetime={p.updated}>{day(p.updated)}</time></dd></div>
-            <div><dt>Recorded</dt><dd>{count(p.steps.length, 'step')}, {count(p.lessons.length, 'lesson')}, {count(p.media.length, 'picture or film', 'pictures and films')}</dd></div>
-            {totalLine && <div><dt>What it cost</dt><dd>{totalLine}</dd></div>}
-            {p.repo && !site.isPublic && <div><dt>Repository</dt><dd>{p.repo}</dd></div>}
-            {p.tools.length > 0 && <div class="full"><dt>Tools</dt><dd><ToolChips ids={p.tools} link /></dd></div>}
-          </dl>
-          {p.liveUrl && (
-            <div class="btn-row">
-              <a class="btn btn--primary" href={p.liveUrl} rel="noopener">Open {host(p.liveUrl)}</a>
-            </div>
-          )}
-          {p.approval === 'needed' && <Approval reason={p.approvalReason} />}
-          {p.source.map(s => <Original path={s} label="Files on the Mac" />)}
+          <div class="feature-links">
+            {practice && <a class="ink-button" href="#practice">Start lesson <span aria-hidden="true">↓</span></a>}
+            <Save href={url} title={p.title} label />
+          </div>
+          <details class="project-details">
+            <summary>{count(p.steps.length,'step')} · {count(p.lessons.length,'lesson')} · Project details</summary>
+            <dl class="facts">
+              <div><dt>{KIND_LABEL[p.kind]}</dt><dd>{STATUS_LABEL[p.status]}</dd></div>
+              <div><dt>Dates</dt><dd>{span(p.started,p.updated)}</dd></div>
+              {p.repo && !site.isPublic && <div><dt>Repository</dt><dd>{p.repo}</dd></div>}
+              {p.tools.length > 0 && <div class="full"><dt>Tools</dt><dd><ToolChips ids={p.tools} link /></dd></div>}
+            </dl>
+            {p.source.map(s => <Original path={s} label="Files on the Mac" />)}
+            {p.approval === 'needed' && <Approval reason={p.approvalReason} />}
+          </details>
+          {p.liveUrl && <a class="plain-link" href={p.liveUrl} rel="noopener">Open {host(p.liveUrl)}{p.slug === 'tools-homepage' ? ' (login required)' : ''} ↗</a>}
         </div>
-        {coverPic && cover && (
-          <figure class="page-head__media span-6 start-7">
+        {editions.length ? (
+          <div class="span-6 start-7 film-editions" id="films">
+            <a class="screen" data-play href={editions[0].src} data-captions={editions[0].captions}>
+              <img src={editions[0].poster} alt="" width="1280" height="720" fetchpriority="high"/>
+              <div class="screen-info"><span class="play" aria-hidden="true">▶</span>
+                <strong>Play {editions[0].title.toLowerCase()}</strong><time>{editions[0].length}</time>
+              </div>
+            </a>
+            {editions.slice(1).map(f => <a class="plain-link" data-play href={f.src} data-captions={f.captions}>▶ Watch the {f.title.toLowerCase()} · {f.length}</a>)}
+            <p class="muted">The complete edition includes all three greetings. The short film starts at 0:57.</p>
+          </div>
+        ) : coverPic && cover && (
+          <figure class:list={['page-head__media span-6 start-7', { 'show-whole': p.kind === 'website' }]}>
             <img src={coverPic.src} alt={cover.title} width={coverPic.width} height={coverPic.height} fetchpriority="high" />
           </figure>
         )}
@@ -85,12 +107,32 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
     </div>
   </section>
 
+  {practice && <section id="practice" aria-labelledby="practice-h">
+    <div class="wrap test">
+      <div>
+        <p class="kicker">Try it · {practice.topic}</p>
+        <h2 id="practice-h">{practice.question}</h2>
+        <p>{example ? 'Move the slider to inspect both versions. Make your guess, then check what we found.' : 'Study the frame and make your guess, then check what we found.'}</p>
+        <details class="answer">
+          <summary>Reveal the lesson</summary>
+          <p>{practice.answer}</p>
+          <h3>Try it on your own work</h3>
+          <p>{practice.tryIt}</p>
+          <a class="plain-link" href="#steps">Follow the steps ↓</a>
+          {p.slug === 'tools-homepage' && <a class="plain-link" href="/tools/?q=voiceover">Try the tool finder →</a>}
+          {prompt && <a class="plain-link" href={`#prompt-${prompt.id}`}>See the prompt ↓</a>}
+        </details>
+      </div>
+      {example ? <Compare comparison={example} practice /> : cover && <Thumb media={cover}/>}
+    </div>
+  </section>}
+
   {best.length > 0 && (
     <section class="section" id="best" aria-labelledby="best-h">
       <div class="wrap">
         <div class="section-head">
-          <h2 id="best-h">The best frames</h2>
-          <p>The pictures and films from {p.title} we would show first.</p>
+          <h2 id="best-h">Selected work</h2>
+          <p>Choose a frame to see it in full or play a clip.</p>
         </div>
         <ul class={`best best--${best.length}`}>
           {best.map(m => <li><Thumb media={m} /></li>)}
@@ -150,7 +192,7 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
     <section class="section" id="prompts" aria-labelledby="prompts-h">
       <div class="wrap">
         <div class="section-head">
-          <h2 id="prompts-h">{usedPrompts.length ? 'The prompts and what they cost' : 'What it cost'}</h2>
+          <h2 id="prompts-h">{usedPrompts.length ? (p.costs.length ? 'Prompts and recorded costs' : 'Prompts') : 'Recorded costs'}</h2>
           <p>{usedPrompts.length ? `${count(usedPrompts.length, 'prompt')} as we wrote them, with the tool and model each went to.` : 'Every charge we recorded, with what it paid for.'}</p>
         </div>
         {usedPrompts.length > 0 && (
@@ -163,6 +205,7 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
                   {pr.model && <span> · {pr.model}</span>}
                 </p>
                 <ToolChips ids={pr.tools} link />
+                <button type="button" data-copy hidden>Copy prompt</button>
                 <pre class="promptcard__text"><Elided text={pr.prompt} /></pre>
                 {pr.notes && <p class="promptcard__notes">{pr.notes}</p>}
                 {pr.media.length > 0 && (
@@ -176,7 +219,7 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
         )}
         {p.costs.length > 0 && (
           <div class="group-block">
-            <h3 class="subhead">What it cost</h3>
+            <h3 class="subhead">Recorded costs</h3>
             <div class="table-wrap">
               <table class="table">
                 <thead><tr><th scope="col">Date</th><th scope="col">Tool</th><th scope="col">What it paid for</th><th scope="col" class="num">Amount</th></tr></thead>
@@ -190,7 +233,7 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
                     </tr>
                   ))}
                 </tbody>
-                <tfoot><tr><td colspan="3">Total</td><td class="num">{totalLine}</td></tr></tfoot>
+
               </table>
             </div>
           </div>
@@ -204,16 +247,17 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
       <div class="wrap">
         <div class="section-head">
           <h2 id="gallery-h">Every picture and film</h2>
-          <p>{count(p.media.length, 'item')}, oldest first. Pictures open full size; films play here.</p>
+          <p>{count(p.media.length, 'item')}, oldest first. Open a picture full size or play a film here.</p>
         </div>
         <ul class="gallery">
           {[...p.media].sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0)).map(m => (
             <li id={`media-${m.id}`}>
               {m.kind === 'video'
-                ? <video controls preload="none" playsinline poster={m.thumb} width={fullSize(m).width} height={fullSize(m).height} aria-label={m.title}><source src={m.file} type="video/mp4" /><a href={m.file}>Download {m.title}</a></video>
+                ? <video controls preload="none" playsinline poster={m.thumb} width={fullSize(m).width} height={fullSize(m).height} aria-label={m.title}><source src={m.file} type="video/mp4" />{m.captions && <track kind="captions" src={m.captions} srclang="en" label="English" />}<a href={m.file}>Download {m.title}</a></video>
                 : <Thumb media={m} />}
               <div class="gallery__meta">
                 <p class="gallery__title">{m.title}</p>
+                {m.caption && <p>{m.caption}</p>}
                 <p class="muted"><time datetime={m.date}>{day(m.date)}</time>{m.model && ` · ${m.model}`}{m.duration ? ` · ${duration(m.duration)}` : ''}</p>
                 {m.approval === 'needed' && p.approval !== 'needed' && <Approval reason={m.approvalReason} compact />}
                 <Original path={m.original} />

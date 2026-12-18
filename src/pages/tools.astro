@@ -5,7 +5,7 @@
 */
 import Base from '../layouts/Base.astro';
 import { getSite } from '../lib/content';
-import { TOOL_KIND_LABEL, count, numberWord } from '../lib/format';
+import { TOOL_KIND_LABEL, count } from '../lib/format';
 import { iconAt } from '../lib/icons';
 
 const site = getSite();
@@ -13,18 +13,26 @@ const uses = site.toolUses.filter(u => u.tool.known);
 const kinds = [...new Set(uses.map(u => u.tool.kind))];
 const groups = kinds.map(kind => ({ kind, list: uses.filter(u => u.tool.kind === kind) }));
 const used = uses.filter(u => u.steps > 0 || u.lessons > 0 || u.media > 0).length;
-const top = [...uses].sort((a, b) => b.steps - a.steps)[0];
+const toolbox = site.project('tools-homepage');
 const sentence = (s: string) => s.charAt(0).toLowerCase() + s.slice(1).replace(/\.$/, '');
 ---
 <Base title="Tools: Learning in the Open" description={`The ${uses.length} tools behind the projects: what each one is, what we use it for and the projects and steps that used it.`} current="tools">
-  <section class="hero page-head" data-enter aria-labelledby="tools-h">
+  <section class="hero page-head tool-head" data-enter aria-labelledby="tools-h">
     <div class="wrap">
       <div class="grid page-head__grid">
-        <div class="page-head__text span-8">
-          <p class="t-label">{uses.length} tools, {used} used so far</p>
-          <h1 id="tools-h">The tools behind every project</h1>
-          <p class="hero__lead">What each tool is, what we use it for and where it shows up in the record.{top && top.steps > 0 ? ` ${top.tool.name} has done the most, with ${count(top.steps, 'step')} across ${numberWord(top.projects.length)} ${top.projects.length === 1 ? 'project' : 'projects'}.` : ''}</p>
+        <div class="page-head__text span-6">
+          <p class="kicker">{uses.length} tools · {used} used so far</p>
+          <h1 id="tools-h">Find a creative tool</h1>
+          <div class="tool-search" hidden>
+            <label for="tool-search">What are you trying to do?</label>
+            <input id="tool-search" type="search" placeholder="Try voiceover, lighting or lip-sync" />
+            <p role="status"></p>
+          </div>
         </div>
+        {toolbox && toolbox.cover && <a class="tool-example span-5 start-8" href="/projects/tools-homepage/#practice">
+          <img alt="Tools Home search screen" src={site.media.get(toolbox.cover)?.thumb} width="640" height="324" />
+          <span>Try the Tools Home search lesson →</span>
+        </a>}
       </div>
       {groups.length > 1 && (
         <nav class="jump" aria-label="Tool kinds">
@@ -62,6 +70,7 @@ const sentence = (s: string) => s.charAt(0).toLowerCase() + s.slice(1).replace(/
                       ? <p>No steps recorded with it yet.</p>
                       : <>
                           <p>{count(u.steps, 'step')}{u.lessons ? `, ${count(u.lessons, 'lesson')}` : ''}{u.media ? `, ${count(u.media, 'picture or film', 'pictures and films')}` : ''}</p>
+                          {u.lessons > 0 && <a href={`/lessons/?tool=${u.tool.id}`}>Read the lessons →</a>}
                           {u.projects.length > 0 && (
                             <ul>
                               {u.projects.map(x => <li><a href={`/projects/${x.project.slug}/`}>{x.project.title}</a>{x.steps > 0 && <span class="muted"> {count(x.steps, 'step')}</span>}</li>)}

@@ -1,3 +1,35 @@
+# Local captures from the 18 December build at 1440 x 758. Plan badges and
+# the count of expiring credit pools are hidden in both views.
+- id: th-tools-home
+  title: The Toolbox start page with search and nine task shortcuts
+  kind: image
+  file: media/tools-homepage/th-tools-home.jpg
+  thumb: media/tools-homepage/th-tools-home-thumb.jpg
+  original: ~/Downloads/tools-homepage/dist/index.html
+  date: 2026-12-18
+  tools: [claude-code]
+  caption: Each card says what the tool can do. The search box lets you start with a job even if you have forgotten the name.
+  width: 1440
+  height: 758
+  featured: true
+  approval: needed
+  approval_reason: Private website preview with plan badges hidden.
+
+- id: th-voiceover
+  title: A voiceover search with ElevenLabs highlighted and Suno alongside
+  kind: image
+  file: media/tools-homepage/th-voiceover.jpg
+  thumb: media/tools-homepage/th-voiceover-thumb.jpg
+  original: ~/Downloads/tools-homepage/dist/index.html
+  date: 2026-12-18
+  tools: [claude-code]
+  caption: ElevenLabs names the job in its description. Suno also appears because “voiceover” is one of its search keywords.
+  width: 1440
+  height: 758
+  featured: true
+  approval: needed
+  approval_reason: Private website preview with plan badges hidden.
+
 # The two banner illustrations from the site's own public/ folder.
 # ~/Downloads/Toolbox-preview/Artwork.md says an image generator made them but
 # does not name the tool or model, so tools is left empty.

@@ -41,6 +41,9 @@ function lessonsFilter() {
   const kinds = [...form.querySelectorAll('input[name="kind"]')];
   const project = form.querySelector('select[name="project"]');
   const tool = form.querySelector('select[name="tool"]');
+  const query = form.querySelector('input[name="q"]');
+  const normal = s => s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
+  const texts = items.map(li => normal(li.textContent));
   const reset = form.querySelector('[data-filter-reset]');
 
   const read = () => ({
@@ -51,9 +54,11 @@ function lessonsFilter() {
 
   const apply = (push) => {
     const f = read();
+    const terms = normal(query.value.trim()).split(/\s+/);
     let shown = 0;
-    items.forEach((li) => {
+    items.forEach((li, i) => {
       const ok = f.kinds.includes(li.dataset.kind)
+        && terms.every(t => texts[i].includes(t))
         && (!f.project || li.dataset.project === f.project)
         && (!f.tool || (li.dataset.tools || '').split(' ').includes(f.tool));
       li.hidden = !ok;
@@ -71,6 +76,7 @@ function lessonsFilter() {
     if (push) {
       const q = new URLSearchParams();
       if (f.kinds.length !== kinds.length) q.set('kind', f.kinds.join(','));
+      if (query.value.trim()) q.set('q', query.value.trim());
       if (f.project) q.set('project', f.project);
       if (f.tool) q.set('tool', f.tool);
       const url = `${location.pathname}${q.toString() ? `?${q}` : ''}${location.hash}`;
@@ -80,6 +86,8 @@ function lessonsFilter() {
 
   // start from the address
   const q = new URLSearchParams(location.search);
+  query.value = q.get('q') || '';
+  query.addEventListener('input', () => apply(true));
   if (q.has('kind')) { const want = q.get('kind').split(','); kinds.forEach((k) => { k.checked = want.includes(k.value); }); }
   if (q.has('project') && [...project.options].some((o) => o.value === q.get('project'))) project.value = q.get('project');
   if (q.has('tool') && [...tool.options].some((o) => o.value === q.get('tool'))) tool.value = q.get('tool');
@@ -88,6 +96,7 @@ function lessonsFilter() {
   form.addEventListener('submit', (e) => { e.preventDefault(); apply(true); });
   reset.addEventListener('click', () => {
     kinds.forEach((k) => { k.checked = true; });
+    query.value = '';
     project.value = '';
     tool.value = '';
     apply(true);

@@ -4,6 +4,8 @@
 import type { Lesson } from '../lib/content';
 import { getSite } from '../lib/content';
 import { day, firstSentence, LESSON_SHORT } from '../lib/format';
+import Save from './Save.astro';
+import { lessonId } from '../lib/format';
 import ToolChips from './ToolChips.astro';
 import Original from './Original.astro';
 
@@ -13,9 +15,12 @@ const { lesson: l, showProject = true, showKind = false, level = 'h3', compact =
 const project = getSite().project(l.project)!;
 const H = level;
 ---
-<li class="lesson" data-kind={l.kind} data-project={l.project} data-tools={l.tools.join(' ')}>
+<li class="lesson" id={lessonId(l)} data-kind={l.kind} data-project={l.project} data-tools={l.tools.join(' ')}>
   {showKind && <p class:list={['lesson__kind t-label', `lesson__kind--${l.kind}`]}>{LESSON_SHORT[l.kind]}</p>}
-  <H class="lesson__title">{l.title}</H>
+  <div class="lesson-top">
+    <H class="lesson__title">{l.title}</H>
+    <Save href={`/projects/${project.slug}/#${lessonId(l)}`} title={l.title} />
+  </div>
   <p class="lesson__body">{compact ? firstSentence(l.body) : l.body}</p>
   <p class="lesson__meta">
     <time datetime={l.date}>{day(l.date)}</time>

@@ -9,8 +9,8 @@ import { fullSize } from '../lib/media';
 import { COMPARISON_LABEL } from '../lib/format';
 import Approval from './Approval.astro';
 
-interface Props { comparison: Comparison; showProject?: boolean; headingLevel?: 'h2' | 'h3' }
-const { comparison: c, showProject = false, headingLevel = 'h3' } = Astro.props;
+interface Props { practice?: boolean; comparison: Comparison; showProject?: boolean; headingLevel?: 'h2' | 'h3' }
+const { practice = false, comparison: c, showProject = false, headingLevel = 'h3' } = Astro.props;
 const site = getSite();
 const before = site.media.get(c.before)!;
 const after = site.media.get(c.after)!;
@@ -19,29 +19,29 @@ const needs = !site.isPublic && (c.approval === 'needed' || before.approval === 
 const reason = c.approvalReason ?? after.approvalReason ?? before.approvalReason ?? project.approvalReason;
 const a = fullSize(after);
 const bs = fullSize(before);
-const id = `cmp-${c.id}`;
+const id = practice ? `practice-${c.id}` : `cmp-${c.id}`;
 const H = headingLevel;
 ---
-<article class="compare" id={c.id} aria-labelledby={`${id}-h`}>
-  <div class="compare__head">
+<article class="compare" data-compare-project={c.project} id={practice ? undefined : c.id} aria-labelledby={practice ? 'practice-h' : `${id}-h`}>
+  {!practice && <div class="compare__head">
     <p class="t-label muted">{COMPARISON_LABEL[c.kind] ?? 'Side by side'}{showProject && <> · <a class="compare__project" href={`/projects/${project.slug}/`}>{project.title}</a></>}</p>
     <H class="compare__title" id={`${id}-h`}>{c.title}</H>
-  </div>
+  </div>}
   <figure class="cmp" data-cmp data-ratio={`${a.width}x${a.height}`}>
     <div class="cmp__stage">
       <div class="cmp__item cmp__item--before">
         <img src={before.file} alt={before.title} width={bs.width} height={bs.height} loading="lazy" decoding="async" />
-        <span class="cmp__label">{c.beforeLabel}</span>
+        <span class="cmp__label">{practice ? 'Before' : c.beforeLabel}</span>
       </div>
       <div class="cmp__item cmp__item--after">
         <img src={after.file} alt={after.title} width={a.width} height={a.height} loading="lazy" decoding="async" />
-        <span class="cmp__label">{c.afterLabel}</span>
+        <span class="cmp__label">{practice ? 'After' : c.afterLabel}</span>
       </div>
       <span class="cmp__handle" aria-hidden="true"><span class="cmp__grip"></span></span>
       <input class="cmp__range" id={`${id}-range`} type="range" min="0" max="100" step="1" value="50" hidden />
     </div>
-    <label class="cmp__hint" for={`${id}-range`} hidden>Slide to compare: drag the line or use the arrow keys</label>
+    <label class="cmp__hint" for={`${id}-range`} hidden>Drag the line or use the arrow keys to compare</label>
   </figure>
-  {c.note && <p class="compare__note">{c.note}</p>}
-  {needs && <Approval reason={reason} compact />}
+  {!practice && c.note && <p class="compare__note">{c.note}</p>}
+  {!practice && needs && <Approval reason={reason} compact />}
 </article>

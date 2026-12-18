@@ -1,0 +1,10 @@
+- id: me-idle-to-brewing
+  title: What changes when the coffee starts pouring?
+  kind: other
+  before: me-idle
+  after: me-brewing
+  before_label: Ready to brew
+  after_label: Brewing
+  note: Watch the centre of the tray as the cup appears. Then check the rim of the bean hopper on the left. A small shift there gives away the two separate generations.
+  approval: needed
+  approval_reason: Generated views of the manufacturer's product.

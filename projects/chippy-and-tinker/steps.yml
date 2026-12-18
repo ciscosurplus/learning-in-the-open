@@ -13,8 +13,8 @@
   tools: [higgsfield]
   detail: >-
     A boy elf on the mantelpiece speaks to each child in turn, and a girl elf speaks for Santa to all the
-    children. The briefs were written for Seedance 2.5; the model used for the takes was not recorded. The two
-    personal messages say a child's name, so only the message to all children is shown here.
+    children. The briefs were written for Seedance 2.5; the model used for the takes was not recorded. The
+    complete edition includes all three messages.
   media: [ct-message-all]
   ref: productions/chippy-and-tinker/takes.md
 
@@ -83,7 +83,7 @@
     large snowflake so the dance can open on the same snowflake. The edit gave these shots five and four
     seconds, which moved the dance from 29 to 33 seconds.
   prompt: ct-e2-gift
-  media: [ct-reunion-ref, ct-gift-ref]
+  media: [ct-reunion-ref, ct-gift-ref, ct-twirl-ref]
   ref: media/chippy-and-tinker/original-folder/PROJECT_HANDOVER.md
 
 - date: 2026-12-14
@@ -126,7 +126,7 @@
     1,056 frames at 24 fps, 992 x 432, with festive music, the star's accent at about 13.4 seconds and the
     spoken goodbye from 38 seconds. The handover asked for the cut to be kept intact and not trimmed to the 40
     seconds in the plan. The teaser here stops before the goodbye.
-  media: [ct-teaser]
+  media: [ct-final, ct-teaser]
   ref: media/chippy-and-tinker/original-folder/PROJECT_HANDOVER.md
 
 - date: 2026-12-14
@@ -158,7 +158,7 @@
     Gray's notes on the first draft kept the title, gold, cards and joins. The credits gained live moments from
     the film in gold ovals, the melt into the living room was remade as fairy lights coming into focus, and the
     music under the messages came up about 4 dB.
-  media: [ct-cast-card]
+  media: [ct-complete, ct-cast-card]
   ref: media/chippy-and-tinker/complete-film/REVIEW.md
 
 - date: 2026-12-14
@@ -166,6 +166,6 @@
   tools: [claude-code]
   model: Claude Opus 5.5
   detail: >-
-    The handover now names the complete edition as the current cut, waiting for the family to watch it with
-    sound on the screen they will use. Posting stays on hold because the goodbye says both names.
+    At handover, the family still needed to watch the complete edition with sound. The studio held the post
+    for review because the goodbye includes two personal greetings.
   ref: productions/chippy-and-tinker/post.md
