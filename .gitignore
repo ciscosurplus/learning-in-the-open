@@ -6,3 +6,6 @@ dist/
 .env.*
 *.local
 .private/
+.taste-skill/shots/
+.taste-skill/chrome-*/
+shots/
