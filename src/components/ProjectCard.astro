@@ -1,0 +1,39 @@
+---
+/* A project in a list: its cover, what it is, where it stands, its dates and what it holds. */
+import type { Project } from '../lib/content';
+import { getSite } from '../lib/content';
+import { KIND_LABEL, STATUS_LABEL, span } from '../lib/format';
+import { fullSize, pictureOf, thumbSize } from '../lib/media';
+import Approval from './Approval.astro';
+
+interface Props { project: Project; class?: string; eager?: boolean }
+const { project: p, class: cls, eager = false } = Astro.props;
+const site = getSite();
+const cover = pictureOf(p.media, p.cover);
+const size = cover ? thumbSize(cover) : null;
+const full = cover ? fullSize(cover) : null;
+// the cover is cropped to the card (about 300 x 330 at 1440, 163 x 130 on a phone), so a wide picture needs
+// a source wider than the card: the sizes say how wide the cropped picture is drawn, and the browser takes
+// the thumb or the full file from that
+const ar = full ? full.width / full.height : 1.6;
+const sizes = `(max-width: 639px) ${Math.round(Math.max(46, 34 * ar))}vw, (max-width: 1023px) ${Math.round(Math.max(46, 40 * ar))}vw, ${Math.round(Math.max(300, 340 * ar))}px`;
+const needs = !site.isPublic && p.approval === 'needed';
+---
+<a class:list={['card pcard', cls]} href={`/projects/${p.slug}/`}>
+  <div class="tile__media pcard__media">
+    {cover && size && full && (cover.kind === 'image'
+      ? <img src={cover.thumb} srcset={`${cover.thumb} ${size.width}w, ${cover.file} ${full.width}w`} sizes={sizes} alt={cover.title} width={size.width} height={size.height} loading={eager ? undefined : 'lazy'} decoding="async" />
+      : <img src={cover.thumb} alt={cover.title} width={size.width} height={size.height} loading={eager ? undefined : 'lazy'} decoding="async" />)}
+  </div>
+  <div class="pcard__body">
+    <p class="pcard__kind t-label"><span>{KIND_LABEL[p.kind] ?? p.kind}</span><span class:list={['status', `status--${p.status}`]}>{STATUS_LABEL[p.status] ?? p.status}</span></p>
+    <h3 class="pcard__title">{p.title}</h3>
+    <p class="pcard__dates muted">{span(p.started, p.updated)}</p>
+    {needs && <Approval compact />}
+    <dl class="pcard__counts">
+      <div><dt>Steps</dt><dd>{p.steps.length}</dd></div>
+      <div><dt>Lessons</dt><dd>{p.lessons.length}</dd></div>
+      <div><dt>Media</dt><dd>{p.media.length}</dd></div>
+    </dl>
+  </div>
+</a>

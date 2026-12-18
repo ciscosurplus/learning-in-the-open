@@ -1,0 +1,49 @@
+---
+/* One dated step. On a project page: its number, the tools and model, what was done, the prompt in a
+   <details>, its pictures as thumbs. Across projects (compact): the project's name instead of the number. */
+import type { Step } from '../lib/content';
+import { getSite } from '../lib/content';
+import { day } from '../lib/format';
+import ToolChips from './ToolChips.astro';
+import Thumb from './Thumb.astro';
+import Original from './Original.astro';
+import Elided from './Elided.astro';
+
+interface Props { step: Step; compact?: boolean; level?: 'h3' | 'h4' | 'p' }
+const { step: s, compact = false, level = 'h3' } = Astro.props;
+const site = getSite();
+const project = site.project(s.project)!;
+const media = s.media.map(id => site.media.get(id)).filter((m): m is NonNullable<typeof m> => !!m);
+const H = level;
+const shown = compact ? media.slice(0, 1) : media;
+---
+<li class:list={['step', { 'step--compact': compact }]} id={compact ? undefined : `step-${s.index}`}>
+  <div class="step__when">
+    <time datetime={s.date}>{day(s.date)}</time>
+    {compact
+      ? <a class="step__project" href={`/projects/${project.slug}/#step-${s.index}`}>{project.title}</a>
+      : <span class="muted">Step {s.index}</span>}
+  </div>
+  <div class="step__body">
+    <H class="step__title">{s.title}</H>
+    {(s.tools.length > 0 || s.model) && (
+      <div class="step__meta">
+        <ToolChips ids={s.tools} link={!compact} />
+        {s.model && <span class="step__model"><span class="muted">Model</span> {s.model}</span>}
+      </div>
+    )}
+    {!compact && <p class="step__detail">{s.detail}</p>}
+    {!compact && s.prompt && (
+      <details class="prompt">
+        <summary>{s.promptId ? 'The prompt, from the prompts below' : 'The prompt'}</summary>
+        <pre><Elided text={s.prompt} /></pre>
+      </details>
+    )}
+    {!compact && <Original path={s.ref} label="Source" />}
+  </div>
+  {shown.length > 0 && (
+    <div class:list={['step__media', { 'step__media--one': shown.length === 1 }]}>
+      {shown.map(m => <Thumb media={m} />)}
+    </div>
+  )}
+</li>

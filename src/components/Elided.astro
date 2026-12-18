@@ -1,0 +1,9 @@
+---
+/* A prompt as Gray kept it. Where a long prompt was cut down for the record it reads "[...]"; that cut is
+   set as one mark (an ellipsis, its brackets drawn by CSS) with a title that says what it is, so it reads
+   the same and is never taken for an unfilled placeholder. */
+interface Props { text: string }
+const { text } = Astro.props;
+const parts = text.split(/\[(?:\.\.\.|…)\]/);
+---
+{parts.map((p, i) => <>{p}{i < parts.length - 1 && <abbr class="elide" title="Part of the prompt left out here">{'…'}</abbr>}</>)}

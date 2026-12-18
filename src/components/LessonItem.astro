@@ -1,0 +1,26 @@
+---
+/* One lesson: what was learnt, in one to three sentences, with its date, project and tools. The data
+   attributes are what the lessons page's filter reads. */
+import type { Lesson } from '../lib/content';
+import { getSite } from '../lib/content';
+import { day, firstSentence, LESSON_SHORT } from '../lib/format';
+import ToolChips from './ToolChips.astro';
+import Original from './Original.astro';
+
+interface Props { lesson: Lesson; showProject?: boolean; showKind?: boolean; level?: 'h3' | 'h4' | 'p'; compact?: boolean }
+// compact (the home page): no tool chips and no source line, so four fit beside the picture
+const { lesson: l, showProject = true, showKind = false, level = 'h3', compact = false } = Astro.props;
+const project = getSite().project(l.project)!;
+const H = level;
+---
+<li class="lesson" data-kind={l.kind} data-project={l.project} data-tools={l.tools.join(' ')}>
+  {showKind && <p class:list={['lesson__kind t-label', `lesson__kind--${l.kind}`]}>{LESSON_SHORT[l.kind]}</p>}
+  <H class="lesson__title">{l.title}</H>
+  <p class="lesson__body">{compact ? firstSentence(l.body) : l.body}</p>
+  <p class="lesson__meta">
+    <time datetime={l.date}>{day(l.date)}</time>
+    {showProject && <> <span aria-hidden="true">·</span> <a href={`/projects/${project.slug}/#lessons`}>{project.title}</a></>}
+  </p>
+  {!compact && <ToolChips ids={l.tools} />}
+  {!compact && <Original path={l.ref} label="Source" />}
+</li>

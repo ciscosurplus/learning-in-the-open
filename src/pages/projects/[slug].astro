@@ -1,0 +1,227 @@
+---
+/*
+  One project: what it is with its dates, status, tools and live link; its best frames; every step in
+  date order with tools, model, prompt and pictures; its comparisons as sliders; its lessons by kind;
+  its prompts and costs; then every picture and film it holds.
+*/
+import Base from '../../layouts/Base.astro';
+import ToolChips from '../../components/ToolChips.astro';
+import Approval from '../../components/Approval.astro';
+import Original from '../../components/Original.astro';
+import Thumb from '../../components/Thumb.astro';
+import StepItem from '../../components/StepItem.astro';
+import LessonItem from '../../components/LessonItem.astro';
+import Compare from '../../components/Compare.astro';
+import Elided from '../../components/Elided.astro';
+import { getSite, LESSON_KINDS } from '../../lib/content';
+import { KIND_LABEL, STATUS_LABEL, LESSON_LABEL, count, day, duration, money, span } from '../../lib/format';
+import { fullSize } from '../../lib/media';
+
+export function getStaticPaths() {
+  return getSite().projects.map(p => ({ params: { slug: p.slug } }));
+}
+
+const site = getSite();
+const p = site.project(Astro.params.slug!)!;
+const cover = p.cover ? site.media.get(p.cover) : undefined;
+const coverPic = cover ? { src: cover.kind === 'video' ? cover.thumb : cover.file, ...fullSize(cover) } : null;
+
+// the best-of strip: the featured items, cover first left out, six at most
+const best = p.media.filter(m => m.featured && m.id !== p.cover).slice(0, 6);
+const lessonGroups = LESSON_KINDS.map(kind => ({ kind, list: p.lessons.filter(l => l.kind === kind) })).filter(g => g.list.length);
+const usedPrompts = p.prompts;
+const host = (url: string) => url.replace(/^https:\/\//, '').replace(/\/$/, '');
+
+// costs: one total per unit
+const totals = new Map<string, number>();
+for (const c of p.costs) totals.set(c.unit, (totals.get(c.unit) ?? 0) + c.amount);
+const totalLine = [...totals].map(([unit, n]) => money(n, unit)).join(' and ');
+
+const sections = [
+  best.length ? { id: 'best', label: 'Best frames' } : null,
+  p.steps.length ? { id: 'steps', label: 'Steps' } : null,
+  p.comparisons.length ? { id: 'compare', label: 'Comparisons' } : null,
+  lessonGroups.length ? { id: 'lessons', label: 'Lessons' } : null,
+  usedPrompts.length || p.costs.length ? { id: 'prompts', label: usedPrompts.length ? 'Prompts' : 'Costs' } : null,
+  p.media.length ? { id: 'gallery', label: 'Every picture' } : null,
+].filter((s): s is { id: string; label: string } => !!s);
+
+const description = `${p.title}: ${p.summary}`.slice(0, 300);
+---
+<Base title={`${p.title}: Learning in the Open`} description={description} current="projects">
+  <section class="hero page-head" data-enter aria-labelledby="project-h">
+    <div class="wrap">
+      <div class="grid page-head__grid">
+        <div class="page-head__text span-6">
+          <p class="t-label">{KIND_LABEL[p.kind] ?? p.kind} <span class={`status status--${p.status}`}>{STATUS_LABEL[p.status] ?? p.status}</span></p>
+          <h1 id="project-h">{p.title}</h1>
+          <p class="hero__lead">{p.summary}</p>
+          <dl class="facts">
+            <div><dt>Dates</dt><dd><time datetime={p.started}>{day(p.started)}</time> to <time datetime={p.updated}>{day(p.updated)}</time></dd></div>
+            <div><dt>Recorded</dt><dd>{count(p.steps.length, 'step')}, {count(p.lessons.length, 'lesson')}, {count(p.media.length, 'picture or film', 'pictures and films')}</dd></div>
+            {totalLine && <div><dt>What it cost</dt><dd>{totalLine}</dd></div>}
+            {p.repo && !site.isPublic && <div><dt>Repository</dt><dd>{p.repo}</dd></div>}
+            {p.tools.length > 0 && <div class="full"><dt>Tools</dt><dd><ToolChips ids={p.tools} link /></dd></div>}
+          </dl>
+          {p.liveUrl && (
+            <div class="btn-row">
+              <a class="btn btn--primary" href={p.liveUrl} rel="noopener">Open {host(p.liveUrl)}</a>
+            </div>
+          )}
+          {p.approval === 'needed' && <Approval reason={p.approvalReason} />}
+          {p.source.map(s => <Original path={s} label="Files on the Mac" />)}
+        </div>
+        {coverPic && cover && (
+          <figure class="page-head__media span-6 start-7">
+            <img src={coverPic.src} alt={cover.title} width={coverPic.width} height={coverPic.height} fetchpriority="high" />
+          </figure>
+        )}
+      </div>
+      {sections.length > 2 && (
+        <nav class="jump" aria-label="On this page">
+          <ul>{sections.map(s => <li><a href={`#${s.id}`}>{s.label}</a></li>)}</ul>
+        </nav>
+      )}
+    </div>
+  </section>
+
+  {best.length > 0 && (
+    <section class="section" id="best" aria-labelledby="best-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="best-h">The best frames</h2>
+          <p>The pictures and films from {p.title} we would show first.</p>
+        </div>
+        <ul class={`best best--${best.length}`}>
+          {best.map(m => <li><Thumb media={m} /></li>)}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {p.steps.length > 0 && (
+    <section class="section" id="steps" aria-labelledby="steps-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="steps-h">{count(p.steps.length, 'step')}, in the order we took them</h2>
+          <p>Each step with the tools and model, what we did, the prompt where there was one and what came out.</p>
+        </div>
+        <ol class="timeline">
+          {p.steps.map(s => <StepItem step={s} />)}
+        </ol>
+      </div>
+    </section>
+  )}
+
+  {p.comparisons.length > 0 && (
+    <section class="section ground-surface" id="compare" aria-labelledby="compare-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="compare-h">Side-by-side comparisons</h2>
+          <p>Drag the line or use the arrow keys to move between the two pictures.</p>
+        </div>
+        <div class="stack-list">
+          {p.comparisons.map(c => <Compare comparison={c} />)}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {lessonGroups.length > 0 && (
+    <section class="section" id="lessons" aria-labelledby="lessons-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="lessons-h">What {p.title} taught us</h2>
+          <p>{count(p.lessons.length, 'lesson')}, grouped by what worked, what failed, what it cost and what we would change.</p>
+        </div>
+        {lessonGroups.map(g => (
+          <div class="group-block">
+            <h3 class="subhead">{LESSON_LABEL[g.kind]}</h3>
+            <ul class="lessons lessons--grid">
+              {g.list.map(l => <LessonItem lesson={l} showProject={false} level="h4" />)}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {(usedPrompts.length > 0 || p.costs.length > 0) && (
+    <section class="section" id="prompts" aria-labelledby="prompts-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="prompts-h">{usedPrompts.length ? 'The prompts and what they cost' : 'What it cost'}</h2>
+          <p>{usedPrompts.length ? `${count(usedPrompts.length, 'prompt')} as we wrote them, with the tool and model each went to.` : 'Every charge we recorded, with what it paid for.'}</p>
+        </div>
+        {usedPrompts.length > 0 && (
+          <ul class="prompts">
+            {usedPrompts.map(pr => (
+              <li class="promptcard" id={`prompt-${pr.id}`}>
+                <h3 class="promptcard__title">{pr.title}</h3>
+                <p class="promptcard__meta">
+                  <time datetime={pr.date}>{day(pr.date)}</time>
+                  {pr.model && <span> · {pr.model}</span>}
+                </p>
+                <ToolChips ids={pr.tools} link />
+                <pre class="promptcard__text"><Elided text={pr.prompt} /></pre>
+                {pr.notes && <p class="promptcard__notes">{pr.notes}</p>}
+                {pr.media.length > 0 && (
+                  <div class="promptcard__media">
+                    {pr.media.map(id => site.media.get(id)).filter(m => !!m).slice(0, 4).map(m => <Thumb media={m!} />)}
+                  </div>
+                )}
+              </li>
+            ))}
+          </ul>
+        )}
+        {p.costs.length > 0 && (
+          <div class="group-block">
+            <h3 class="subhead">What it cost</h3>
+            <div class="table-wrap">
+              <table class="table">
+                <thead><tr><th scope="col">Date</th><th scope="col">Tool</th><th scope="col">What it paid for</th><th scope="col" class="num">Amount</th></tr></thead>
+                <tbody>
+                  {p.costs.map(c => (
+                    <tr>
+                      <td><time datetime={c.date}>{day(c.date)}</time></td>
+                      <td>{c.tools.map(id => site.tool(id).name).join(', ')}</td>
+                      <td>{c.what}</td>
+                      <td class="num">{money(c.amount, c.unit)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+                <tfoot><tr><td colspan="3">Total</td><td class="num">{totalLine}</td></tr></tfoot>
+              </table>
+            </div>
+          </div>
+        )}
+      </div>
+    </section>
+  )}
+
+  {p.media.length > 0 && (
+    <section class="section" id="gallery" aria-labelledby="gallery-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="gallery-h">Every picture and film</h2>
+          <p>{count(p.media.length, 'item')}, oldest first. Pictures open full size; films play here.</p>
+        </div>
+        <ul class="gallery">
+          {[...p.media].sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0)).map(m => (
+            <li id={`media-${m.id}`}>
+              {m.kind === 'video'
+                ? <video controls preload="none" playsinline poster={m.thumb} width={fullSize(m).width} height={fullSize(m).height} aria-label={m.title}><source src={m.file} type="video/mp4" /><a href={m.file}>Download {m.title}</a></video>
+                : <Thumb media={m} />}
+              <div class="gallery__meta">
+                <p class="gallery__title">{m.title}</p>
+                <p class="muted"><time datetime={m.date}>{day(m.date)}</time>{m.model && ` · ${m.model}`}{m.duration ? ` · ${duration(m.duration)}` : ''}</p>
+                {m.approval === 'needed' && p.approval !== 'needed' && <Approval reason={m.approvalReason} compact />}
+                <Original path={m.original} />
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+</Base>

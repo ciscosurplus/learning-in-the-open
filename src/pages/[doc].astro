@@ -1,0 +1,59 @@
+---
+/*
+  The research note (research/learning-in-the-open-examples.md), set as prose at /research/. The page
+  exists only when the file does. Its own title becomes the page's h1; em dashes and emojis are taken
+  out on the way in, to keep to the house style.
+*/
+import Base from '../layouts/Base.astro';
+
+const files = import.meta.glob<{ compiledContent: () => string | Promise<string> }>('../../research/learning-in-the-open-examples.md', { eager: true });
+
+export function getStaticPaths() {
+  const found = Object.keys(import.meta.glob('../../research/learning-in-the-open-examples.md'));
+  return found.length ? [{ params: { doc: 'research' } }] : [];
+}
+
+const file = Object.values(files)[0];
+let html = file ? await file.compiledContent() : '';
+let title = 'Research';
+html = html.replace(/^\s*<h1[^>]*>([\s\S]*?)<\/h1>/, (_m, t: string) => { title = t.replace(/<[^>]+>/g, '').trim(); return ''; });
+// the first paragraph (what the note is and when it was checked) becomes the lead
+let lead = '';
+html = html.replace(/^\s*<p>([\s\S]*?)<\/p>/, (_m, t: string) => { lead = t; return ''; });
+const tidy = (s: string) => s
+  .replace(/\s*\u2014\s*/g, ', ')
+  .replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}]/gu, '');
+html = tidy(html);
+lead = tidy(lead);
+title = tidy(title);
+// links out open as plain links; the note's own anchors stay
+html = html.replace(/<a href="(https?:[^"]+)"/g, '<a href="$1" rel="noopener"');
+// the numbered sources: each item of the list after the Sources heading gets an id, and every [n] in the
+// text becomes a link to it, its brackets drawn by CSS (so a citation reads as one, never as a gap to fill)
+html = html.replace(/(<h2[^>]*>[^<]*Sources<\/h2>[\s\S]*?<ol>)([\s\S]*?)(<\/ol>)/, (_m, a: string, list: string, z: string) => {
+  let n = 0;
+  return a + list.replace(/<li>/g, () => `<li id="source-${++n}">`) + z;
+});
+html = html.replace(/\[(\d{1,3})\]/g, '<a class="cite" href="#source-$1" aria-label="source $1">$1</a>');
+// any other bracketed word in the text (a field in a suggested label, like [date]) is set the same way
+html = html.replace(/\[([^\]<>\n]{1,40})\](?!\()/g, '<span class="bracketed">$1</span>');
+const h1 = title.charAt(0).toUpperCase() + title.slice(1);
+---
+<Base title={`Research: Learning in the Open`} description="Who else learns AI creative work in public, what each does well and what is worth copying." current="research">
+  <section class="hero page-head" data-enter aria-labelledby="research-h">
+    <div class="wrap">
+      <div class="grid page-head__grid">
+        <div class="page-head__text span-8">
+          <p class="t-label">Research note</p>
+          <h1 id="research-h">{h1}</h1>
+          {lead && <p class="hero__lead" set:html={lead} />}
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="note" aria-label="The research note">
+    <div class="wrap">
+      <article class="prose" set:html={html} />
+    </div>
+  </section>
+</Base>

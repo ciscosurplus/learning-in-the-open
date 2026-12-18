@@ -1,0 +1,8 @@
+---
+/* Where the original file lives on Gray's Mac: private build only, small and muted. */
+import { getSite } from '../lib/content';
+interface Props { path?: string; label?: string }
+const { path, label = 'Original on the Mac' } = Astro.props;
+const show = !getSite().isPublic && !!path;
+---
+{show && <p class="original"><span>{label}:</span> <code>{path}</code></p>}
