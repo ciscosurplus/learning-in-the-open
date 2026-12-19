@@ -53,7 +53,8 @@ npm install
 npm run dev            # http://localhost:4321
 npm run check          # size budget, secrets, private names, em dashes and emojis
 npm run build          # private build: everything, with approval marks
-npm run build:public   # public build: leaves out anything marked approval: needed
+npm run build:public   # public build: leaves out everything Gray has not approved
+npm run check:public   # proves it: lists what is shown, fails if anything withheld is there
 ```
 
 ## Deploy

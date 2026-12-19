@@ -21,7 +21,10 @@ source:                          # where the originals live on Gray's Mac (never
 repo: ciscosurplus/maison-du-lac         # optional, private repos are fine to name
 tools: [higgsfield, nano-banana, blender]  # ids from tools.yml
 cover: mdl-hero-dusk             # a media id from media.yml
-approval: none                   # none | needed. needed = Gray must approve before any public release
+public:                          # optional: words the public build prints instead of the ones above
+  title: Maison du Lac           # (required, with summary, when approval is partial)
+  summary: A concept house above Lake Geneva.
+approval: none                   # none | needed | partial (see Approval below)
 approval_reason: ""              # e.g. "Client work" or "Shows a real person's likeness"
 ```
 
@@ -96,6 +99,16 @@ approval_reason: ""              # e.g. "Client work" or "Shows a real person's 
   approval_reason: Client work
 ```
 
+In a partly cleared project, an item that may be public carries these instead:
+
+```yaml
+  approval: cleared
+  public_url: https://adria.ngnc.net/img/b024556fc54e7a90-2400.webp   # where it is already public
+  public:                         # the only words the public build prints about it
+    title: From the air, high over the pool and the terraces
+    caption: The house from the air on its dry hillside.   # optional
+```
+
 ## projects/<slug>/comparisons.yml (side-by-side sliders)
 
 ```yaml
@@ -111,6 +124,20 @@ approval_reason: ""              # e.g. "Client work" or "Shows a real person's 
 
 The slider needs two images. For a video comparison, add a matching still from each video as an image media item and compare those; reference the videos in the note or as their own media items.
 
+## Approval
+
+The private site shows everything, with marks. `npm run build:public` shows only what has been approved.
+
+| Project `approval` | In the public build |
+|---|---|
+| `none` (default) | Everything except entries marked `approval: needed`. Steps, prompts and comparisons that use a withheld picture go with it. Steps, lessons, prompts, costs, media and comparisons can all be marked. |
+| `needed` | Nothing. |
+| `partial` | Nothing except the pictures, films and comparisons marked `approval: cleared`, in their own `public:` words. An unmarked item stays out. |
+
+In a `partial` project, steps, lessons, prompts, costs, tools, models, dates and the private titles, captions and notes never reach the public build, and they cannot be cleared. A comparison can be cleared only when both of its sides are, and needs `public:` with a `title`, `before_label` and `after_label` (a `note` is optional). A `before-after-feedback` comparison cannot be cleared, because the pairing itself shows the client's feedback. Write the `public:` words from what the public site already says.
+
+`npm run check:public` inspects the public build, lists what each partly cleared project shows, and fails if anything withheld is in it. CI runs it on every pull request.
+
 ## tools.yml (repo root)
 
 Canonical tool ids. Use these in every file. If a project used a tool that is not here, use a lowercase kebab id and list it in your report so it can be added.
@@ -125,7 +152,7 @@ Models (Veo 3.1, Nano Banana Pro, Kling 2.5, Soul, Seedance and so on) go in the
 - Use `scripts/add-media.sh` to make web versions: images become a JPEG at most 1600 px on the long edge plus a 640 px thumb; videos become H.264 at most 1280 px on the long edge plus a poster frame. Metadata (including GPS) is stripped.
 - Budget: `public/media` stays under 250 MB, the whole repo under 300 MB. Per project: maison-du-lac 55 MB, mara-veyre 25 MB, film-studio 60 MB, kuca-adria 35 MB, kuca-adria-living-version 35 MB, tools-homepage 5 MB, muse 25 MB. No single file over 8 MB. Use short excerpts by default. A full viewing copy can fit the same limits by lowering its bitrate or resolution. Check the full picture and audio for private material before adding it.
 - Privacy: no children's names from the elf film anywhere in the repo, no real children's faces, nothing from NTT DATA, Pacelayer, Wispnet, research-studio or any client-confidential repo, and no keys, tokens or passwords.
-- Kuća Adria (both versions) is client work: `approval: needed` on the project and on every media item.
+- Kuća Adria (both versions) is client work: `approval: partial` on the project. An item is `cleared` only when the same picture or film is on adria.ngnc.net or adria-living.ngnc.net without a login, with that address as its `public_url`. Everything else stays `needed`.
 - Anything showing a real person's likeness: `approval: needed` with the reason.
 
 ## tools.yml schema

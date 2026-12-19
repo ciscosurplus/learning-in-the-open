@@ -10,6 +10,8 @@
   width: 1600
   height: 380
   featured: true
+  approval: needed
+  approval_reason: Shows frames of the elf film, which is private to the family.
 
 - id: fs-takes-sheet
   title: Takes sheet for the elf film
@@ -23,6 +25,8 @@
   width: 1292
   height: 1600
   featured: true
+  approval: needed
+  approval_reason: Shows frames of the elf film, which is private to the family.
 
 - id: fs-joins-sheet
   title: Join check for the rebuilt cut
@@ -35,6 +39,8 @@
   caption: The frames either side of all six joins in the elf film, rebuilt from its text timeline.
   width: 1600
   height: 860
+  approval: needed
+  approval_reason: Shows frames of the elf film, which is private to the family.
 
 - id: fs-bad-join
   title: A deliberately bad join
@@ -47,6 +53,8 @@
   caption: A test cut built to fail the check; the frames either side of its first join look the same.
   width: 1600
   height: 290
+  approval: needed
+  approval_reason: Shows frames of the elf film, which is private to the family.
 
 - id: fs-clean-join
   title: Three takes joined cleanly
@@ -59,6 +67,8 @@
   caption: Three real takes from the elf film joined by the studio, with both joins passing the check.
   width: 1600
   height: 290
+  approval: needed
+  approval_reason: Shows frames of the elf film, which is private to the family.
 
 - id: fs-916-crop
   title: Goodbye cropped straight to 9:16
@@ -71,6 +81,8 @@
   caption: A plain crop of the very wide film cuts both elves' faces in half.
   width: 900
   height: 1600
+  approval: needed
+  approval_reason: Shows frames of the elf film, which is private to the family.
 
 - id: fs-916-blur
   title: Goodbye at 9:16 on a blurred background
@@ -83,6 +95,8 @@
   caption: The whole frame kept, centred on a blurred, enlarged copy of itself.
   width: 900
   height: 1600
+  approval: needed
+  approval_reason: Shows frames of the elf film, which is private to the family.
 
 - id: fs-endcard-starter
   title: HyperFrames end card starter
@@ -109,6 +123,8 @@
   width: 720
   height: 1280
   duration: 3.0
+  approval: needed
+  approval_reason: Carries the title of the elf film, which is private to the family.
 
 - id: fs-musical-card-dog
   title: New Year musical card, the dog and the cheese

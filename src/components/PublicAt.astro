@@ -1,0 +1,6 @@
+---
+/* Where a cleared picture or film is already public: the evidence for its clearance, and its credit. */
+interface Props { url?: string }
+const { url } = Astro.props;
+---
+{url && <p><a class="link" href={url} rel="noopener">Already public on {new URL(url).hostname}</a></p>}

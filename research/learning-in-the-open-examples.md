@@ -382,7 +382,7 @@ Open files belong here too: Nate's repository [62], Nordern's public-domain .ble
    - **Cadence:** one quick test a week and one full write-up a fortnight is sustainable alongside the work.
    - **Numbering:** Concept House 01, Film 01, Muse 01, as Seth Graves [36] and Tim Ung [49] do.
 
-7. **Give each concept house a fixed page.** Use Tim Ung's order: the tool in the title, the idea, how it works, living in it, key strategies, a gallery room by room, and a closing question [51]. Add his line on what AI did [52] and Emma Greenberg's numbered iteration log [55]. At the end of the year, collect the houses into one annual page or book [54]. Maison du Lac and Kuća Adria are natural first entries.
+7. **Give each concept house a fixed page.** Use Tim Ung's order: the tool in the title, the idea, how it works, living in it, key strategies, a gallery room by room, and a closing question [51]. Add his line on what AI did [52] and Emma Greenberg's numbered iteration log [55]. At the end of the year, collect the houses into one annual page or book [54]. Maison du Lac is the natural first entry.
 
 8. **Disclose everything and gate nothing.**
 

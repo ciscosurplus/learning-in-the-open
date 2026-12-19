@@ -15,6 +15,8 @@
   before_label: Original, Codex image tool from the d08 clay
   after_label: Living Version, ChatGPT Images from the d09 clay
   note: "The finished pictures from the same camera. The projecting bedroom has gone and the reflecting pool has shrunk to the bay in front of the study; each picture was made from its own model's clay pass, so the change in the house is the model's, not the image tool's."
+  approval: needed
+  approval_reason: "Both pictures are public, but side by side they tell the story of the client's feedback, which neither site tells and Gray took off the live one."
 
 - id: kalv-cmp-pool-house
   title: The pool front, family room against wellness studio and outdoor shower
@@ -24,6 +26,8 @@
   before_label: Original, glazed family room
   after_label: Living Version, wellness studio, laundry wall and outdoor shower
   note: "From beside the pool. The original's family room and its wide glass are replaced by a wellness studio and a laundry, and the outdoor shower the client asked for sits on the laundry's wall beside the loggia. The pool, the loggia's 4.8 m opening and the main room above are unchanged."
+  approval: needed
+  approval_reason: "Both pictures are public, but side by side they tell the story of the client's feedback, which neither site tells and Gray took off the live one."
 
 - id: kalv-cmp-bedroom-view
   title: The principal bedroom, cantilever against plinth
@@ -33,6 +37,8 @@
   before_label: Original, bedroom 4.8 m beyond the plinth
   after_label: Living Version, bedroom over the plinth with a private deck
   note: "The change plan's decision 2: end the pavilion where the plinth ends. The bedroom loses its overhanging corner but keeps the sea view, now across a private deck on the plinth. The two pictures come from different rounds, so light and framing differ a little."
+  approval: needed
+  approval_reason: "Both pictures are public, but side by side they tell the story of the client's feedback, which neither site tells and Gray took off the live one."
 
 - id: kalv-cmp-wellness
   title: The wellness room, rower against rower and sauna
@@ -42,6 +48,8 @@
   before_label: Original, rower and bench
   after_label: Living Version, rower and two-person sauna
   note: "The wellness room becomes a smaller studio of 22.1 m² with a two-person oak sauna. Its separate shower room was removed because the shared bathroom is across the hall and the outdoor shower is outside the door."
+  approval: needed
+  approval_reason: "Both pictures are public, but side by side they tell the story of the client's feedback, which neither site tells and Gray took off the live one."
 
 - id: kalv-cmp-konoba
   title: The konoba, wine cellar against olive-oil store
@@ -51,6 +59,8 @@
   before_label: Original, wine cellar
   after_label: Living Version, oil jars and counter by the stair
   note: "The plan turned the wine cellar into a konoba for olive oil and food with a small counter and no climate plant, opening off the lower hall. The cameras differ because the lower floor was replanned around it; about 3.3 m² of the room lies under the stair and is used for storage."
+  approval: needed
+  approval_reason: "Both pictures are public, but side by side they tell the story of the client's feedback, which neither site tells and Gray took off the live one."
 
 - id: kalv-cmp-walk
   title: The walking film, textured against white model
@@ -69,3 +79,8 @@
   before_label: Line pass from the d09 model
   after_label: Picture, ChatGPT Images from the clay pass
   note: "The site's Drawing, Model, Picture switch on one view. The line layer comes straight from the model's line pass; the picture was made from the matching clay pass and checked against it by a different model."
+  approval: cleared
+  public:
+    title: "Beside the pool: drawing and picture"
+    before_label: Drawing
+    after_label: Picture

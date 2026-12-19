@@ -1,14 +1,15 @@
 ---
 import type { Project } from '../lib/content';
 import { getSite } from '../lib/content';
-import { exercises, topic } from '../lib/home';
+import { exerciseFor, topic } from '../lib/home';
 import { pictureOf } from '../lib/media';
 import { count } from '../lib/format';
 import Save from './Save.astro';
 
 interface Props { project: Project }
 const { project: p } = Astro.props;
-const exercise = exercises[p.slug];
+const { isPublic } = getSite();
+const exercise = exerciseFor(p, isPublic);
 const cover = pictureOf(p.media, exercise?.image ?? p.cover);
 const href = `/projects/${p.slug}/`;
 const title = exercise?.title ?? p.title;
@@ -19,10 +20,11 @@ const title = exercise?.title ?? p.title;
       {cover && <img src={cover.thumb} alt={cover.title} width={cover.width} height={cover.height} loading="lazy" decoding="async"/>}
     </div>
     <div class="project-info">
-      <p class="kicker">{topic(p)} <span>/</span> {count(p.lessons.length,'lesson')}</p>
+      <p class="kicker">{topic(p)} <span>/</span> {p.lessons.length ? count(p.lessons.length,'lesson') : count(p.media.length,'picture or film','pictures and films')}</p>
       <h3>{title}</h3>
-      <p class="project-name">{p.title}
-        {!getSite().isPublic && p.approval === 'needed' && <span title="Needs approval before public release">Private</span>}
+      <p class="project-name">{title !== p.title && p.title}
+        {!isPublic && p.approval === 'needed' && <span title="Needs approval before public release">Private</span>}
+        {!isPublic && p.approval === 'partial' && <span title="Only the items already public elsewhere are cleared for release">Partly cleared</span>}
       </p>
     </div>
   </a>

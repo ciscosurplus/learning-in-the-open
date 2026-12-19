@@ -12,6 +12,7 @@
     "build:public": "LITO_PUBLIC=1 astro build",
     "preview": "astro preview",
     "check": "node scripts/check.mjs",
+    "check:public": "node scripts/check-public.mjs",
     "add": "node scripts/capture.mjs",
     "test": "node scripts/check.mjs && astro build"
   },

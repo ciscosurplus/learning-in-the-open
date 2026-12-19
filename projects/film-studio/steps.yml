@@ -10,6 +10,7 @@
 
 - date: 2026-12-14
   title: Started Film Studio
+  approval: needed
   tools: [claude-code]
   model: Claude Opus 5.5
   detail: >-
@@ -49,6 +50,7 @@
 
 - date: 2026-12-14
   title: Rebuilt the elf film from a text timeline and checked every join
+  approval: needed
   tools: [claude-code, ffmpeg]
   model: Claude Opus 5.5
   detail: >-
@@ -60,6 +62,7 @@
 
 - date: 2026-12-14
   title: Exported the four social shapes
+  approval: needed
   tools: [ffmpeg]
   detail: >-
     16:9, 9:16, 1:1 and 4:5 with the sound levelled. A straight 9:16 crop cut both faces in the goodbye, so the
@@ -116,6 +119,7 @@
 
 - date: 2026-12-15
   title: Cut a 21 second goodbye scene
+  approval: needed
   tools: [higgsfield]
   detail: >-
     A man with a suitcase says goodbye to a woman at the front door in blue half-light, with spoken lines. It

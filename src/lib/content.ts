@@ -5,8 +5,10 @@
 
   A broken reference or a missing required field fails the build with one message that names every
   file and entry at fault. Unknown tool ids only warn, and are listed. LITO_PUBLIC=1 makes the public
-  build: every project, media item and comparison with `approval: needed` is left out, with every
-  step, prompt and comparison that points at media left out, and no path on the Mac is kept.
+  build: every project and entry with `approval: needed` is left out, with every step, prompt and
+  comparison that points at media left out, and no path on the Mac is kept. A project with
+  `approval: partial` works the other way round: nothing in it is public except the pictures, films
+  and comparisons marked `cleared`, and only in the words of their own `public:` text (clearedOnly).
 */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -14,7 +16,18 @@ import { parse, YAMLParseError } from 'yaml';
 
 // ---------------------------------------------------------------- types
 
-export type Approval = 'none' | 'needed';
+/** needed: stays out of the public build. partial (projects only): only `cleared` entries are public. */
+export type Approval = 'none' | 'needed' | 'partial' | 'cleared';
+
+/** The only words a partly cleared project may print in the public build. */
+export interface PublicText {
+  title?: string;
+  summary?: string;
+  caption?: string;
+  beforeLabel?: string;
+  afterLabel?: string;
+  note?: string;
+}
 
 export interface Tool {
   id: string;
@@ -45,6 +58,8 @@ export interface Media {
   featured: boolean;
   approval: Approval;
   approvalReason?: string;
+  publicUrl?: string; // where the same picture or film is already served to anyone
+  public?: PublicText;
 }
 
 export interface Prompt {
@@ -57,6 +72,7 @@ export interface Prompt {
   prompt: string;
   notes?: string;
   media: string[];
+  approval: Approval;
 }
 
 export interface Step {
@@ -70,6 +86,7 @@ export interface Step {
   prompt?: string; // the prompt text, resolved from prompts.yml when it names an entry
   promptId?: string;
   media: string[];
+  approval: Approval;
   ref?: string; // private build only
 }
 
@@ -82,6 +99,7 @@ export interface Lesson {
   kind: LessonKind;
   body: string;
   tools: string[];
+  approval: Approval;
   ref?: string; // private build only
 }
 
@@ -92,6 +110,7 @@ export interface Cost {
   amount: number;
   unit: string;
   what: string;
+  approval: Approval;
   ref?: string; // private build only
 }
 
@@ -107,6 +126,7 @@ export interface Comparison {
   note?: string;
   approval: Approval;
   approvalReason?: string;
+  public?: PublicText;
 }
 
 export interface Project {
@@ -125,6 +145,7 @@ export interface Project {
   cover?: string;
   approval: Approval;
   approvalReason?: string;
+  public?: PublicText;
   steps: Step[];
   lessons: Lesson[];
   prompts: Prompt[];
@@ -163,7 +184,8 @@ export const PROJECT_STATUSES = ['live', 'in-progress', 'paused', 'done'];
 export const LESSON_KINDS: LessonKind[] = ['worked', 'failed', 'cost', 'next'];
 export const COMPARISON_KINDS = ['first-vs-final', 'sketch-vs-render', 'model-vs-model', 'before-after-feedback', 'other'];
 export const COST_UNITS = ['credits', 'GBP', 'USD', 'EUR'];
-const APPROVALS: Approval[] = ['none', 'needed'];
+const PROJECT_APPROVALS: Approval[] = ['none', 'needed', 'partial'];
+const TEXT_APPROVALS: Approval[] = ['none', 'needed'];
 const MEDIA_KINDS = ['image', 'video'];
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
@@ -270,6 +292,23 @@ class Entry {
     if (!Array.isArray(v)) { this.P.error(this.where, `"${key}" must be a list, like [a, b]`); return []; }
     return v.map(x => String(x ?? '').trim()).filter(Boolean);
   }
+
+  /** The `public:` block: the words the public build prints in place of the private ones. */
+  publicText(): PublicText | undefined {
+    const v = this.val('public');
+    if (v === undefined || v === null) return undefined;
+    if (typeof v !== 'object' || Array.isArray(v)) { this.P.error(this.where, '"public" must be a mapping of fields'); return undefined; }
+    const allowed = ['title', 'summary', 'caption', 'before_label', 'after_label', 'note'];
+    for (const k of Object.keys(v)) if (!allowed.includes(k)) this.P.error(this.where, `"public.${k}" is not a public text field (use ${allowed.join(', ')})`);
+    const t = new Entry(v as Record<string, unknown>, `${this.where} public`, this.P);
+    return { title: t.opt('title'), summary: t.opt('summary'), caption: t.opt('caption'), beforeLabel: t.opt('before_label'), afterLabel: t.opt('after_label'), note: t.opt('note') };
+  }
+
+  /** Approval of a picture, film or comparison. In a partly cleared project, unmarked means needed. */
+  itemApproval(partial: boolean): Approval {
+    if (!partial) return this.oneOf('approval', TEXT_APPROVALS, 'none');
+    return this.oneOf<Approval>('approval', ['needed', 'cleared'], 'needed');
+  }
 }
 
 // ---------------------------------------------------------------- house style
@@ -369,13 +408,16 @@ function readProject(slug: string, P: Problems): Project | null {
     repo: pe.opt('repo'),
     tools: pe.list('tools'),
     cover: pe.opt('cover'),
-    approval: pe.oneOf('approval', APPROVALS, 'none'),
+    approval: pe.oneOf('approval', PROJECT_APPROVALS, 'none'),
     approvalReason: pe.opt('approval_reason'),
+    public: pe.publicText(),
     steps: [], lessons: [], prompts: [], costs: [], media: [], comparisons: [],
   };
   if (project.started && project.updated && project.updated < project.started) P.error(pe.where, `"updated" (${project.updated}) is before "started" (${project.started})`);
   if (project.liveUrl && !/^https:\/\//.test(project.liveUrl)) P.error(pe.where, `"live_url" must start with https:// (found "${project.liveUrl}")`);
   if (!project.cover) P.error(pe.where, '"cover" is required (a media id from media.yml)');
+  const partial = project.approval === 'partial';
+  if (partial && !(project.public?.title && project.public.summary)) P.error(pe.where, 'a partly cleared project needs "public" with a "title" and a "summary"');
 
   // media.yml
   project.media = asList(readYaml(f('media.yml'), P, true), f('media.yml'), P).map((d, i) => {
@@ -397,9 +439,13 @@ function readProject(slug: string, P: Problems): Project | null {
       height: e.num('height') ?? 0,
       duration: e.num('duration', false),
       featured: e.bool('featured'),
-      approval: e.oneOf('approval', APPROVALS, 'none'),
+      approval: e.itemApproval(partial),
       approvalReason: e.opt('approval_reason'),
+      publicUrl: e.opt('public_url'),
+      public: e.publicText(),
     };
+    if (m.publicUrl && !/^https:\/\//.test(m.publicUrl)) P.error(e.where, `"public_url" must start with https:// (found "${m.publicUrl}")`);
+    if (m.approval === 'cleared' && !(m.publicUrl && m.public?.title)) P.error(e.where, 'a cleared item needs "public_url" (where it is already public) and "public" with a "title"');
     if (m.width <= 0 || m.height <= 0) { if (e.data.width !== undefined && e.data.height !== undefined) P.error(e.where, '"width" and "height" must be above 0'); }
     if (m.captions && (m.kind !== 'video' || !m.captions.endsWith('.vtt'))) P.error(e.where, 'captions require a video and a .vtt file');
     for (const key of ['file', 'thumb', 'captions'] as const) {
@@ -418,6 +464,7 @@ function readProject(slug: string, P: Problems): Project | null {
     return {
       id: e.str('id'), project: slug, title: e.str('title'), date: e.date('date'), tools: e.list('tools'),
       model: e.opt('model'), prompt: e.str('prompt'), notes: e.opt('notes'), media: e.list('media'),
+      approval: e.oneOf('approval', TEXT_APPROVALS, 'none'),
     };
   });
   const promptIds = new Map(project.prompts.map(p => [p.id, p]));
@@ -429,7 +476,8 @@ function readProject(slug: string, P: Problems): Project | null {
     const named = raw ? promptIds.get(raw) : undefined;
     return {
       project: slug, index: 0, date: e.date('date'), title: e.str('title'), tools: e.list('tools'), model: e.opt('model'),
-      detail: e.str('detail'), prompt: named ? named.prompt : raw, promptId: named?.id, media: e.list('media'), ref: e.opt('ref'),
+      detail: e.str('detail'), prompt: named ? named.prompt : raw, promptId: named?.id, media: e.list('media'),
+      approval: e.oneOf('approval', TEXT_APPROVALS, 'none'), ref: e.opt('ref'),
     };
   }), byDateAsc);
   project.steps.forEach((s, i) => { s.index = i + 1; });
@@ -437,26 +485,58 @@ function readProject(slug: string, P: Problems): Project | null {
   // lessons.yml
   project.lessons = asList(readYaml(f('lessons.yml'), P, true), f('lessons.yml'), P).map((d, i) => {
     const e = new Entry(d, `${where('lessons.yml')} entry ${i + 1}${d.title ? ` ("${String(d.title).slice(0, 48)}")` : ''}`, P);
-    return { project: slug, date: e.date('date'), title: e.str('title'), kind: e.oneOf('kind', LESSON_KINDS), body: e.str('body'), tools: e.list('tools'), ref: e.opt('ref') };
+    return { project: slug, date: e.date('date'), title: e.str('title'), kind: e.oneOf('kind', LESSON_KINDS), body: e.str('body'), tools: e.list('tools'), approval: e.oneOf('approval', TEXT_APPROVALS, 'none'), ref: e.opt('ref') };
   });
 
   // costs.yml (optional)
   project.costs = stable(asList(readYaml(f('costs.yml'), P, false), f('costs.yml'), P).map((d, i) => {
     const e = new Entry(d, `${where('costs.yml')} entry ${i + 1}`, P);
-    return { project: slug, date: e.date('date'), tools: e.list('tools'), amount: e.num('amount') ?? 0, unit: e.oneOf('unit', COST_UNITS), what: e.str('what'), ref: e.opt('ref') };
+    return { project: slug, date: e.date('date'), tools: e.list('tools'), amount: e.num('amount') ?? 0, unit: e.oneOf('unit', COST_UNITS), what: e.str('what'), approval: e.oneOf('approval', TEXT_APPROVALS, 'none'), ref: e.opt('ref') };
   }), byDateAsc);
 
   // comparisons.yml (optional)
   project.comparisons = asList(readYaml(f('comparisons.yml'), P, false), f('comparisons.yml'), P).map((d, i) => {
     const e = new Entry(d, `${where('comparisons.yml')} entry ${i + 1}${d.id ? ` (${String(d.id)})` : ''}`, P);
-    return {
+    const c: Comparison = {
       id: e.str('id'), project: slug, title: e.str('title'), kind: e.oneOf('kind', COMPARISON_KINDS), before: e.str('before'), after: e.str('after'),
       beforeLabel: e.str('before_label'), afterLabel: e.str('after_label'), note: e.opt('note'),
-      approval: e.oneOf('approval', APPROVALS, 'none'), approvalReason: e.opt('approval_reason'),
+      approval: e.itemApproval(partial), approvalReason: e.opt('approval_reason'), public: e.publicText(),
     };
+    if (c.approval === 'cleared') {
+      if (!(c.public?.title && c.public.beforeLabel && c.public.afterLabel)) P.error(e.where, 'a cleared comparison needs "public" with a "title", "before_label" and "after_label"');
+      if (c.kind === 'before-after-feedback') P.error(e.where, 'a before-after-feedback comparison shows client feedback, so it cannot be cleared');
+    }
+    return c;
   });
 
   return project;
+}
+
+// ---------------------------------------------------------------- a partly cleared project
+
+/**
+ * The public face of a project with `approval: partial`, built up from nothing: the cleared pictures,
+ * films and comparisons, in their `public:` words. Steps, lessons, prompts, costs, tools, models, dates
+ * and every private title or caption are never copied, so a field added later stays out by default.
+ */
+function clearedOnly(p: Project): Project {
+  const media = p.media.filter(m => m.approval === 'cleared').map((m): Media => ({
+    id: m.id, project: m.project, kind: m.kind, file: m.file, thumb: m.thumb,
+    title: m.public!.title!, caption: m.public!.caption, publicUrl: m.publicUrl,
+    width: m.width, height: m.height, duration: m.duration, featured: m.featured,
+    date: '', tools: [], approval: 'cleared',
+  }));
+  const shown = new Set(media.map(m => m.id));
+  const comparisons = p.comparisons.filter(c => c.approval === 'cleared' && shown.has(c.before) && shown.has(c.after)).map((c): Comparison => ({
+    id: c.id, project: c.project, kind: c.kind, before: c.before, after: c.after,
+    title: c.public!.title!, beforeLabel: c.public!.beforeLabel!, afterLabel: c.public!.afterLabel!, note: c.public!.note,
+    approval: 'cleared',
+  }));
+  return {
+    slug: p.slug, title: p.public!.title!, summary: p.public!.summary!, kind: p.kind, status: p.status, order: p.order,
+    liveUrl: p.liveUrl, cover: p.cover, approval: 'partial', media, comparisons,
+    started: '', updated: '', source: [], tools: [], steps: [], lessons: [], prompts: [], costs: [],
+  };
 }
 
 // ---------------------------------------------------------------- the whole site
@@ -507,6 +587,7 @@ function build(): Site {
       for (const id of [c.before, c.after]) {
         if (!id) continue;
         mustExist(id, where, 'media');
+        if (c.approval === 'cleared' && allMedia.get(id) && allMedia.get(id)!.approval !== 'cleared') P.error(where, `it is cleared, but "${id}" is not; both sides must be cleared first`);
         if (allMedia.get(id)?.kind === 'video') P.error(where, `"${id}" is a video; a comparison needs two images (add a still of the video as an image media item)`);
       }
     });
@@ -540,15 +621,17 @@ function build(): Site {
 
   // ---------------------------------------------------------------- the public build
   if (IS_PUBLIC) {
-    projects = projects.filter(p => p.approval !== 'needed');
+    projects = projects.filter(p => p.approval !== 'needed').map(p => (p.approval === 'partial' ? clearedOnly(p) : p));
     for (const p of projects) {
       const gone = new Set(p.media.filter(m => m.approval === 'needed').map(m => m.id));
       // media from a project that is left out is gone too
       for (const [id, m] of allMedia) if (!projects.some(q => q.slug === m.project)) gone.add(id);
       const keeps = (ids: string[]) => ids.every(id => !gone.has(id));
       p.media = p.media.filter(m => !gone.has(m.id));
-      p.steps = p.steps.filter(s => keeps(s.media));
-      p.prompts = p.prompts.filter(x => keeps(x.media));
+      p.steps = p.steps.filter(s => s.approval !== 'needed' && keeps(s.media));
+      p.lessons = p.lessons.filter(l => l.approval !== 'needed');
+      p.costs = p.costs.filter(c => c.approval !== 'needed');
+      p.prompts = p.prompts.filter(x => x.approval !== 'needed' && keeps(x.media));
       p.comparisons = p.comparisons.filter(c => c.approval !== 'needed' && keeps([c.before, c.after]));
       const promptsLeft = new Set(p.prompts.map(x => x.id));
       p.steps.forEach(s => { if (s.promptId && !promptsLeft.has(s.promptId)) { s.prompt = undefined; s.promptId = undefined; } });
@@ -557,6 +640,8 @@ function build(): Site {
         P.warn(`projects/${p.slug}/project.yml`, `the cover "${p.cover}" needs approval, so the public build shows ${next ? `"${next.id}"` : 'no cover'}`);
         p.cover = next?.id;
       }
+      p.title = p.public?.title ?? p.title;
+      p.summary = p.public?.summary ?? p.summary;
       // nothing on Gray's Mac reaches the public build
       p.source = [];
       p.media.forEach(m => { m.original = undefined; });

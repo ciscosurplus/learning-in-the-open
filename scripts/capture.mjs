@@ -107,7 +107,7 @@ function allMediaIds() {
 }
 function approvalFor(slug) {
   const p = YAML.parse(readFileSync(join(projectDir(slug), 'project.yml'), 'utf8'));
-  return p.approval === 'needed' ? { approval: 'needed', approval_reason: p.approval_reason || 'Needs approval' } : {};
+  return p.approval === 'needed' || p.approval === 'partial' ? { approval: 'needed', approval_reason: p.approval_reason || 'Needs approval' } : {};
 }
 
 async function main() {

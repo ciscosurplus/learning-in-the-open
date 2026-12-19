@@ -1,10 +1,11 @@
 ---
 /* The mark on anything that needs Gray's approval before a public release. The public build never
    holds such an item, so this only ever prints in the private build. */
-interface Props { reason?: string; compact?: boolean }
-const { reason, compact = false } = Astro.props;
+interface Props { reason?: string; compact?: boolean; partial?: boolean }
+const { reason, compact = false, partial = false } = Astro.props;
+const label = partial ? 'Partly cleared for public release' : "Needs Gray's approval before public release";
 ---
 <p class:list={['approval', { 'approval--compact': compact }]}>
   <span class="approval__dot" aria-hidden="true"></span>
-  <span>Needs Gray's approval before public release{!compact && reason ? <span class="approval__why">: {reason}</span> : null}</span>
+  <span>{label}{!compact && reason ? <span class="approval__why">: {reason}</span> : null}</span>
 </p>

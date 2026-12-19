@@ -1,5 +1,6 @@
 - date: 2026-12-14
   title: A text timeline means the film can always be rebuilt
+  approval: needed
   kind: worked
   body: >-
     The edit list names each shot, file, in and out point and kind of join. Rebuilding the elf film from it
@@ -18,6 +19,7 @@
 
 - date: 2026-12-14
   title: A wide film does not survive a straight 9:16 crop
+  approval: needed
   kind: failed
   body: >-
     Cropping the 44 second film to 9:16 cut both faces in the goodbye. The export now uses a blurred background
@@ -55,6 +57,7 @@
 
 - date: 2026-12-14
   title: Guard private words at commit and push
+  approval: needed
   kind: worked
   body: >-
     Names and private words live in an ignored list, and the guard blocks them, media and keys at commit and

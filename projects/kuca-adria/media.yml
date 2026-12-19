@@ -11,8 +11,11 @@
   width: 1600
   height: 900
   featured: true
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/img/e18a1df29d9d6981-2400.webp"
+  public:
+    title: "The living room, over the back of the sofa to the sea"
+    caption: "The main room seen over the straight back of the sofa and a console to the long glass, its lamps lit, with the sea and low islands beyond. AI-assisted concept visualisation."
 
 - id: ka-living-hero-clay
   title: "Clay pass of the main room from the measured model"
@@ -27,7 +30,7 @@
   width: 1600
   height: 900
   approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval_reason: "Client work, and not on either Adria site: an internal clay pass."
 
 - id: ka-maison-living
   title: "Maison du Lac's main room, the starting point"
@@ -42,7 +45,7 @@
   width: 1600
   height: 900
   approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval_reason: "Client work, and not on either Adria site: the Maison du Lac room this project started from."
 
 - id: ka-living-side-first
   title: "Living room from the side, first attempt"
@@ -57,7 +60,7 @@
   width: 1600
   height: 900
   approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval_reason: "Client work, and not on either Adria site: a rejected first attempt."
 
 - id: ka-living-side-final
   title: "Living room from the side, accepted version 15"
@@ -72,8 +75,11 @@
   width: 1600
   height: 904
   featured: true
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/img/fb301e3c9688d160-2720.webp"
+  public:
+    title: "The living area and the fireplace"
+    caption: "The living area: the tailored sofa, lounge chairs, a stone coffee table on a pale rug and the fireplace in a wall of render. AI-assisted concept visualisation."
 
 - id: ka-kitchen-before
   title: "Kitchen with a plain stone island, before the decisions"
@@ -88,7 +94,7 @@
   width: 1600
   height: 900
   approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval_reason: "Client work, and not on either Adria site: the kitchen before it was changed."
 
 - id: ka-kitchen-after
   title: "Cooking kitchen with a flush hob, after the decisions"
@@ -102,8 +108,11 @@
   caption: "Decision D2 made it a cooking kitchen with a flush induction hob and a covered prep sink, nothing standing above the island. AI-assisted visualisation."
   width: 1600
   height: 900
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/img/8ec1dfaad06b1051-2400.webp"
+  public:
+    title: "The kitchen island and the tall oak units"
+    caption: "A long stone kitchen island with oak stools in front of tall handleless oak units, with the glass and the hillside beyond. AI-assisted concept visualisation."
 
 - id: ka-plan-lower-drawing
   title: "Measured plan of the lower level, text-free"
@@ -118,7 +127,7 @@
   width: 1600
   height: 900
   approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval_reason: "Client work, and not on either Adria site: the unlabelled working plan. The public site serves only the labelled one."
 
 - id: ka-plan-lower-render
   title: "Presentation render of the lower-level plan"
@@ -132,8 +141,11 @@
   caption: "Stone, oak, plant and pool added to the measured plan without moving a wall; room names were added afterwards by script from the bible. AI-assisted visualisation."
   width: 1600
   height: 900
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/img/1aa0ea50c74166a3-1672.webp"
+  public:
+    title: "Presentation plan, plinth level"
+    caption: "Furnished plan, a presentation render made from the text-free measured plan. AI-assisted concept visualisation."
 
 - id: ka-pool-house-codex
   title: "The house from the pool, Codex image tool"
@@ -148,7 +160,7 @@
   width: 1600
   height: 900
   approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval_reason: "Client work, and not on either Adria site: a test of one image tool against another."
 
 - id: ka-pool-house-flow
   title: "The house from the pool, Nano Banana 3 in Google Flow"
@@ -163,7 +175,7 @@
   width: 1600
   height: 900
   approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval_reason: "Client work, and not on either Adria site: a test of one image tool against another."
 
 - id: ka-arrival-court
   title: "The entrance court as first pictured"
@@ -177,8 +189,11 @@
   caption: "The arrival in the base design: a blank walled court and a plain door, with no shelter on the way in. AI-assisted visualisation."
   width: 1600
   height: 900
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/img/374cb7dc390402b7-2400.webp"
+  public:
+    title: "The entrance court and the front door"
+    caption: "The entrance court: white rendered walls and the front door in the wall of the house. AI-assisted concept visualisation."
 
 - id: ka-arrival-sheltered
   title: "The sheltered entrance study"
@@ -192,8 +207,11 @@
   caption: "A low canopy, an oak pivot door, an oak screen and a planter with a bench, rendered directly in Cycles with no image model. AI-assisted design study."
   width: 1600
   height: 1000
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/img/a3336d28d35e9ee6-1800.webp"
+  public:
+    title: "A new proposal for the entrance court"
+    caption: "A pale canopy shelters an oak pivot door and a bench behind a slatted screen. Flowering herbs edge the court. AI-assisted concept visualisation."
 
 - id: ka-wardrobe-study
   title: "Open oak walk-in wardrobe, Gray's study"
@@ -207,8 +225,11 @@
   caption: "A picture Gray made in Gemini and supplied for the website, showing open rails and shelves where the measured model has closed oak doors. AI-assisted visualisation."
   width: 1344
   height: 756
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/img/1b2f9bfe0d08cf68-1120.webp"
+  public:
+    title: "Open oak joinery"
+    caption: "Open oak cupboards meet at a closed corner. Pale shirts hang above drawers, with folded blankets on the top shelves. AI-assisted concept visualisation."
 
 - id: ka-aerial-hillside
   title: "The house from the air on its hillside"
@@ -223,8 +244,11 @@
   width: 1600
   height: 900
   featured: true
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/img/b024556fc54e7a90-2400.webp"
+  public:
+    title: "From the air, high over the pool and the terraces"
+    caption: "The house from the air on its dry hillside: the plinth with its pool and terraces and the pavilion under its white roof plane. AI-assisted concept visualisation."
 
 - id: ka-pool-house-dusk
   title: "The house from the pool at dusk"
@@ -239,8 +263,11 @@
   width: 1600
   height: 900
   featured: true
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/img/aedc531258664c4a-2400.webp"
+  public:
+    title: "The house from the pool terrace, lit from within"
+    caption: "The house from the pool terrace, lit from within: the pavilion behind its glass above the pale plinth, the loggia and the guest suites below it and the pool in front. AI-assisted concept visualisation."
 
 - id: ka-dining-dusk
   title: "The dining table at dusk"
@@ -254,8 +281,11 @@
   caption: "The dining end of the main room, with plain pillar candles, which the furnishing rules allow on the dining table only. AI-assisted visualisation."
   width: 1600
   height: 900
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/img/1d5291d0220a2f08-2400.webp"
+  public:
+    title: "The dining table at the corner of the glass, its candles lit"
+    caption: "An oak dining table with chairs and lit candles at the corner of the glass, with the sea beyond. AI-assisted concept visualisation."
 
 - id: ka-brochure-pages
   title: "The public brochure, all 46 pages"
@@ -270,7 +300,7 @@
   width: 1588
   height: 1600
   approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval_reason: "Client work, and not on either Adria site: this contact sheet, although all 46 pages on it are in the public brochure."
 
 - id: ka-film-living-clay
   title: "Film move, clay video half-way through"
@@ -285,7 +315,7 @@
   width: 1280
   height: 720
   approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval_reason: "Client work, and not on either Adria site: a still from an internal clay video."
 
 - id: ka-film-living-clip
   title: "Film move, generated clip half-way through"
@@ -299,8 +329,11 @@
   caption: "The matching frame of the finished clip, made from a first and a last picture and one sentence; the check measured edge F1 between 0.68 and 0.81 against the clay along the move. AI-assisted visualisation."
   width: 1600
   height: 904
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/media/f95e07d8a23c1c4e-1080.mp4#t=34.8"
+  public:
+    title: "The Journey Home: film still"
+    caption: "AI-assisted concept visualisation."
 
 - id: ka-film-tour
   title: "Video brochure, from the air to the plan"
@@ -316,8 +349,11 @@
   height: 720
   duration: 24.0
   featured: true
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/media/5353a50d5657e240-1080.mp4#t=12,36"
+  public:
+    title: "The house in two minutes"
+    caption: "One narrated walk: the main room with its lamps lit, the house from the air and from the pool, the measured drawings building line by line. An excerpt. AI-assisted concept visualisation."
 
 - id: ka-journey-home
   title: "The Journey Home, lower hall to the loggia"
@@ -332,8 +368,11 @@
   width: 1280
   height: 720
   duration: 15.0
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/media/f95e07d8a23c1c4e-1080.mp4#t=45,60"
+  public:
+    title: "The Journey Home"
+    caption: "With piano, strings and the sound of water. An excerpt. AI-assisted concept visualisation."
 
 - id: ka-making-of
   title: "The Making of Kuća Adria, model to picture"
@@ -348,5 +387,8 @@
   width: 1280
   height: 720
   duration: 24.0
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/media/8b680c57b52d2b0a-1080.mp4#t=16,40"
+  public:
+    title: "The Making of Kuća Adria"
+    caption: "Measured lines become rooms. An excerpt. AI-assisted concept visualisation."
