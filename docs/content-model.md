@@ -134,7 +134,9 @@ The private site shows everything, with marks. `npm run build:public` shows only
 | `needed` | Nothing. |
 | `partial` | Nothing except the pictures, films and comparisons marked `approval: cleared`, in their own `public:` words. An unmarked item stays out. |
 
-In a `partial` project, steps, lessons, prompts, costs, tools, models, dates and the private titles, captions and notes never reach the public build, and they cannot be cleared. A comparison can be cleared only when both of its sides are, and needs `public:` with a `title`, `before_label` and `after_label` (a `note` is optional). A `before-after-feedback` comparison cannot be cleared, because the pairing itself shows the client's feedback. Write the `public:` words from what the public site already says.
+In a `partial` project, steps, lessons, prompts, costs, tools, models, dates and the private titles, captions and notes never reach the public build, and they cannot be cleared. A comparison can be cleared only when both of its sides are, and needs `public:` with a `title`, `before_label` and `after_label` (a `note` is optional). Write the `public:` words from what the public site already says.
+
+A `before-after-feedback` comparison tells the story of the client's feedback even when both pictures are public. Clear one only when Gray has said yes to that pair, and record it as `cleared_by: "Gray, <date>"`; the build fails without it. Its `public:` words describe the two designs as they stand and never mention the feedback, and the public build labels it "Side by side".
 
 `npm run check:public` inspects the public build, lists what each partly cleared project shows, and fails if anything withheld is in it. CI runs it on every pull request.
 
@@ -152,7 +154,7 @@ Models (Veo 3.1, Nano Banana Pro, Kling 2.5, Soul, Seedance and so on) go in the
 - Use `scripts/add-media.sh` to make web versions: images become a JPEG at most 1600 px on the long edge plus a 640 px thumb; videos become H.264 at most 1280 px on the long edge plus a poster frame. Metadata (including GPS) is stripped.
 - Budget: `public/media` stays under 250 MB, the whole repo under 300 MB. Per project: maison-du-lac 55 MB, mara-veyre 25 MB, film-studio 60 MB, kuca-adria 35 MB, kuca-adria-living-version 35 MB, tools-homepage 5 MB, muse 25 MB. No single file over 8 MB. Use short excerpts by default. A full viewing copy can fit the same limits by lowering its bitrate or resolution. Check the full picture and audio for private material before adding it.
 - Privacy: no children's names from the elf film anywhere in the repo, no real children's faces, nothing from NTT DATA, Pacelayer, Wispnet, research-studio or any client-confidential repo, and no keys, tokens or passwords.
-- Kuća Adria (both versions) is client work: `approval: partial` on the project. An item is `cleared` only when the same picture or film is on adria.ngnc.net or adria-living.ngnc.net without a login, with that address as its `public_url`. Everything else stays `needed`.
+- Kuća Adria (both versions) is client work: `approval: partial` on the project. An item is `cleared` only when the same picture or film is on adria.ngnc.net or adria-living.ngnc.net without a login, with that address as its `public_url`. Everything else stays `needed`. On 20 December 2026 Gray also cleared five pairs that set the two designs side by side (aerial, pool house, bedroom view, wellness and konoba); that yes covers no other comparison.
 - Anything showing a real person's likeness: `approval: needed` with the reason.
 
 ## tools.yml schema

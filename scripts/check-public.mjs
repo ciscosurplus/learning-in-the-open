@@ -124,12 +124,30 @@ for (const page of pages) {
   }
 }
 
-// 4. A partly cleared project's page never speaks of the client or their feedback.
+// 4. A partly cleared project never speaks of the client or their feedback: not on its own page, not
+//    in the words written for other pages, and not in the label above one of its comparisons.
+const CLIENT = /.{0,40}\b(client|feedback|budget|invoice)\b.{0,40}/;
 for (const p of projects.filter((x) => x.approval === 'partial')) {
+  for (const r of [p, ...p.media, ...p.comparisons]) {
+    const bad = squash(Object.values(r.public ?? {}).join(' ')).match(CLIENT);
+    if (bad) failures.push(`the public wording of ${r.id ?? p.slug} says "${bad[0]}"`);
+  }
+  for (const c of p.comparisons) {
+    const cleared = c.approval === 'cleared';
+    if (cleared && c.kind === 'before-after-feedback' && !c.cleared_by) failures.push(`${c.id} shows client feedback and is cleared without "cleared_by"`);
+    for (const page of pages) {
+      const at = page.raw.search(new RegExp(`id="${c.id}"|#${c.id}"`));
+      if (at < 0) continue;
+      if (!cleared) { failures.push(`${page.name} shows the withheld comparison ${c.id}`); continue; }
+      const end = page.raw.indexOf('</article>', at);
+      const bad = extname(page.name) === '.html' && end > at && squash(visible(`<${page.raw.slice(at, end)}`)).match(CLIENT);
+      if (bad) failures.push(`${page.name} labels ${c.id} "${bad[0]}"`);
+    }
+  }
   const page = pages.find((x) => x.name === `projects/${p.slug}/index.html`);
   if (!page) { failures.push(`${p.slug} is partly cleared but has no page`); continue; }
   const said = squash(visible(page.raw));
-  const bad = said.match(/.{0,40}\b(client|feedback|budget|invoice)\b.{0,40}/);
+  const bad = said.match(CLIENT);
   if (bad) failures.push(`${page.name} says "${bad[0]}"`);
 
   console.log(`\n${p.slug}: "${p.public?.title}"`);
@@ -139,7 +157,11 @@ for (const p of projects.filter((x) => x.approval === 'partial')) {
   for (const m of mine) console.log(`    ${page.raw.includes(m.file) ? ' ' : '?'} ${m.id}: ${[m.public.title, m.public.caption].filter(Boolean).join(' | ')}\n        ${m.public_url}`);
   const pairs = p.comparisons.filter((c) => c.approval === 'cleared');
   console.log(`  ${pairs.length} of ${p.comparisons.length} comparisons are public:`);
-  for (const c of pairs) console.log(`      ${c.id}: ${Object.values(c.public).join(' | ')}`);
+  for (const c of pairs) {
+    const on = pages.filter((x) => x.name.endsWith('.html') && x.raw.includes(`id="${c.id}"`)).map((x) => `/${x.name.replace('index.html', '')}`);
+    if (!on.length) failures.push(`${c.id} is cleared but is on no page`);
+    console.log(`      ${c.id}: ${Object.values(c.public).join(' | ')}\n        on ${on.join(' and ')}${c.cleared_by ? `, cleared by ${c.cleared_by}` : ''}`);
+  }
   console.log(`  Withheld: ${p.media.length - mine.length} pictures and films, ${p.comparisons.length - pairs.length} comparisons, ${p.steps.length} steps, ${p.lessons.length} lessons, ${p.prompts.length} prompts, ${p.costs.length} costs.`);
 }
 

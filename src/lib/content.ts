@@ -182,7 +182,9 @@ export interface Site {
 export const PROJECT_KINDS = ['concept-house', 'film', 'creator-series', 'website', 'music-video', 'photo', 'tools'];
 export const PROJECT_STATUSES = ['live', 'in-progress', 'paused', 'done'];
 export const LESSON_KINDS: LessonKind[] = ['worked', 'failed', 'cost', 'next'];
-export const COMPARISON_KINDS = ['first-vs-final', 'sketch-vs-render', 'model-vs-model', 'before-after-feedback', 'other'];
+/** A pair that shows a client's feedback. Its name is private: clearedOnly() never passes it on. */
+const FEEDBACK = 'before-after-feedback';
+export const COMPARISON_KINDS = ['first-vs-final', 'sketch-vs-render', 'model-vs-model', FEEDBACK, 'other'];
 export const COST_UNITS = ['credits', 'GBP', 'USD', 'EUR'];
 const PROJECT_APPROVALS: Approval[] = ['none', 'needed', 'partial'];
 const TEXT_APPROVALS: Approval[] = ['none', 'needed'];
@@ -504,7 +506,7 @@ function readProject(slug: string, P: Problems): Project | null {
     };
     if (c.approval === 'cleared') {
       if (!(c.public?.title && c.public.beforeLabel && c.public.afterLabel)) P.error(e.where, 'a cleared comparison needs "public" with a "title", "before_label" and "after_label"');
-      if (c.kind === 'before-after-feedback') P.error(e.where, 'a before-after-feedback comparison shows client feedback, so it cannot be cleared');
+      if (c.kind === FEEDBACK && !e.opt('cleared_by')) P.error(e.where, `a ${FEEDBACK} comparison tells the story of the client's feedback, so clearing it needs Gray's yes to that pair: record it as "cleared_by"`);
     }
     return c;
   });
@@ -528,7 +530,7 @@ function clearedOnly(p: Project): Project {
   }));
   const shown = new Set(media.map(m => m.id));
   const comparisons = p.comparisons.filter(c => c.approval === 'cleared' && shown.has(c.before) && shown.has(c.after)).map((c): Comparison => ({
-    id: c.id, project: c.project, kind: c.kind, before: c.before, after: c.after,
+    id: c.id, project: c.project, kind: c.kind === FEEDBACK ? 'other' : c.kind, before: c.before, after: c.after,
     title: c.public!.title!, beforeLabel: c.public!.beforeLabel!, afterLabel: c.public!.afterLabel!, note: c.public!.note,
     approval: 'cleared',
   }));
