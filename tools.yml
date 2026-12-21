@@ -57,7 +57,7 @@
   kind: motion
   url: https://hyperframes.heygen.com
   what: HeyGen's free, open-source tool that lets an AI agent build video scenes in HTML and render them to video files.
-  use_for: cutting films, title cards, credits and video brochures as HTML rendered to video, from the Chippy and Tinker film to the house films
+  use_for: cutting films, title cards, credits and video brochures as HTML rendered to video, from short films to the house films
 
 - id: remotion
   name: Remotion
@@ -170,7 +170,7 @@
   kind: image
   url: https://github.com/JingyunLiang/SwinIR
   what: Open-source image restoration and upscaling model.
-  use_for: a faithful local upscale of the Kuća Adria pictures, after tests showed other upscalers invented detail
+  use_for: a faithful local upscale of finished pictures, after tests showed other upscalers invented detail
 
 
 # Assistants and code
@@ -201,7 +201,7 @@
   kind: assistant
   url: https://ai.meta.com/muse/
   what: Meta's personal AI assistant that gets to know your goals and takes on tasks, on mobile, in WhatsApp and in a Mac app that can work with your files, calendar, messages and photos once you allow it.
-  use_for: short AI DJ-set music videos made by asking for them in its chat
+  use_for: short music videos made by asking for them in its chat
 
 - id: ai-studio
   name: Google AI Studio
@@ -237,7 +237,7 @@
   kind: assistant
   url: https://grok.com/
   what: AI assistant with live access to X posts and the web, plus image and video generation with Imagine.
-  use_for: an independent review voice alongside Claude, Gemini and Codex when planning the Kuća Adria changes
+  use_for: an independent review voice alongside Claude, Gemini and Codex when planning a change
 
 - id: notebooklm
   name: NotebookLM

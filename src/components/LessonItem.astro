@@ -8,6 +8,7 @@ import Save from './Save.astro';
 import { lessonId } from '../lib/format';
 import ToolChips from './ToolChips.astro';
 import Original from './Original.astro';
+import Approval from './Approval.astro';
 
 interface Props { lesson: Lesson; showProject?: boolean; showKind?: boolean; level?: 'h3' | 'h4' | 'p'; compact?: boolean }
 // compact (the home page): no tool chips and no source line, so four fit beside the picture
@@ -27,5 +28,6 @@ const H = level;
     {showProject && <> <span aria-hidden="true">·</span> <a href={`/projects/${project.slug}/#lessons`}>{project.title}</a></>}
   </p>
   {!compact && <ToolChips ids={l.tools} />}
+  {!compact && l.approval === 'needed' && project.approval === 'none' && <Approval compact />}
   {!compact && <Original path={l.ref} label="Source" />}
 </li>

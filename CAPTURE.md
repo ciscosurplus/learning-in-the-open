@@ -46,7 +46,8 @@ npm run build     # validates every file and reference, then builds the site
 
 - Originals stay on the Mac. Only the compressed web versions are committed. The repo stays under 300 MB and no file goes over 8 MB.
 - Never the children's names from the elf film, and never a real child's face.
-- Client work (Kuća Adria and its Living Version) and anything showing a real person's likeness carries `approval: needed`. The private site shows it with a mark; a public build (`npm run build:public`) leaves it out.
+- Anything showing a real person's likeness carries `approval: needed`. The private site shows it with a mark; a public build (`npm run build:public`) leaves it out.
+- Client work (Kuća Adria and its Living Version) is `approval: partial`: new items stay private unless the same picture or film is already public, when they can be marked `cleared`. See Approval in `docs/content-model.md`.
 - Nothing from NTT DATA, Pacelayer or Wispnet business material, research-studio, or any client-confidential repo.
 - No keys, tokens or passwords, ever. The site's login lives only in Coolify.
 - British English, no em dashes, no emojis.

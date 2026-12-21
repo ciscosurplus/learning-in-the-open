@@ -10,8 +10,11 @@
   caption: The original 556.4 m² house (bible d08), with the principal bedroom projecting 4.8 m beyond the plinth and a family room hollowed into the lower floor.
   width: 1600
   height: 900
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/img/b024556fc54e7a90-2400.webp"
+  public:
+    title: "From the air, high over the pool and the terraces"
+    caption: "The house from the air on its dry hillside: the plinth with its pool and terraces and the pavilion under its white roof plane. AI-assisted concept visualisation."
 
 - id: kalv-air-sw-d09
   title: The Living Version from the air
@@ -26,8 +29,11 @@
   width: 1600
   height: 900
   featured: true
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/img/view-24-3344.webp"
+  public:
+    title: "The house and the water"
+    caption: "From above, the roof, glass pavilion and pool step down the hillside. AI-assisted concept visualisation."
 
 - id: kalv-clay-air-sw-d08
   title: Clay model of the original house
@@ -41,7 +47,7 @@
   width: 1600
   height: 900
   approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval_reason: "Client work, and not on either Adria site: the clay model of the first design from this view."
 
 - id: kalv-clay-air-sw-d09
   title: Clay model of the Living Version
@@ -54,8 +60,11 @@
   caption: The d09 model from the identical camera, shown to Gray at Gate A before any picture of the smaller house was made.
   width: 1600
   height: 900
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/media/film-03-main.mp4#t=25.3"
+  public:
+    title: "The roof and plinth from above"
+    caption: "A grey clay model. From The Making of Kuća Adria."
 
 - id: kalv-pool-house-d08
   title: The original house from the pool
@@ -69,8 +78,11 @@
   caption: In the original, a glazed family room with sofas filled the left of the lower floor.
   width: 1600
   height: 900
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/img/b2c85a78f4aa32b8-2400.webp"
+  public:
+    title: "The house from the pool terrace"
+    caption: "The house from the pool terrace: the pale plinth, the long glass pavilion above it and the thin white edge of the roof. AI-assisted concept visualisation."
 
 - id: kalv-pool-house-d09
   title: The Living Version from the pool
@@ -85,8 +97,11 @@
   width: 1600
   height: 900
   featured: true
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/img/view-22-1440.webp"
+  public:
+    title: "The pool frontage"
+    caption: "The pavilion sits above the sheltered loggia and the pool. AI-assisted concept visualisation."
 
 - id: kalv-bedroom-view-d08
   title: The original principal bedroom
@@ -100,8 +115,11 @@
   caption: The original bedroom sat in the cantilever, glazed on two sides beyond the plinth.
   width: 1600
   height: 900
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/img/859a240987b21aa1-2400.webp"
+  public:
+    title: "The principal bedroom, looking to the glass and the sea"
+    caption: "The principal bedroom looking towards the glass and the sea. AI-assisted concept visualisation."
 
 - id: kalv-bedroom-view-d09
   title: The Living Version principal bedroom
@@ -115,8 +133,11 @@
   caption: The bedroom now stands wholly over the plinth, with a private deck in front of it facing the sea.
   width: 1600
   height: 900
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/img/view-28-3344.webp"
+  public:
+    title: "Bedroom to sea"
+    caption: "The private deck and the sea lie beyond the foot of the bed. AI-assisted concept visualisation."
 
 - id: kalv-wellness-d08
   title: The original wellness room
@@ -130,8 +151,11 @@
   caption: The original wellness room held a wooden rower and a low upholstered bench, with a shower room of its own next door.
   width: 1600
   height: 900
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/img/7d68a43b01ecf2e6-2400.webp"
+  public:
+    title: "Wellness and gym in one room"
+    caption: "The wellness and gym room: a rowing machine, a daybed and an exercise mat on a stone floor. AI-assisted concept visualisation."
 
 - id: kalv-wellness-d09
   title: The wellness studio with its sauna
@@ -146,8 +170,11 @@
   width: 1600
   height: 900
   featured: true
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/img/view-13-3344.webp"
+  public:
+    title: "The studio"
+    caption: "A rowing machine faces the glazed sauna at the far end of the studio. AI-assisted concept visualisation."
 
 - id: kalv-konoba-d08
   title: The original konoba as a wine cellar
@@ -161,8 +188,11 @@
   caption: In the original, the konoba was a wine cellar lined with oak racks around a small table.
   width: 1600
   height: 900
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria.ngnc.net/img/cb543a32626aae09-2400.webp"
+  public:
+    title: "The konoba, a cool store for wine, oil and food"
+    caption: "The konoba: oak racks of wine bottles around a small stone tasting table with two glasses and a candle. AI-assisted concept visualisation."
 
 - id: kalv-konoba-d09
   title: The konoba as an olive-oil store
@@ -176,8 +206,11 @@
   caption: The Living Version konoba is a small room off the lower hall for olive oil, with a stone counter and closed oak storage under the stair.
   width: 1600
   height: 900
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/img/view-17-3344.webp"
+  public:
+    title: "The konoba"
+    caption: "A row of oil jars on a stone counter beside stepped cupboards. AI-assisted concept visualisation."
 
 - id: kalv-walk-textured-still
   title: The first walking film, dining at the glass
@@ -191,7 +224,7 @@
   width: 1600
   height: 900
   approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval_reason: "Client work, and not on either Adria site: a frame of the first walking film, which was replaced."
 
 - id: kalv-walk-white-model-still
   title: The white-model walking film, the same frame
@@ -205,8 +238,11 @@
   caption: The same frame of the re-rendered walk, every built surface one matte off-white, so it reads as a model study rather than a photograph.
   width: 1600
   height: 900
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/media/film-01-main.mp4#t=30"
+  public:
+    title: "Walking through Kuća Adria: film still"
+    caption: "The measured model, shown as a plain white study."
 
 - id: kalv-outdoor-shower
   title: The new outdoor shower
@@ -221,8 +257,11 @@
   width: 1600
   height: 900
   featured: true
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/img/view-36-3344.webp"
+  public:
+    title: "Beside the pool"
+    caption: "The outdoor shower stands beside its stone screen on the laundry wall. AI-assisted concept visualisation."
 
 - id: kalv-outdoor-shower-line
   title: The outdoor shower as a line drawing
@@ -235,8 +274,10 @@
   caption: The line layer for the same view, from the d09 model's line pass, as shown on the site's Drawing, Model, Picture switch.
   width: 1600
   height: 900
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/img/view-36-drawing-1672.webp"
+  public:
+    title: "Beside the pool: line drawing"
 
 - id: kalv-study
   title: The 2.4 m study
@@ -250,8 +291,11 @@
   caption: The tightest room in the smaller house, about 2.25 m clear, holds one 1.40 m desk facing the sea.
   width: 1600
   height: 900
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/img/view-06-3344.webp"
+  public:
+    title: "The study"
+    caption: "Oak shelves run alongside a desk facing the sea. AI-assisted concept visualisation."
 
 - id: kalv-terrace
   title: The principal terrace
@@ -265,8 +309,11 @@
   caption: The one view that needed a second tool, a Nano Banana 3 edit of the distant ground; the far coastline is illustrative, not surveyed.
   width: 1344
   height: 756
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/img/view-21-2688.webp"
+  public:
+    title: "Along the glass"
+    caption: "The terrace runs beside the glass wall beneath the overhang. AI-assisted concept visualisation."
 
 - id: kalv-plan-pavilion
   title: Measured plan of the pavilion level
@@ -279,8 +326,11 @@
   caption: The public d09 sheet, drawn by script from the bible with oak and limestone fills, a 25.8 m pavilion and 446.9 m² over both levels and the garage.
   width: 1600
   height: 1132
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/img/sheet-pavilion-3200.webp"
+  public:
+    title: "Pavilion level"
+    caption: "All measurements are provisional."
 
 - id: kalv-tour-lower-floor
   title: Narrated tour, the lower floor
@@ -295,8 +345,11 @@
   width: 1280
   height: 720
   duration: 23.0
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/media/film-02-main.mp4#t=65.5,88.5"
+  public:
+    title: "The narrated tour"
+    caption: "Follow the plans into the rooms with an English narration. An excerpt. AI-assisted concept visualisation."
 
 - id: kalv-walk-white-model
   title: Walking film as a white model
@@ -312,8 +365,11 @@
   height: 720
   duration: 20.0
   featured: true
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/media/film-01-main.mp4#t=0,20"
+  public:
+    title: "Walking through Kuća Adria"
+    caption: "Connected walks through the measured model, shown as a plain white study. An excerpt."
 
 - id: kalv-making-of
   title: The Making of Kuća Adria, clay to picture
@@ -327,8 +383,11 @@
   width: 1280
   height: 720
   duration: 22.0
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/media/film-03-main.mp4#t=24,46"
+  public:
+    title: "The Making of Kuća Adria"
+    caption: "Four studies of linework, clay and the finished image. An excerpt. AI-assisted concept visualisation."
 
 - id: kalv-journey-home
   title: The Journey Home, opening
@@ -344,8 +403,11 @@
   height: 720
   duration: 20.0
   featured: true
-  approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval: cleared
+  public_url: "https://adria-living.ngnc.net/media/film-05-main.mp4#t=0,20"
+  public:
+    title: "The Journey Home: score only"
+    caption: "Piano, strings and coastal sounds, without narration. An excerpt. AI-assisted concept visualisation."
 
 - id: kalv-motion-pool-dusk
   title: The pool front at dusk, moving
@@ -361,4 +423,4 @@
   height: 720
   duration: 10.0
   approval: needed
-  approval_reason: "Client work: Gray must approve before any public release."
+  approval_reason: "Client work. The public loop is a re-edited version of this footage, not this clip."

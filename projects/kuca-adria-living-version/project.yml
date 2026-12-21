@@ -12,5 +12,8 @@ source:
 repo: ciscosurplus/kuca-adria-living-version
 tools: [claude-code, codex, antigravity, grok, chatgpt, nano-banana, blender, higgsfield, elevenlabs, ffmpeg, coolify]
 cover: kalv-air-sw-d09
-approval: needed
-approval_reason: "Client work: Gray must approve before any public release."
+approval: partial
+approval_reason: "Client work: Gray has cleared only what is already public on the Adria sites. Everything unmarked stays private."
+public:
+  title: "Kuća Adria: A house above the Adriatic"
+  summary: "A glass pavilion held above a stone plinth, framing the islands of the Adriatic. AI-assisted concept visualisation."

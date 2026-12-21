@@ -17,5 +17,8 @@ source:
 repo: ciscosurplus/kuca-adria
 tools: [claude-code, codex, gemini, antigravity, grok, blender, google-flow, nano-banana, higgsfield, elevenlabs, hyperframes, ffmpeg, swinir, coolify]
 cover: ka-living-hero
-approval: needed
-approval_reason: "Client work: Gray must approve before any public release."
+approval: partial
+approval_reason: "Client work: Gray has cleared only what is already public on the Adria sites. Everything unmarked stays private."
+public:
+  title: Kuća Adria
+  summary: "A concept house on a hillside in Croatia above the Adriatic: a glass pavilion on a pale stone plinth. AI-assisted concept visualisation, not a built design."

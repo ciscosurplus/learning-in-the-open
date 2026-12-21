@@ -4,13 +4,14 @@
   date order with tools, model, prompt and pictures; its comparisons as sliders; its lessons by kind;
   its prompts and costs; then every picture and film it holds.
 */
-import { exercises } from '../../lib/home';
+import { exerciseFor } from '../../lib/home';
 import { films } from '../../lib/films';
 import Save from '../../components/Save.astro';
 import Base from '../../layouts/Base.astro';
 import ToolChips from '../../components/ToolChips.astro';
 import Approval from '../../components/Approval.astro';
 import Original from '../../components/Original.astro';
+import PublicAt from '../../components/PublicAt.astro';
 import Thumb from '../../components/Thumb.astro';
 import StepItem from '../../components/StepItem.astro';
 import LessonItem from '../../components/LessonItem.astro';
@@ -39,7 +40,7 @@ const editions = p.slug === 'chippy-and-tinker' ? films(site) : [];
 const warehouse = p.media.find(m => m.id === 'muse-warehouse-rave');
 const ibiza = p.media.find(m => m.id === 'muse-ibiza-sunset');
 const sets = warehouse && ibiza ? [warehouse, ibiza] : [];
-const exercise = exercises[p.slug];
+const exercise = exerciseFor(p, site.isPublic);
 const example = p.comparisons.find(c => c.id === exercise?.comparison);
 const practice = exercise && (!exercise.comparison || example) ? exercise : null;
 const prompt = p.prompts.find(pr => pr.id === exercise?.prompt);
@@ -65,6 +66,7 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
           <div class="back-row">
             <a class="project-back" href="/#projects">← Project library</a>
             {p.approval === 'needed' && <span>Private</span>}
+            {p.approval === 'partial' && !site.isPublic && <span>Partly cleared</span>}
           </div>
           <h1 id="project-h">{p.title}</h1>
           <p class="hero__lead">{p.summary}</p>
@@ -73,15 +75,16 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
             <Save href={url} title={p.title} label />
           </div>
           <details class="project-details">
-            <summary>{count(p.steps.length,'step')} · {count(p.lessons.length,'lesson')} · Project details</summary>
+            <summary>{p.steps.length > 0 && `${count(p.steps.length,'step')} · `}{p.lessons.length > 0 && `${count(p.lessons.length,'lesson')} · `}Project details</summary>
             <dl class="facts">
               <div><dt>{KIND_LABEL[p.kind]}</dt><dd>{STATUS_LABEL[p.status]}</dd></div>
-              <div><dt>Dates</dt><dd>{span(p.started,p.updated)}</dd></div>
+              {p.started && <div><dt>Dates</dt><dd>{span(p.started,p.updated)}</dd></div>}
               {p.repo && !site.isPublic && <div><dt>Repository</dt><dd>{p.repo}</dd></div>}
               {p.tools.length > 0 && <div class="full"><dt>Tools</dt><dd><ToolChips ids={p.tools} link /></dd></div>}
             </dl>
             {p.source.map(s => <Original path={s} label="Files on the Mac" />)}
             {p.approval === 'needed' && <Approval reason={p.approvalReason} />}
+            {p.approval === 'partial' && !site.isPublic && <Approval partial reason={p.approvalReason} />}
           </details>
           {p.liveUrl && <a class="plain-link" href={p.liveUrl} rel="noopener">Open {host(p.liveUrl)}{p.slug === 'tools-homepage' ? ' (login required)' : ''} ↗</a>}
         </div>
@@ -273,7 +276,7 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
       <div class="wrap">
         <div class="section-head">
           <h2 id="gallery-h">Every picture and film</h2>
-          <p>{count(p.media.length, 'item')}, oldest first. Open a picture full size or play a film here.</p>
+          <p>{count(p.media.length, 'item')}{p.media.some(m => m.date) && ', oldest first'}. Open a picture full size or play a film here.</p>
         </div>
         <ul class="gallery">
           {[...p.media].sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0)).map(m => (
@@ -284,7 +287,8 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
               <div class="gallery__meta">
                 <p class="gallery__title">{m.title}</p>
                 {m.caption && <p>{m.caption}</p>}
-                <p class="muted"><time datetime={m.date}>{day(m.date)}</time>{m.model && ` · ${m.model}`}{m.duration ? ` · ${duration(m.duration)}` : ''}</p>
+                {(m.date || m.duration) && <p class="muted">{m.date && <time datetime={m.date}>{day(m.date)}</time>}{m.model && ` · ${m.model}`}{m.duration ? `${m.date ? ' · ' : ''}${duration(m.duration)}` : ''}</p>}
+                <PublicAt url={m.publicUrl} />
                 {m.approval === 'needed' && p.approval !== 'needed' && <Approval reason={m.approvalReason} compact />}
                 <Original path={m.original} />
               </div>

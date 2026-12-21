@@ -8,6 +8,7 @@ import ToolChips from './ToolChips.astro';
 import Thumb from './Thumb.astro';
 import Original from './Original.astro';
 import Elided from './Elided.astro';
+import Approval from './Approval.astro';
 
 interface Props { step: Step; compact?: boolean; level?: 'h3' | 'h4' | 'p' }
 const { step: s, compact = false, level = 'h3' } = Astro.props;
@@ -39,6 +40,7 @@ const shown = compact ? media.slice(0, 1) : media;
         <pre><Elided text={s.prompt} /></pre>
       </details>
     )}
+    {!compact && s.approval === 'needed' && project.approval === 'none' && <Approval compact />}
     {!compact && <Original path={s.ref} label="Source" />}
   </div>
   {shown.length > 0 && (

@@ -79,6 +79,16 @@ export const exercises: Record<string, Exercise> = {
   },
 };
 
+/** A project's exercise. Its words are written for the private site, so the public build prints none for
+    a partly cleared project, nor one that rests on a comparison it leaves out. */
+export function exerciseFor(p: Project, isPublic: boolean): Exercise | undefined {
+  const exercise = exercises[p.slug];
+  if (!isPublic || !exercise) return exercise;
+  if (p.approval === 'partial') return undefined;
+  if (exercise.comparison && !p.comparisons.some(c => c.id === exercise.comparison)) return undefined;
+  return exercise;
+}
+
 export function topic(p: Project) {
   return exercises[p.slug]?.topic ?? 'Other';
 }
