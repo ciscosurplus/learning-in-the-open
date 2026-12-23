@@ -1,0 +1,32 @@
+# December 2026 field notes
+- date: 2026-12-19
+  title: Separated the active player from the signed-in account
+  tools: []
+  detail: One person can run the app for either player. The selector determines whose plan appears and whose
+    results will change.
+  media:
+    - golf-drill-1
+    - golf-drill-2
+  ref: web/app.js
+
+- date: 2026-12-20
+  title: Kept rehearsal separate from a live coaching session
+  tools: []
+  detail: The local rehearsal has its own consent control. A live interaction needs an explicit choice. Each
+    practice window lasts at most 45 minutes.
+  prompt: golf-cue
+  media:
+    - golf-drill-rehearsal
+  ref: README.md
+
+- date: 2026-12-23
+  title: Checked the two views with synthetic profiles
+  tools:
+    - playwright
+  detail: We ran a disposable copy locally with test players and no provider keys. We switched players, compared
+    the drills and inspected the rehearsal screen before consent.
+  media:
+    - golf-drill-1
+    - golf-drill-2
+    - golf-drill-rehearsal
+  ref: tests/fixture.js

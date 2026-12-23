@@ -173,3 +173,21 @@
   body: A balance tells you what is available on the day you check. An allowance tells you what comes back at the next reset. Label the first with a date and the second with its reset rule so you do not budget the same credits twice.
   tools: [ai-studio]
   ref: photo-video-tool-playbook.md
+
+# December 2026 field notes
+- date: 2026-12-23
+  kind: failed
+  title: A definition can sound like a planning job
+  body: “What does multi-step mean in n8n?” triggered the complex route because of a single keyword. Test the
+    difference between asking what a term means and asking the tool to do the work.
+  tools: []
+  ref: server/choices.mjs
+
+- date: 2026-12-23
+  kind: next
+  title: Report the awkward cases separately
+  body: The hard examples were written to trip the old word list. Pooling them with ordinary questions hides how
+    often it helps in normal use. Keep the test set out of the tuning loop.
+  tools:
+    - gemini
+  ref: scripts/compare-routing.mjs

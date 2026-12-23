@@ -1,0 +1,12 @@
+# December 2026 field notes
+- id: golf-active-player
+  title: Does the drill follow the player?
+  kind: other
+  before: golf-drill-1
+  after: golf-drill-2
+  before_label: Test profile one
+  after_label: Test profile two
+  note: Slide across the top card, then the first line of the week. The Start gate drill changes to Brush the
+    line. All names and values in this demonstration come from synthetic test data.
+  approval: needed
+  approval_reason: Private app demonstration with synthetic data.

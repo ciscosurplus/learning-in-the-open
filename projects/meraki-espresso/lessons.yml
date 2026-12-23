@@ -32,3 +32,21 @@
   body: Move the comparison line over the bean hopper on the left. Its rim shifts a little between pictures. For the next set, keep the original machine as a fixed layer and change just the cup, liquid or jug.
   tools: [codex]
   ref: www/assets/machine-brewing.jpg
+
+- date: 2026-12-23
+  kind: next
+  title: Show what the display last reported
+  body: One session suggested a 35-minute timer, but the second ran for at least 56 minutes. Show when the
+    machine was last seen and test whether touching a control restarts the clock before predicting a shutdown.
+  tools: []
+  ref: docs/protocol.md
+
+- date: 2026-12-23
+  kind: failed
+  title: Test the connection from where the app runs
+  body: The laptop could reach the machine while the hosted relay could not. Comparing the two paths showed that
+    the hosted request stopped at the first hop. An overlapping address range was a possible cause, still
+    unconfirmed.
+  tools:
+    - coolify
+  ref: docs/plan.md

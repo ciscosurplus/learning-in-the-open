@@ -265,3 +265,152 @@
   prompt: vineyard-reveal
   media: [mdl-film-above-the-vines]
   ref: 09_Website/_deploy/README.txt
+
+# December 2026 field notes
+- date: 2026-12-19
+  title: Tried to hold the same camera through a set of renders
+  tools:
+    - google-flow
+  detail: We asked Flow for a series of views from the model. Two attractive pictures failed a simple check. The
+    fireplace interrupted the glass and the island ran in the wrong direction.
+  prompt: flow-kitchen-first
+  media:
+    - mdl-flow-living-first
+    - mdl-flow-kitchen-first
+  ref: 15_Flow_Plan/MDL_FLOW_Asset_Plan_v05.html
+
+- date: 2026-12-19
+  title: Lowered a roof in the uphill view
+  tools:
+    - google-flow
+  detail: We made a pair of images from the neighbour’s viewpoint to isolate the strip of shore above the roof.
+  prompt: flow-ridge-after
+  media:
+    - mdl-flow-ridge-before
+    - mdl-flow-ridge-after
+  ref: 15_Flow_Plan/MDL_FLOW_Asset_Plan_v05.html
+
+- date: 2026-12-20
+  title: Set both ends of a day-to-dusk transition
+  tools:
+    - google-flow
+  detail: We started with dusk, edited it back to daylight and supplied the two pictures as endpoints. The first
+    ten-second attempt was retired. The second went to 4K.
+  prompt: flow-brief-v2-01
+  media:
+    - mdl-flow-day
+    - mdl-flow-dusk
+    - mdl-flow-day-film
+  ref: 15_Flow_Plan/MDL_FLOW_Asset_Plan_v07.html
+
+- date: 2026-12-20
+  title: Checked the room against the model and rewrote the brief
+  tools:
+    - google-flow
+  detail: We checked all 64 files from the first five batches. Ten failed the design or continuity review. For
+    the kitchen retry we described the long edge of the island relative to the glass.
+  prompt: flow-kitchen-fix
+  media:
+    - mdl-flow-kitchen-first
+    - mdl-flow-kitchen-fix
+    - mdl-flow-living-fix
+  ref: 15_Flow_Plan/MDL_FLOW_Asset_Plan_v10.html
+
+- date: 2026-12-20
+  title: Removed the finishes from glass installation day
+  tools:
+    - google-flow
+  detail: The first pane was arriving at a house that already looked finished. The second brief specified the
+    bare concrete, empty pool and unoccupied rooms.
+  prompt: flow-crane-fix
+  media:
+    - mdl-flow-crane-first
+    - mdl-flow-crane-fix
+  ref: 15_Flow_Plan/MDL_FLOW_Asset_Plan_v10.html
+
+- date: 2026-12-20
+  title: Built separate starting frames for the seasons
+  tools:
+    - google-flow
+  detail: The first seasonal clips carried summer foliage through the change of light. We made spring, autumn
+    and winter pictures before asking for motion.
+  prompt: flow-winter
+  media:
+    - mdl-flow-spring
+    - mdl-flow-autumn
+    - mdl-flow-winter
+  ref: 15_Flow_Plan/MDL_FLOW_Asset_Plan_v11.html
+
+- date: 2026-12-20
+  title: Tried three textiles and three stone finishes
+  tools:
+    - google-flow
+  detail: For each set we varied one material at the same window. The differences were easier to read in the
+    folds of the throw and the edge of a reflected window than in a description.
+  prompt: flow-sofa-rust
+  media:
+    - mdl-flow-sofa-linen
+    - mdl-flow-sofa-rust
+    - mdl-flow-sofa-slate
+    - mdl-flow-polished
+    - mdl-flow-honed
+    - mdl-flow-brushed
+  ref: 15_Flow_Plan/MDL_FLOW_Asset_Plan_v12.html
+
+- date: 2026-12-21
+  title: Joined the construction stages
+  tools:
+    - google-flow
+  detail: We made separate frames for excavation, concrete, roof and glazing. The roof-to-glass clip gives the
+    model a much smaller change to make than the entire build.
+  prompt: flow-brief-v2-07
+  media:
+    - mdl-flow-excavation
+    - mdl-flow-plinth
+    - mdl-flow-roof
+    - mdl-flow-glass
+    - mdl-flow-roof-film
+    - mdl-flow-slope-film
+  ref: 15_Flow_Plan/MDL_FLOW_Asset_Plan_v14.html
+
+- date: 2026-12-21
+  title: Checked short movements before spending on enlargement
+  tools:
+    - google-flow
+  detail: We kept a cellar move, an opening door and a threshold study. A separate entrance test showed a faint
+    reflection of a person, so the first attempt stopped at 720p.
+  media:
+    - mdl-flow-cellar
+    - mdl-flow-pivot
+    - mdl-flow-macro
+  ref: 15_Flow_Plan/MDL_FLOW_Asset_Plan_v19.html
+
+- date: 2026-12-23
+  title: Reconciled the first 16 Google Flow batches
+  tools:
+    - google-flow
+  detail: The version 19 handover contains 61 stills and 79 films. It records 6,572 credits spent from 10,028,
+    leaving 3,456 at that checkpoint. This is a production inventory, not a count of shots approved for the
+    series.
+  media:
+    - mdl-flow-macro
+    - mdl-flow-day-film
+  ref: 15_Flow_Plan/MDL_FLOW_Asset_Plan_v19.html
+
+- date: 2026-12-23
+  title: Compared the next entrance and landscape tests
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  detail: The next batch includes an entrance retry, a rooflight and three ways to establish the lake. We kept
+    these working shots separate from the 140 files in the version 19 handover.
+  media:
+    - mdl-flow-entrance-study
+    - mdl-flow-rooflight-study
+    - mdl-flow-mist-study
+    - mdl-flow-ridge-study
+    - mdl-flow-rain-study
+  prompt: flow-brief-v4-04
+  ref: 15_Flow_Plan/out/videos/v4/
+  approval: needed
+  approval_reason: Working study from the next batch, outside the version 19 inventory.

@@ -204,3 +204,151 @@
   prompt: mv-elise-anchor
   media: [mv-elise-anchor, mv-ep08-reel-elise]
   ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep08/final/MDL_CR_Ep08_production_notes_v01.md
+
+# December 2026 field notes
+- date: 2026-12-18
+  title: Episode 10, retimed the opening offer
+  tools:
+    - elevenlabs
+    - heygen
+    - ffmpeg
+  detail: The revised Reel runs for 36.60 seconds. The median pitch moved only 1.1 Hz between cuts. The pauses
+    around the picnic line account for much of the difference we hear.
+  media:
+    - mv-ep10-offer
+    - mv-ep10-cover
+  ref: 10_Creator/episodes/ep10/build/README.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-18
+  title: Episode 11, gave the seller an objection
+  tools:
+    - elevenlabs
+    - heygen
+    - ffmpeg
+  detail: The fourth edit opens on the seller’s question. The longer recording supplied four stretches of speech
+    for the 42.32-second Reel, so the shorter performance still matched the longer one.
+  prompt: mv-ep11-portrait
+  media:
+    - mv-ep11-seller
+    - mv-ep11-cover
+  ref: 10_Creator/episodes/ep11/build/README.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-19
+  title: Episode 12, put the house first and repaired the soil tray
+  tools:
+    - higgsfield
+    - nano-banana
+    - ffmpeg
+  detail: The series switched to a 32-episode plan. The initial shot list gave the house 54% of the running
+    time. It reached 66% in the Reel. A later listen caught the last word cutting off, so v02 fades its final
+    0.09 seconds.
+  prompt: mv-ep12-seam
+  media:
+    - mv-ep12-first
+    - mv-ep12-fix
+    - mv-ep12-soil
+  ref: 10_Creator/episodes/ep12/build/README.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-20
+  title: Episode 13, turned three curtain tests into a vote
+  tools:
+    - higgsfield
+    - elevenlabs
+    - ffmpeg
+  detail: The three options share the same framing. The second edit gives viewers an opening to suggest a fourth
+    choice. Only the ending needed another voice take.
+  prompt: mv-ep13-wool
+  media:
+    - mv-ep13-a
+    - mv-ep13-b
+    - mv-ep13-c
+    - mv-ep13-ending
+  ref: 10_Creator/episodes/ep13/build/README.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-20
+  title: Episode 14, traced the morning mess back to three rooms
+  tools:
+    - higgsfield
+    - ffmpeg
+  detail: The edit follows boots, bowls and cereal before showing the clear island. Checking the far shore
+    revealed a town introduced by the enlarger. We rebuilt the view from the source.
+  prompt: mv-ep14-island
+  media:
+    - mv-ep14-rooms
+    - mv-ep14-first
+    - mv-ep14-fix
+  ref: 10_Creator/episodes/ep14/build/README.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-20
+  title: Episode 15, revealed the hidden floor with a cutaway
+  tools:
+    - ffmpeg
+    - higgsfield
+  detail: The road shows one storey. A section through the slope reveals two. The camera stays still while the
+    line travels so it does not chase its own caption.
+  prompt: mv-ep15-gym
+  media:
+    - mv-ep15-road
+    - mv-ep15-cut
+    - mv-ep15-section
+  ref: 10_Creator/episodes/ep15/build/README.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-21
+  title: Episode 16, measured the sun from the sofa
+  tools:
+    - threejs
+    - playwright
+    - ffmpeg
+  detail: The picture labelled winter noon had afternoon shadows. The team put a phone-shaped camera in the
+    walkthrough instead and moved the model sun between its December and June noon positions.
+  prompt: mv-ep16-glitter
+  media:
+    - mv-ep16-dec
+    - mv-ep16-jun
+    - mv-ep16-sun
+    - mv-ep16-d2
+    - mv-ep16-d4
+  ref: 10_Creator/episodes/ep16/build/README.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-21
+  title: Episode 17, drew the poles through the roof camera
+  tools:
+    - blender
+    - ffmpeg
+  detail: A generated diamond of poles could not describe a rectangular roof. The four corners were drawn
+    through the same camera as the finished aerial view. The transparent house could then settle over the
+    posts.
+  prompt: mv-ep17-dusk
+  media:
+    - mv-ep17-poles
+    - mv-ep17-ghost
+    - mv-ep17-house
+    - mv-ep17-reveal
+  ref: 10_Creator/episodes/ep17/build/README.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-21
+  title: Checked the release versions for Episodes 10 to 17
+  tools:
+    - instagram
+  detail: The release log records Instagram slots for 20 to 27 December at 18:15 UK. The selected cuts are v02
+    for 10, v04 for 11, v02 for 12 and 13, then v01 for 14 to 17. These are scheduling records.
+  media: []
+  ref: 10_Creator/MDL_CR_Posting_Log.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.

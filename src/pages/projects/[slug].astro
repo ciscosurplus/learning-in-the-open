@@ -37,9 +37,16 @@ const usedPrompts = p.prompts;
 const host = (url: string) => url.replace(/^https:\/\//, '').replace(/\/$/, '');
 
 const editions = p.slug === 'chippy-and-tinker' ? films(site) : [];
-const warehouse = p.media.find(m => m.id === 'muse-warehouse-rave');
-const ibiza = p.media.find(m => m.id === 'muse-ibiza-sunset');
-const sets = warehouse && ibiza ? [warehouse, ibiza] : [];
+const sets = p.slug === 'muse' ? p.media.filter(m => m.kind === 'video').sort((a,b) => b.date.localeCompare(a.date)) : [];
+const [leadSet, ...otherSets] = sets;
+// Each excerpt links back to the production step it illustrates. The public
+// build has already removed withheld steps and media at this point.
+const episodes = p.slug === 'mara-veyre' ? p.steps.flatMap(step => {
+  const clip = step.media.map(id => site.media.get(id)).find(m => m?.kind === 'video' && m.captions);
+  if (!clip) return [];
+  const [number, ...words] = clip.title.split(', ');
+  return [{ step, clip, number, title: words.join(', ') }];
+}) : [];
 const exercise = exerciseFor(p, site.isPublic);
 const example = p.comparisons.find(c => c.id === exercise?.comparison);
 const practice = exercise && (!exercise.comparison || example) ? exercise : null;
@@ -48,6 +55,7 @@ const url = `/projects/${p.slug}/`;
 
 const sections = [
   practice ? { id: 'practice', label: 'Try it' } : null,
+  episodes.length ? { id: 'episodes', label: 'Episode clips' } : null,
   best.length ? { id: 'best', label: 'Best frames' } : null,
   p.steps.length ? { id: 'steps', label: 'Steps' } : null,
   p.comparisons.length ? { id: 'compare', label: 'Comparisons' } : null,
@@ -88,15 +96,15 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
           </details>
           {p.liveUrl && <a class="plain-link" href={p.liveUrl} rel="noopener">Open {host(p.liveUrl)}{p.slug === 'tools-homepage' ? ' (login required)' : ''} ↗</a>}
         </div>
-        {ibiza && warehouse ? (
+        {leadSet ? (
           <div class="span-6 start-7 film-editions">
-            <a class="screen" data-play href={ibiza.file}>
-              <img src={ibiza.thumb} alt="" width={ibiza.width} height={ibiza.height} fetchpriority="high" />
+            <a class="screen" data-play href={leadSet.file}>
+              <img src={leadSet.thumb} alt="" width={leadSet.width} height={leadSet.height} fetchpriority="high" />
               <div class="screen-info"><span class="play" aria-hidden="true">▶</span>
-                <strong>{ibiza.title}</strong><time>0:20</time>
+                <strong>{leadSet.title}</strong><time>{duration(leadSet.duration)}</time>
               </div>
             </a>
-            <a class="plain-link" data-play href={warehouse.file}>▶ {warehouse.title} · 0:20</a>
+            <div class="set-links">{otherSets.map(m => <a class="plain-link" data-play href={m.file}>▶ {m.title} · {duration(m.duration)}</a>)}</div>
           </div>
         ) : editions.length ? (
           <div class="span-6 start-7 film-editions" id="films">
@@ -128,12 +136,13 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
       <div>
         <p class="kicker">Try it · {practice.topic}</p>
         <h2 id="practice-h">{practice.question}</h2>
-        <p>{sets.length ? 'Play both sets with sound. Pause each at ten seconds and check who is still in view.' : example ? 'Move the slider to inspect both versions. Make your guess, then check what we found.' : 'Study the frame and make your guess, then check what we found.'}</p>
+        <p>{sets.length ? 'Play the three sets. Pause the two beach scenes at 18.5 seconds and look at the space between the crowd and the decks.' : example ? 'Move the slider to inspect both versions. Make your guess, then check what we found.' : 'Study the frame and make your guess, then check what we found.'}</p>
         <details class="answer">
           <summary>Reveal the lesson</summary>
           <p>{practice.answer}</p>
           <h3>Try it on your own work</h3>
           <p>{practice.tryIt}</p>
+          {sets.length > 0 && <a class="plain-link" href="#muse-crowd-scale">Compare the beach sets ↓</a>}
           <a class="plain-link" href="#steps">Follow the steps ↓</a>
           {p.slug === 'tools-homepage' && <a class="plain-link" href="/tools/?q=voiceover">Try the tool finder →</a>}
           {prompt && <a class="plain-link" href={`#prompt-${prompt.id}`}>See the prompt ↓</a>}
@@ -141,7 +150,7 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
       </div>
       {sets.length ? (
         <div class="set-pair">
-          {sets.map(m => (
+          {[...sets].reverse().map(m => (
             <a data-play href={m.file} aria-label={`Play ${m.title}, ${duration(m.duration)}`}>
               <span class="set-poster">
                 <img src={m.thumb} width={m.width} height={m.height} alt="" loading="lazy" />
@@ -155,6 +164,27 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
       ) : example ? <Compare comparison={example} practice /> : cover && <Thumb media={cover}/>}
     </div>
   </section>}
+
+  {episodes.length > 0 && (
+    <section class="section" id="episodes" aria-labelledby="episodes-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="episodes-h">Inside the edit</h2>
+          <p>Play a captioned excerpt, then jump to the step that explains how the shot was made.</p>
+          <Approval compact />
+        </div>
+        <ol class="episode-clips">
+          {episodes.map(({clip, step, number, title}) => (
+            <li>
+              <Thumb media={clip} />
+              <p class="kicker">{number} · {duration(clip.duration)}</p>
+              <a href={`#step-${step.index}`}>{title || clip.title} ↓</a>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )}
 
   {best.length > 0 && (
     <section class="section" id="best" aria-labelledby="best-h">
@@ -222,9 +252,10 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
       <div class="wrap">
         <div class="section-head">
           <h2 id="prompts-h">{usedPrompts.length ? (p.costs.length ? 'Prompts and recorded costs' : 'Prompts') : 'Recorded costs'}</h2>
-          <p>{usedPrompts.length ? `${count(usedPrompts.length, 'prompt')} as we wrote them, with the tool and model each went to.` : 'Every charge we recorded, with what it paid for.'}</p>
+          <p>{usedPrompts.length ? `${count(usedPrompts.length, 'prompt')} from the project. Square brackets mark omissions.` : 'Every charge we recorded, with what it paid for.'}</p>
         </div>
-        {usedPrompts.length > 0 && (
+        {usedPrompts.length > 0 && <>
+          <a class="plain-link" href={`/prompts/?project=${p.slug}`}>Search these prompts →</a>
           <ul class="prompts">
             {usedPrompts.map(pr => (
               <li class="promptcard" id={`prompt-${pr.id}`}>
@@ -237,6 +268,9 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
                 <button type="button" data-copy hidden>Copy prompt</button>
                 <pre class="promptcard__text"><Elided text={pr.prompt} /></pre>
                 {pr.notes && <p class="promptcard__notes">{pr.notes}</p>}
+                {p.comparisons.filter(c => pr.media.includes(c.after) || pr.media.includes(c.before)).map(c =>
+                  <a class="prompt-related" href={`#${c.id}`}>Compare · {c.title}</a>
+                )}
                 {pr.media.length > 0 && (
                   <div class="promptcard__media">
                     {pr.media.map(id => site.media.get(id)).filter(m => !!m).slice(0, 4).map(m => <Thumb media={m!} />)}
@@ -245,7 +279,7 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
               </li>
             ))}
           </ul>
-        )}
+        </>}
         {p.costs.length > 0 && (
           <div class="group-block">
             <h3 class="subhead">Recorded costs</h3>

@@ -154,3 +154,274 @@
   notes: >-
     Selected before her scene on the lane and kept as the continuity reference through Episode 10.
   media: [mv-elise-anchor]
+
+# December 2026 field notes
+- id: mv-ep11-portrait
+  title: Direct the seller negotiation
+  date: 2026-12-18
+  tools:
+    - heygen
+  model: Avatar 6 Turbo
+  prompt: >
+    Locked camera at the rented flat. Keep the exact face, hair, small hoops, cream knit and window light.
+    Tell one friend at eye level, wry smile at Fair question and the kitchen, matter-of-fact about signing,
+    thoughtful when considering the deposit. Very small natural blinks and subtle movement. Hands low. No
+    other person, text, background movement or soundtrack.
+  notes: The short Reel follows the longer performance by omission. Match phrases to the same take before
+    cutting the picture.
+  media:
+    - mv-ep11-seller
+  ref: 10_Creator/episodes/ep11/build/usage11_v04.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep12-cores
+  title: First attempt at the core box
+  date: 2026-12-19
+  tools:
+    - higgsfield
+    - nano-banana
+  model: Nano Banana Pro
+  prompt: >
+    Photorealistic documentary photograph, vertical. A plain unmarked wooden geotechnical core box lies on
+    damp winter grass on the same field as the reference photograph, seen from standing height looking down at
+    about 50 degrees, the box running from the bottom of the frame towards the top. It has four parallel
+    channels holding cylindrical soil cores about ten centimetres across. Along their length the cores change
+    clearly: firm ochre-grey clay nearest the camera, then a band of rounded gravel and pebbles in sand, then
+    one narrow dark glistening seam of saturated wet silty sand, visibly wetter than everything else, then
+    clay again. Soft overcast December light. In the top fifth of the frame, softly out of focus, the same
+    bare vine rows and grey lake as the reference. No people, no hands, no tools, no labels, no writing, no
+    numbers, no tags, no tape measure.
+  notes: The request describes the layers but leaves their distribution across the tray open. The result repeats
+    a wet seam.
+  media:
+    - mv-ep12-first
+  ref: 10_Creator/episodes/ep12/build/usage12.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep12-seam
+  title: Place the wet seam only once
+  date: 2026-12-19
+  tools:
+    - higgsfield
+    - nano-banana
+  model: Nano Banana Pro
+  prompt: >
+    Edit this exact photograph. Keep the wooden core box, its position and angle, the damp winter grass, the
+    bare vines, the grey lake, the camera, the framing and the soft overcast light exactly as they are. Change
+    only what the three soil cores are made of, so that they read as three consecutive runs of one borehole
+    and no longer look alike. Left core: firm ochre-grey clay along its whole length, with a few natural
+    cracks and breaks. Middle core: the same clay at the far end, changing to rounded gravel and pebbles in
+    sand for the half nearest the camera. Right core: gravel and pebbles at the far end, then one single
+    narrow dark glistening seam of saturated wet silty sand about a hand's width long near the middle, then
+    stiff grey clay to the near end. The dark wet seam appears only once in the whole box, in the right core.
+    No people, no hands, no tools, no labels, no writing, no numbers, no tags. Photorealistic documentary
+    photograph, natural muted colour.
+  notes: Keep the existing photograph. Assign the material separately to the left, middle and right channels.
+  media:
+    - mv-ep12-first
+    - mv-ep12-fix
+  ref: 10_Creator/episodes/ep12/build/usage12.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep12-push
+  title: Move towards the corrected cores
+  date: 2026-12-19
+  tools:
+    - higgsfield
+  model: Seedance 2.5
+  prompt: >
+    Locked-off camera with a very slow, slight push in towards the single dark wet seam in the right-hand
+    core. Soft overcast light; a small natural highlight glistens on the wet seam; a few grass blades stir in
+    a light breeze. Keep the wooden box, dividers, clay, gravel stones and the wet seam solid and unchanged,
+    nothing crumbles or flows. No hands, no people, no tools, no text, no music.
+  notes: The corrected photograph starts the shot. The edit adds labels after generation.
+  media:
+    - mv-ep12-fix
+    - mv-ep12-soil
+  ref: 10_Creator/episodes/ep12/build/usage12.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep13-wool
+  title: Replace only the curtain
+  date: 2026-12-20
+  tools:
+    - higgsfield
+    - nano-banana
+  model: Nano Banana 2 (reported)
+  prompt: >
+    Edit this exact photograph and change nothing else. Keep the camera, the framing, the overcast daylight,
+    the white ceiling, the glass, the slim window frame, the glass balustrade, the limestone floor, the
+    terrace, the lake and the far shore identical. Replace only the curtain: the same full-height curtain in
+    the same position and the same width, now a heavy charcoal grey wool in a fine herringbone weave, fully
+    lined and completely opaque, hanging in deep even pleats from the same recessed ceiling track down to the
+    floor. No light passes through the cloth and nothing behind it can be seen through it. Soft daylight falls
+    on the front of the pleats from the room side. No rail, no pole, no tie-backs, no people, no text.
+  notes: The third option needed to hide the view completely. The job was requested as Pro and its status
+    reported Nano Banana 2.
+  media:
+    - mv-ep13-a
+    - mv-ep13-c
+  ref: 10_Creator/episodes/ep13/build/usage13.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep13-motion
+  title: Make heavy wool move differently from linen
+  date: 2026-12-20
+  tools:
+    - higgsfield
+  model: Seedance 2.5 Draft
+  prompt: >
+    Locked-off camera, no camera movement at all. The heavy lined charcoal wool curtain hangs completely still
+    under its own weight from the very first frame. No billowing, no swinging, no wind. Only the lowest hem
+    settles by a centimetre, slowly, once. Every pleat keeps its exact shape and position and the cloth stays
+    fully opaque: nothing shows through it. Soft overcast daylight stays constant. The glass, the ceiling, the
+    stone floor, the lake and the view outside stay perfectly still and unchanged. No hands, no people, no
+    text, no music.
+  notes: The motion brief describes how much of the cloth can move. The full-size still supplies detail for the
+    final edit.
+  media:
+    - mv-ep13-c
+  ref: 10_Creator/episodes/ep13/build/usage13.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep14-island
+  title: Episode 14, give the kitchen one small movement
+  date: 2026-12-20
+  tools:
+    - higgsfield
+  model: Seedance 2.5 Draft
+  prompt: >
+    Locked-off camera, no camera movement at all. Midday in a calm kitchen above a lake. The leaves of the
+    small rosemary plant on the stone island stir gently in a light draught and settle. The lake far below
+    shimmers faintly. The stone island, the oak fronts, the bowl of lemons, the small bowl, the steel column,
+    the glazing, the ceiling and the floor stay perfectly rigid and unchanged in size and position. No people.
+    No hands. No text. No music.
+  notes: The rosemary and the lake provide movement. Check the window edges against the still.
+  media:
+    - mv-ep14-fix
+  ref: 10_Creator/episodes/ep14/review/MDL_CR_Ep14_drafts_brief_Astra_v02.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep15-gym
+  title: Episode 15, keep the gym still while the pool moves
+  date: 2026-12-20
+  tools:
+    - higgsfield
+  model: Seedance 2.5 Draft
+  prompt: >
+    Locked-off camera, no camera movement at all. A bright morning in a small home gym with wooden wall bars,
+    a rack of dumbbells and an exercise mat on a stone floor, beside a glass door to a terrace. Soft leaf
+    shadows shift a little on the wall and the olive tree outside stirs gently. The wall bars, the dumbbell
+    rack, the mat, the glass door, the loungers outside and the floor stay perfectly rigid and unchanged in
+    size and position. No people. No text. No music.
+  notes: The second round specified the gym equipment. Compare the moving water with the straight wall bars.
+  media: []
+  ref: 10_Creator/episodes/ep15/review/MDL_CR_Ep15_drafts_brief_Astra_v02.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep16-floor
+  title: Episode 16, the sunlight request that brightened the whole room
+  date: 2026-12-21
+  tools:
+    - higgsfield
+  model: Seedance 2.5 Draft
+  prompt: >
+    Locked-off camera, no camera movement at all. Low winter sunlight lies across a pale stone floor, a low
+    stone table and a linen sofa beside tall glass. The sunlight on the floor brightens and softens very
+    gently, as if thin cloud were passing, and the water glitters faintly beyond the glass. The column
+    shadows, the sofa, the table, the glass and the terrace outside stay perfectly rigid and unchanged in
+    size, shape and position. No people. No text. No music.
+  notes: The change in illumination was too large for the cut. Compare this instruction with the replacement.
+  media: [mv-ep16-d2, mv-ep16-d2-frame]
+  ref: 10_Creator/episodes/ep16/review/MDL_CR_Ep16_drafts_brief_Astra_v01.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep16-glitter
+  title: Episode 16, move the water and leave the light alone
+  date: 2026-12-21
+  tools:
+    - higgsfield
+  model: Seedance 2.5 Draft
+  prompt: >
+    Locked-off camera, no camera movement at all. A still winter afternoon. Beyond the tall glass the lake
+    water glitters and shimmers faintly and the bare vines stir very slightly. Nothing else changes: the
+    brightness and colour of the whole picture stay exactly constant, and the sunlight and the column shadows
+    on the stone floor, the linen sofa, the low stone table, the glass and the terrace stay perfectly rigid
+    and unchanged in size, shape, position and brightness. No clouds passing. No people. No text. No music.
+  notes: This retry gives the model motion outside the window. The noon sequence itself was rendered directly
+    from the model.
+  media: [mv-ep16-d4, mv-ep16-d4-frame]
+  ref: 10_Creator/episodes/ep16/review/MDL_CR_Ep16_drafts_brief_Astra_v02.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep17-dusk
+  title: Episode 17, animate the vines outside the house
+  date: 2026-12-21
+  tools:
+    - higgsfield
+  model: Seedance 2.5 Draft
+  prompt: >
+    Locked-off camera, no camera movement at all. A still summer evening at blue hour. The vine leaves in the
+    foreground stir very slightly in a light breeze and the water in the long pool shimmers faintly. Nothing
+    else changes: the white house, its flat roof, its glass, the warm interior lights, the terrace, the trees
+    and the sky stay perfectly rigid and unchanged in size, shape, position, brightness and colour. No lights
+    switching, no clouds moving, no people, no text, no music.
+  notes: This brief is for the dusk view of the finished house. The earlier pole reveal was drawn through the model camera.
+  media: []
+  ref: 10_Creator/episodes/ep17/review/MDL_CR_Ep17_drafts_brief_Astra_v01.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep13-fabric-a
+  title: Keep the view visible through linen
+  tools:
+    - google-flow
+    - nano-banana
+  date: 2026-12-19
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Photorealistic editorial interior close-up, vertical 9:16, matching the calm Swiss architectural palette
+    and honed Jura limestone tone of the reference image. A single tall vertical drop of unbleached sheer
+    Belgian flax linen curtain fabric hanging in soft natural folds from a recessed ceiling slot directly in
+    front of clear floor-to-ceiling glass. Soft overcast February daylight from behind filters gently through
+    the open woven threads, revealing fine slub texture and warm ivory-sand tone. Outside the glass, softly
+    out of focus, pale blue-grey Lac Leman and a very low hazy far shore. Eye-level 70 mm lens, natural
+    colours, crisp textile weave, full-frame 9:16 image edge to edge. No visible curtain rail, no heavy black
+    mullions, no hands, no people, no labels, no lettering, no letter A.
+  notes: The first option sets the position of the fabric, window and terrace rail.
+  media:
+    - mv-ep13-a
+  ref: 15_Flow_Plan/out/photos/a2/a2-01_result.json
+  approval: needed
+  approval_reason: Episode 13 fabric test for private review.
+
+- id: mv-ep13-fabric-b
+  title: Thicken the cloth in the same window
+  tools:
+    - google-flow
+    - nano-banana
+  date: 2026-12-19
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit this exact photograph and keep the camera, framing, overcast February light, recessed ceiling slot,
+    glass pane and blurred lake outside identical. Replace only the hanging curtain fabric with a heavier,
+    opaque matte wool-linen blend in warm pale oat and dry straw tones, hanging in deeper, architectural
+    sculptural pleats that block direct view while catching soft raking daylight along each fold. Tactile
+    brushed woven wool grain, restrained Swiss minimalism, full-frame 9:16 image edge to edge. No curtain
+    rail, no heavy frames, no hands, no people, no text or labels.
+  notes: The heavier weave lets less light through. Check the terrace through the middle of the folds.
+  media:
+    - mv-ep13-b
+  ref: 15_Flow_Plan/out/photos/a2/a2-02_result.json
+  approval: needed
+  approval_reason: Episode 13 fabric test for private review.

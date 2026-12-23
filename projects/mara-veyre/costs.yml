@@ -200,3 +200,204 @@
   unit: credits
   what: Episode 9, one Avatar 6 Turbo take, balance 1,205 to 1,184
   ref: ~/Downloads/maison-du-lac/10_Creator/episodes/ep09/final/MDL_CR_Ep09_production_notes_v01.md
+
+# December 2026 field notes
+- date: 2026-12-18
+  tools:
+    - elevenlabs
+  amount: 397
+  unit: credits
+  what: Episode 10, voice
+  ref: 10_Creator/episodes/ep10/build/generation10.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-18
+  tools:
+    - heygen
+  amount: 21
+  unit: credits
+  what: Episode 10, presenter (inferred from balance changes)
+  ref: 10_Creator/episodes/ep10/build/generation10.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-18
+  tools:
+    - elevenlabs
+  amount: 745
+  unit: credits
+  what: Episode 11, voice
+  ref: 10_Creator/episodes/ep11/build/usage11_v04.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-18
+  tools:
+    - heygen
+  amount: 42
+  unit: credits
+  what: Episode 11, presenter (inferred from balance changes)
+  ref: 10_Creator/episodes/ep11/build/usage11_v04.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-19
+  tools:
+    - elevenlabs
+  amount: 242
+  unit: credits
+  what: Episode 12, voice
+  ref: 10_Creator/episodes/ep12/build/usage12.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-19
+  tools:
+    - heygen
+  amount: 12
+  unit: credits
+  what: Episode 12, presenter (inferred from balance changes)
+  ref: 10_Creator/episodes/ep12/build/usage12.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-19
+  tools:
+    - higgsfield
+  amount: 517
+  unit: credits
+  what: Episode 12, image and motion
+  ref: 10_Creator/episodes/ep12/build/usage12.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-20
+  tools:
+    - elevenlabs
+  amount: 314
+  unit: credits
+  what: Episode 13, voice
+  ref: 10_Creator/episodes/ep13/build/usage13.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-20
+  tools:
+    - heygen
+  amount: 2
+  unit: credits
+  what: Episode 13, presenter
+  ref: 10_Creator/episodes/ep13/build/usage13.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-20
+  tools:
+    - higgsfield
+  amount: 10
+  unit: credits
+  what: Episode 13, image and motion
+  ref: 10_Creator/episodes/ep13/build/usage13.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-20
+  tools:
+    - elevenlabs
+  amount: 208
+  unit: credits
+  what: Episode 14, voice
+  ref: 10_Creator/episodes/ep14/build/usage14.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-20
+  tools:
+    - heygen
+  amount: 2
+  unit: credits
+  what: Episode 14, presenter
+  ref: 10_Creator/episodes/ep14/build/usage14.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-20
+  tools:
+    - higgsfield
+  amount: 10
+  unit: credits
+  what: Episode 14, image and motion
+  ref: 10_Creator/episodes/ep14/build/usage14.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-20
+  tools:
+    - elevenlabs
+  amount: 222
+  unit: credits
+  what: Episode 15, voice
+  ref: 10_Creator/episodes/ep15/build/usage15.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-20
+  tools:
+    - heygen
+  amount: 2
+  unit: credits
+  what: Episode 15, presenter
+  ref: 10_Creator/episodes/ep15/build/usage15.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-20
+  tools:
+    - higgsfield
+  amount: 10
+  unit: credits
+  what: Episode 15, image and motion
+  ref: 10_Creator/episodes/ep15/build/usage15.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-21
+  tools:
+    - elevenlabs
+  amount: 232.5
+  unit: credits
+  what: Episode 16, voice
+  ref: 10_Creator/episodes/ep16/build/usage16.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-21
+  tools:
+    - heygen
+  amount: 2
+  unit: credits
+  what: Episode 16, presenter
+  ref: 10_Creator/episodes/ep16/build/usage16.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-21
+  tools:
+    - elevenlabs
+  amount: 233.5
+  unit: credits
+  what: Episode 17, voice
+  ref: 10_Creator/episodes/ep17/build/usage17.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-21
+  tools:
+    - heygen
+  amount: 1
+  unit: credits
+  what: Episode 17, presenter
+  ref: 10_Creator/episodes/ep17/build/usage17.json
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.

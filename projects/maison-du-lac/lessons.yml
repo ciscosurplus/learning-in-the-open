@@ -226,3 +226,51 @@
     also run as a Reel.
   tools: [higgsfield]
   ref: 06_Film/social_sweep_v01/shots/08_sky-court_muse.json
+
+# December 2026 field notes
+- date: 2026-12-20
+  kind: failed
+  title: A file can pass every technical check and show the wrong house
+  body: All 64 early exports opened at the expected shape. Ten still needed another take. Trace the glazing, the
+    island and the order of construction before checking texture.
+  tools:
+    - google-flow
+  ref: 15_Flow_Plan/MDL_FLOW_Review_Sprints1to5_v01.md
+
+- date: 2026-12-20
+  kind: worked
+  title: Give a long object a direction relative to a wall
+  body: “Kitchen island” describes the object but leaves its orientation open. Say which wall the long edge
+    parallels and which face the camera sees. Check the columns after the retry.
+  tools:
+    - google-flow
+    - nano-banana
+  ref: 15_Flow_Plan/build_plan_v10.py
+
+- date: 2026-12-20
+  kind: failed
+  title: Changing the tint leaves the leaves on the vines
+  body: We asked a summer picture to become winter in motion. It kept too much summer growth. Starting from a
+    still with bare vines made the season visible before the clip began.
+  tools:
+    - google-flow
+  ref: 15_Flow_Plan/build_plan_v11.py
+
+- date: 2026-12-21
+  kind: cost
+  title: Watch the glass before paying for the bigger file
+  body: A six-second entrance draft cost 18 Flow credits. Spotting a figure in the reflection before enlargement
+    saved the next 50 credits on that take.
+  tools:
+    - google-flow
+  ref: 15_Flow_Plan/MDL_FLOW_Asset_Plan_v19.html
+
+- date: 2026-12-21
+  kind: worked
+  title: Check the time of day against the shadows
+  body: The winter render was labelled noon, but its shadows indicated afternoon. The Reel used the image for
+    December and took the noon comparison from a camera in the walkable model.
+  tools:
+    - threejs
+    - playwright
+  ref: 10_Creator/MDL_CR_Production_lessons_v01.md

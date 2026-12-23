@@ -19,3 +19,34 @@
     Create the night-time counterpart of this wide panoramic illustration. Preserve the exact same composition, aspect ratio 3:1, layered landscape and precise position of mountain, tower, trees, frame and horizon, but change the lighting and colours to a beautiful deep blue moonlit summer NIGHT. The sky behind the empty centre needs to be rich dark navy blue so white text can be overlaid separately with high contrast. Deep rich indigo, midnight blue and dark teal, with stars scattered across the sky and hints of glowing soft periwinkle on horizon, delicate silver moonlight on the snow peak and the lake, and inviting warm golden light through the windows of the lookout cabin on the right, a slim crescent moon in the right corner above the tower. Keep the gorgeous painterly screenprinted travel poster style. Artwork only, no words, no people, no UI, no border.
   notes: The day image was given as the reference, so the mountain, trees, tower and horizon stay in place and the banner does not jump when the theme changes. The prompt asks for a dark centre so white text keeps its contrast in dark mode.
   media: [th-launcher-night]
+
+# December 2026 field notes
+- id: th-decide
+  title: Decide whether a question needs a complex answer
+  date: 2026-12-18
+  tools:
+    - gemini
+  model: Gemini Decision 2
+  prompt: >
+    Does the latest message need a complex answer? If a previous message is included, use it only to
+    understand what the latest message refers to.
+  notes: The router uses this instruction with two separate criteria. A score of 0.5 or more selects the complex
+    route.
+  media: []
+  ref: server/router.mjs
+
+- id: th-criteria
+  title: Describe both sides of the routing decision
+  date: 2026-12-18
+  tools:
+    - gemini
+  model: Gemini Decision 2
+  prompt: >
+    {
+      "true_description": "A good answer has to weigh up several options or constraints, plan a job with several steps, tools or deliverables, or work out the cause of a problem.",
+      "false_description": "A good answer is one tool, model, fact, setting or definition, or a short rewrite of text the user supplied."
+    }
+  notes: The two descriptions are the criteria sent with the question. The previous request helps resolve a
+    follow-up.
+  media: []
+  ref: server/router.mjs

@@ -308,3 +308,474 @@
   width: 720
   height: 1280
   duration: 11.8
+
+# December 2026 field notes
+- id: mv-ep10-cover
+  title: Episode 10, the offer
+  kind: image
+  file: media/mara-veyre/mv-ep10-cover.jpg
+  thumb: media/mara-veyre/mv-ep10-cover-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep10/final/MDL_CR_Ep10_Reel_Cover_v01.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-18
+  tools:
+    - ffmpeg
+  caption: The opening question goes over a view of the dining table at sunset.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep10-offer
+  title: Episode 10, the opening of the retimed Reel
+  kind: video
+  file: media/mara-veyre/mv-ep10-offer.mp4
+  thumb: media/mara-veyre/mv-ep10-offer-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep10/final/MDL_CR_Ep10_Reel_v02.mp4, excerpt from 0s
+  width: 720
+  height: 1280
+  duration: 12.7
+  captions: media/mara-veyre/mv-ep10-offer.vtt
+  date: 2026-12-18
+  tools:
+    - ffmpeg
+    - elevenlabs
+  caption: Reel v02, opening excerpt. Listen to the gaps around the picnic line. The edit changed the pace of
+    the delivery.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep11-cover
+  title: Episode 11, the seller’s question
+  kind: image
+  file: media/mara-veyre/mv-ep11-cover.jpg
+  thumb: media/mara-veyre/mv-ep11-cover-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep11/final/MDL_CR_Ep11_Reel_Cover_v02.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-18
+  tools:
+    - ffmpeg
+  caption: The room is visible before the date and the terms of the story come into the edit.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep11-seller
+  title: Episode 11, the seller gets a say
+  kind: video
+  file: media/mara-veyre/mv-ep11-seller.mp4
+  thumb: media/mara-veyre/mv-ep11-seller-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep11/final/MDL_CR_Ep11_Reel_v04.mp4, excerpt from 0s
+  width: 720
+  height: 1280
+  duration: 9.6
+  captions: media/mara-veyre/mv-ep11-seller.vtt
+  date: 2026-12-18
+  tools:
+    - ffmpeg
+    - elevenlabs
+  caption: Reel v04, opening excerpt. Mara asks for a year. The reply makes the seller’s objection clear within
+    five seconds.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep12-first
+  title: Episode 12, the same wet seam three times
+  kind: image
+  file: media/mara-veyre/mv-ep12-first.jpg
+  thumb: media/mara-veyre/mv-ep12-first-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep12/stills/MDL_CR_Ep12_Core_v01.png
+  width: 894
+  height: 1600
+  date: 2026-12-19
+  tools:
+    - nano-banana
+    - higgsfield
+  caption: The three pieces of soil look like copies. Trace the dark band across the channels.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep12-fix
+  title: Episode 12, one seam in one channel
+  kind: image
+  file: media/mara-veyre/mv-ep12-fix.jpg
+  thumb: media/mara-veyre/mv-ep12-fix-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep12/stills/MDL_CR_Ep12_Core_v02.png
+  width: 894
+  height: 1600
+  date: 2026-12-19
+  tools:
+    - nano-banana
+    - higgsfield
+  caption: The corrected tray reads as successive samples. The wet seam appears just once, in the right channel.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep12-soil
+  title: Episode 12, follow the labels on the cores
+  kind: video
+  file: media/mara-veyre/mv-ep12-soil.mp4
+  thumb: media/mara-veyre/mv-ep12-soil-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep12/final/MDL_CR_Ep12_Reel_v02.mp4, excerpt from 15s
+  width: 720
+  height: 1280
+  duration: 6.8
+  captions: media/mara-veyre/mv-ep12-soil.vtt
+  date: 2026-12-19
+  tools:
+    - ffmpeg
+    - elevenlabs
+  caption: Reel v02, excerpt from 0:15. Three tracked points keep the labels on their samples as the camera
+    moves closer.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep13-a
+  title: Episode 13, sheer linen
+  kind: image
+  file: media/mara-veyre/mv-ep13-a.jpg
+  thumb: media/mara-veyre/mv-ep13-a-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A2-01_Ep13_FabricA_flax.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  caption: Look through the fabric at the terrace rail. The outside remains visible.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep13-b
+  title: Episode 13, heavy oat fabric
+  kind: image
+  file: media/mara-veyre/mv-ep13-b.jpg
+  thumb: media/mara-veyre/mv-ep13-b-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A2-02_Ep13_FabricB_oat_wool.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  caption: The same window and a denser weave. Compare the light between the folds.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep13-c
+  title: Episode 13, lined charcoal wool
+  kind: image
+  file: media/mara-veyre/mv-ep13-c.jpg
+  thumb: media/mara-veyre/mv-ep13-c-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep13/stills/MDL_CR_Ep13_FabricC_v01.png
+  width: 900
+  height: 1600
+  date: 2026-12-20
+  tools:
+    - nano-banana
+    - higgsfield
+  caption: A targeted edit replaces the fabric while keeping the curtain track and the room in place.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep13-ending
+  title: Episode 13, a vote with room for another answer
+  kind: video
+  file: media/mara-veyre/mv-ep13-ending.mp4
+  thumb: media/mara-veyre/mv-ep13-ending-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep13/final/MDL_CR_Ep13_Reel_v02.mp4, excerpt from 32.84s
+  width: 720
+  height: 1280
+  duration: 8.8
+  captions: media/mara-veyre/mv-ep13-ending.vtt
+  date: 2026-12-20
+  tools:
+    - ffmpeg
+    - elevenlabs
+  caption: Last 8.76 seconds of Reel v02. Listen for the invitation to suggest blinds or smart glass after the
+    three options.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep14-first
+  title: Episode 14, the enlarged kitchen
+  kind: image
+  file: media/mara-veyre/mv-ep14-first.jpg
+  thumb: media/mara-veyre/mv-ep14-first-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep14/stills/MDL_CR_Ep14_S07_up_v01.png
+  width: 1600
+  height: 904
+  date: 2026-12-20
+  tools:
+    - higgsfield
+  caption: Look through the glass at the left. The enlargement adds detail to the far shore that was absent from
+    the original.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep14-fix
+  title: Episode 14, the rebuilt kitchen
+  kind: image
+  file: media/mara-veyre/mv-ep14-fix.jpg
+  thumb: media/mara-veyre/mv-ep14-fix-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep14/stills/MDL_CR_Ep14_S07_up_v02.png
+  width: 1600
+  height: 904
+  date: 2026-12-20
+  tools:
+    - higgsfield
+  caption: Compare the shore and the stone. The edit protects the distant view and restores fine local texture
+    elsewhere.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep14-rooms
+  title: Episode 14, three rooms behind a clear island
+  kind: video
+  file: media/mara-veyre/mv-ep14-rooms.mp4
+  thumb: media/mara-veyre/mv-ep14-rooms-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep14/final/MDL_CR_Ep14_Reel_v01.mp4, excerpt from 12.68s
+  width: 720
+  height: 1280
+  duration: 12
+  captions: media/mara-veyre/mv-ep14-rooms.vtt
+  date: 2026-12-20
+  tools:
+    - ffmpeg
+    - elevenlabs
+  caption: Reel excerpt from 0:12.68. Follow the boots, bowls and cereal through the rooms before the island appears.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep15-road
+  title: Episode 15, one floor from the road
+  kind: image
+  file: media/mara-veyre/mv-ep15-road.jpg
+  thumb: media/mara-veyre/mv-ep15-road-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep15/review/refs/ref_01_road.jpg
+  width: 720
+  height: 1280
+  date: 2026-12-20
+  tools:
+    - ffmpeg
+  caption: The wall and the entrance give the first impression of the height of the house.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep15-cut
+  title: Episode 15, two floors in section
+  kind: image
+  file: media/mara-veyre/mv-ep15-cut.jpg
+  thumb: media/mara-veyre/mv-ep15-cut-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep15/review/refs/ref_04_cut.jpg
+  width: 720
+  height: 1280
+  date: 2026-12-20
+  tools:
+    - ffmpeg
+  caption: Look below the upper slab to find the rooms that the slope hides from the road.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep15-section
+  title: Episode 15, cut the hill open
+  kind: video
+  file: media/mara-veyre/mv-ep15-section.mp4
+  thumb: media/mara-veyre/mv-ep15-section-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep15/final/MDL_CR_Ep15_Reel_v01.mp4, excerpt from 0s
+  width: 720
+  height: 1280
+  duration: 8
+  captions: media/mara-veyre/mv-ep15-section.vtt
+  date: 2026-12-20
+  tools:
+    - ffmpeg
+    - elevenlabs
+  caption: First eight seconds of the Reel. Count the storeys before the picture changes.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep16-dec
+  title: Episode 16, December at noon
+  kind: image
+  file: media/mara-veyre/mv-ep16-dec.jpg
+  thumb: media/mara-veyre/mv-ep16-dec-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep16/review/refs/ref_02_noon_december.jpg
+  width: 720
+  height: 1280
+  date: 2026-12-21
+  tools:
+    - threejs
+    - playwright
+  caption: The camera in the walkthrough model looks across the living room. Sunlight reaches 4.9 metres inside
+    in the study.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep16-jun
+  title: Episode 16, June at noon
+  kind: image
+  file: media/mara-veyre/mv-ep16-jun.jpg
+  thumb: media/mara-veyre/mv-ep16-jun-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep16/review/refs/ref_05_noon_june.jpg
+  width: 720
+  height: 1280
+  date: 2026-12-21
+  tools:
+    - threejs
+    - playwright
+  caption: From the same camera the bright edge now falls on the terrace. This comparison applies at noon.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep16-sun
+  title: Episode 16, follow the edge across the floor
+  kind: video
+  file: media/mara-veyre/mv-ep16-sun.mp4
+  thumb: media/mara-veyre/mv-ep16-sun-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep16/final/MDL_CR_Ep16_Reel_v01.mp4, excerpt from 3.44s
+  width: 720
+  height: 1280
+  duration: 14.64
+  captions: media/mara-veyre/mv-ep16-sun.vtt
+  date: 2026-12-21
+  tools:
+    - ffmpeg
+    - elevenlabs
+  caption: Reel excerpt from 0:03.44. Keep your eye on the floor during the change from December to June.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep17-poles
+  title: Episode 17, four corners on the slope
+  kind: image
+  file: media/mara-veyre/mv-ep17-poles.jpg
+  thumb: media/mara-veyre/mv-ep17-poles-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep17/review/refs/ref_03_corners.jpg
+  width: 720
+  height: 1280
+  date: 2026-12-21
+  tools:
+    - ffmpeg
+  caption: The posts were drawn through the model camera so their tops could line up with the roof.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep17-ghost
+  title: Episode 17, a transparent house above the vines
+  kind: image
+  file: media/mara-veyre/mv-ep17-ghost.jpg
+  thumb: media/mara-veyre/mv-ep17-ghost-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep17/review/refs/ref_05_ghost.jpg
+  width: 720
+  height: 1280
+  date: 2026-12-21
+  tools:
+    - ffmpeg
+  caption: Use the roof corners as registration marks before the finished image arrives.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep17-house
+  title: Episode 17, the roof lands on the poles
+  kind: image
+  file: media/mara-veyre/mv-ep17-house.jpg
+  thumb: media/mara-veyre/mv-ep17-house-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep17/review/refs/ref_06_house.jpg
+  width: 720
+  height: 1280
+  date: 2026-12-21
+  tools:
+    - ffmpeg
+  caption: The finished rendering uses the same projected roof corners. The pole bases on uneven ground remain
+    estimates.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep17-reveal
+  title: Episode 17, the ghost house appears
+  kind: video
+  file: media/mara-veyre/mv-ep17-reveal.mp4
+  thumb: media/mara-veyre/mv-ep17-reveal-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep17/final/MDL_CR_Ep17_Reel_v01.mp4, excerpt from 0s
+  width: 720
+  height: 1280
+  duration: 16
+  captions: media/mara-veyre/mv-ep17-reveal.vtt
+  date: 2026-12-21
+  tools:
+    - ffmpeg
+    - elevenlabs
+  caption: Opening 16 seconds of the Reel. Watch how the posts locate the roof before the full house appears.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep16-d2
+  title: Episode 16, Let the light move
+  kind: video
+  file: media/mara-veyre/mv-ep16-d2.mp4
+  thumb: media/mara-veyre/mv-ep16-d2-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep16/review/drafts/MDL_CR_Ep16_draft_D2_sofa_v01.mp4
+  date: 2026-12-21
+  tools:
+    - higgsfield
+  model: Seedance 2.5 Draft
+  caption: The prompt asked for the sunlight on the floor to brighten and soften. Watch the brightness of the
+    whole room change. Silent draft.
+  duration: 5
+  width: 720
+  height: 1280
+  approval: needed
+  approval_reason: Episode 16 production study for private review.
+
+- id: mv-ep16-d2-frame
+  title: Let the light move at four seconds
+  kind: image
+  file: media/mara-veyre/mv-ep16-d2-frame.jpg
+  thumb: media/mara-veyre/mv-ep16-d2-frame-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep16/review/drafts/MDL_CR_Ep16_draft_D2_sofa_v01.mp4,
+    frame at 4 seconds
+  date: 2026-12-21
+  tools:
+    - higgsfield
+  model: Seedance 2.5 Draft
+  caption: The prompt asked for the sunlight on the floor to brighten and soften. Watch the brightness of the
+    whole room change.
+  width: 480
+  height: 854
+  approval: needed
+  approval_reason: Episode 16 production study for private review.
+
+- id: mv-ep16-d4
+  title: Episode 16, Keep the light steady
+  kind: video
+  file: media/mara-veyre/mv-ep16-d4.mp4
+  thumb: media/mara-veyre/mv-ep16-d4-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep16/review/drafts/MDL_CR_Ep16_draft_D4_sofa_v01.mp4
+  date: 2026-12-21
+  tools:
+    - higgsfield
+  model: Seedance 2.5 Draft
+  caption: The second prompt confines the movement to the water and vines. Use the sofa to check the light.
+    Silent draft.
+  duration: 5
+  width: 720
+  height: 1280
+  approval: needed
+  approval_reason: Episode 16 production study for private review.
+
+- id: mv-ep16-d4-frame
+  title: Keep the light steady at four seconds
+  kind: image
+  file: media/mara-veyre/mv-ep16-d4-frame.jpg
+  thumb: media/mara-veyre/mv-ep16-d4-frame-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep16/review/drafts/MDL_CR_Ep16_draft_D4_sofa_v01.mp4,
+    frame at 4 seconds
+  date: 2026-12-21
+  tools:
+    - higgsfield
+  model: Seedance 2.5 Draft
+  caption: The second prompt confines the movement to the water and vines. Use the sofa to check the light.
+  width: 480
+  height: 854
+  approval: needed
+  approval_reason: Episode 16 production study for private review.

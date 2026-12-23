@@ -1,0 +1,17 @@
+slug: golf-coach
+title: Golf Coach
+summary: A two-player practice app with a local rehearsal mode. Switch between two test profiles to see which
+  parts of a coaching prompt should follow the player.
+kind: website
+status: in-progress
+started: 2026-12-19
+updated: 2026-12-23
+order: 10
+source:
+  - ~/Downloads/golf-coach
+repo: ciscosurplus/golf-coach
+tools:
+  - playwright
+cover: golf-drill-1
+approval: needed
+approval_reason: Private app. These examples use synthetic profiles and contain no personal coaching records.

@@ -153,7 +153,7 @@
   date: 2026-09-24
   tools: [higgsfield, nano-banana]
   model: Nano Banana Pro (4K)
-  caption: Long low-sun patches and column shadows now cross the limestone, showing what the 3 m overhang lets in at midwinter.
+  caption: Long shadows cross the limestone. Checking their direction during Episode 16 placed this image in the afternoon, despite the noon brief.
   width: 1600
   height: 900
   featured: true
@@ -449,3 +449,535 @@
   width: 1280
   height: 720
   duration: 20.0
+
+# December 2026 field notes
+- id: mdl-flow-living-first
+  title: The living room with a broken view
+  kind: image
+  file: media/maison-du-lac/mdl-flow-living-first.jpg
+  thumb: media/maison-du-lac/mdl-flow-living-first-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/out/photos/a1/a1-05/final/images/2026-12-19/cea52efd-92e6-4c79-a175-0bc001911c54_4k.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-19
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: Look beyond the sofa. A solid fireplace interrupts the corner where the glass should continue.
+
+- id: mdl-flow-living-fix
+  title: Remove the fireplace from the glazing
+  kind: image
+  file: media/maison-du-lac/mdl-flow-living-fix.jpg
+  thumb: media/maison-du-lac/mdl-flow-living-fix-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A1-05_S06_living_volume_4K.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: Trace the windows to the right of the frame. The glass is continuous in this revision, but the
+    furniture has moved too.
+
+- id: mdl-flow-kitchen-first
+  title: Kitchen island, first direction
+  kind: image
+  file: media/maison-du-lac/mdl-flow-kitchen-first.jpg
+  thumb: media/maison-du-lac/mdl-flow-kitchen-first-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/out/photos/a1/a1-06/final/images/2026-12-19/33a0cc33-1a41-4ac5-80f1-1193a1f1973c_4k.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-19
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: The island points towards the lake. Look at the short end nearest the camera.
+
+- id: mdl-flow-kitchen-fix
+  title: Turn the island without turning the camera
+  kind: image
+  file: media/maison-du-lac/mdl-flow-kitchen-fix.jpg
+  thumb: media/maison-du-lac/mdl-flow-kitchen-fix-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A1-06_S07_kitchen_island_4K.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: Now the long side runs across the foreground. Compare the window posts as well as the worktop before
+    accepting the shot.
+
+- id: mdl-flow-day
+  title: Turn dusk into daylight
+  kind: image
+  file: media/maison-du-lac/mdl-flow-day.jpg
+  thumb: media/maison-du-lac/mdl-flow-day-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A1-01_S01_daylight_locked.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: Start with the dusk image and change the light. Follow the column and the horizon to see how closely
+    the edit held the room.
+
+- id: mdl-flow-dusk
+  title: Set the living room at dusk
+  kind: image
+  file: media/maison-du-lac/mdl-flow-dusk.jpg
+  thumb: media/maison-du-lac/mdl-flow-dusk-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A1-01_S01_V1_dusk_4K.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-19
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: The far shore grows darker and the glass starts to pick up the room. This served as the end frame for
+    the time-lapse.
+
+- id: mdl-flow-spring
+  title: Spring growth between the vines
+  kind: image
+  file: media/maison-du-lac/mdl-flow-spring.jpg
+  thumb: media/maison-du-lac/mdl-flow-spring-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V4-01a_S03_Spring_plate.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: Compare the green between the rows with the roof. The vineyard has to change season while the house
+    stays put.
+
+- id: mdl-flow-autumn
+  title: Warm the vines for autumn
+  kind: image
+  file: media/maison-du-lac/mdl-flow-autumn.jpg
+  thumb: media/maison-du-lac/mdl-flow-autumn-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V4-01c_S03_Autumn_plate.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: The long shadows and gold rows carry the change of season. Check the distant tree line as well.
+
+- id: mdl-flow-winter
+  title: Leave bare vines in winter
+  kind: image
+  file: media/maison-du-lac/mdl-flow-winter.jpg
+  thumb: media/maison-du-lac/mdl-flow-winter-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V4-01d_S03_Winter_plate.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: Look for bare rows and frost all the way across the frame. A blue tint alone would leave summer
+    foliage in place.
+
+- id: mdl-flow-ridge-before
+  title: Frame the view from uphill
+  kind: image
+  file: media/maison-du-lac/mdl-flow-ridge-before.jpg
+  thumb: media/maison-du-lac/mdl-flow-ridge-before-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A2-09_Ep18_Uphill_Before.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-19
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: The first roofline cuts across the near shore. Keep the far hills as a fixed reference.
+
+- id: mdl-flow-ridge-after
+  title: Lower just the roofline
+  kind: image
+  file: media/maison-du-lac/mdl-flow-ridge-after.jpg
+  thumb: media/maison-du-lac/mdl-flow-ridge-after-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A2-10_Ep18_Uphill_After.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-19
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: A narrow strip of shore becomes visible above the roof. These pictures illustrate a sightline,
+    without measuring a clearance.
+
+- id: mdl-flow-excavation
+  title: Dig the hillside from a fixed viewpoint
+  kind: image
+  file: media/maison-du-lac/mdl-flow-excavation.jpg
+  thumb: media/maison-du-lac/mdl-flow-excavation-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A3-12a_Stage2_excavation_S02_4K.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: The trench is the first frame for a move into the concrete base. Use the tree belt to check the camera.
+
+- id: mdl-flow-plinth
+  title: Pour the concrete base
+  kind: image
+  file: media/maison-du-lac/mdl-flow-plinth.jpg
+  thumb: media/maison-du-lac/mdl-flow-plinth-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A3-13a_Stage3_plinth_S02_4K.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: The lower openings now give the next stage something to line up with.
+
+- id: mdl-flow-roof
+  title: Put the roof on an open frame
+  kind: image
+  file: media/maison-du-lac/mdl-flow-roof.jpg
+  thumb: media/maison-du-lac/mdl-flow-roof-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A3-14a_Stage4_roof_S02_4K.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: You can see through the upper floor. Check the roof edge before introducing the glass.
+
+- id: mdl-flow-glass
+  title: Glaze the empty shell
+  kind: image
+  file: media/maison-du-lac/mdl-flow-glass.jpg
+  thumb: media/maison-du-lac/mdl-flow-glass-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A3-15a_Stage5_glass_S02_4K.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: The faint reflections have to sell the change. The interior is still unoccupied.
+
+- id: mdl-flow-crane-first
+  title: Glass delivery, first attempt
+  kind: image
+  file: media/maison-du-lac/mdl-flow-crane-first.jpg
+  thumb: media/maison-du-lac/mdl-flow-crane-first-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/out/photos/a3/a3-07/42dec31b-29e8-4ef7-8aea-554094b620db_1.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-19
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: Inspect what is already behind the suspended pane. The construction sequence is further along than
+    the story allows.
+
+- id: mdl-flow-crane-fix
+  title: Lift a pane beside an unfinished house
+  kind: image
+  file: media/maison-du-lac/mdl-flow-crane-fix.jpg
+  thumb: media/maison-du-lac/mdl-flow-crane-fix-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A3-07_Ep24_crane_glass_pane.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: Making the empty shell explicit restores the order of work. Check the pool basin and the unfinished rooms.
+
+- id: mdl-flow-sofa-linen
+  title: Set a neutral linen palette
+  kind: image
+  file: media/maison-du-lac/mdl-flow-sofa-linen.jpg
+  thumb: media/maison-du-lac/mdl-flow-sofa-linen-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A4-01_Ep26_Sofa_PaletteA_linen.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: Look at the throw and cushion covers. The folds and seams give a reference for the next two alternatives.
+
+- id: mdl-flow-sofa-rust
+  title: Change linen accents to terracotta
+  kind: image
+  file: media/maison-du-lac/mdl-flow-sofa-rust.jpg
+  thumb: media/maison-du-lac/mdl-flow-sofa-rust-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A4-02_Ep26_Sofa_PaletteB_terracotta.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: The warmth comes from the textile accents. Use the floor joints and window frame to check for
+    unintended changes.
+
+- id: mdl-flow-sofa-slate
+  title: Cool the sofa palette with slate
+  kind: image
+  file: media/maison-du-lac/mdl-flow-sofa-slate.jpg
+  thumb: media/maison-du-lac/mdl-flow-sofa-slate-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A4-03_Ep26_Sofa_PaletteC_slate.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: Compare how the blue fabric picks up the lake colour through the glass.
+
+- id: mdl-flow-polished
+  title: Polished Jura limestone
+  kind: image
+  file: media/maison-du-lac/mdl-flow-polished.jpg
+  thumb: media/maison-du-lac/mdl-flow-polished-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A4-04_Ep27_Stone1_Polished_Jura.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: The window reflection cuts across the stone. Watch its edge to judge the apparent shine.
+
+- id: mdl-flow-honed
+  title: Honed Jura limestone
+  kind: image
+  file: media/maison-du-lac/mdl-flow-honed.jpg
+  thumb: media/maison-du-lac/mdl-flow-honed-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A4-05_Ep27_Stone2_Honed_Jura.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: The window is harder to recognise in the softer reflection.
+
+- id: mdl-flow-brushed
+  title: Brushed Jura limestone
+  kind: image
+  file: media/maison-du-lac/mdl-flow-brushed.jpg
+  thumb: media/maison-du-lac/mdl-flow-brushed-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A4-06_Ep27_Stone3_Brushed_Jura.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: Compare the grain across the patch of light. These are visual studies, not measured material samples.
+
+- id: mdl-flow-day-film
+  title: Daylight to dusk in ten seconds
+  kind: video
+  file: media/maison-du-lac/mdl-flow-day-film.mp4
+  thumb: media/maison-du-lac/mdl-flow-day-film-poster.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V2-01_S01_day_to_dusk_10s_4K.mp4
+  width: 1280
+  height: 720
+  duration: 10
+  date: 2026-12-20
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash via Google Flow
+  caption: Watch the sofa edge as the interior lights rise. The two endpoints come from the same room. Silent study.
+
+- id: mdl-flow-roof-film
+  title: From open roof to glass
+  kind: video
+  file: media/maison-du-lac/mdl-flow-roof-film.mp4
+  thumb: media/maison-du-lac/mdl-flow-roof-film-poster.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V2-07_S02_OpenRoof_to_GlassDay_4K.mp4
+  width: 1280
+  height: 720
+  duration: 8
+  date: 2026-12-21
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash via Google Flow
+  caption: Watch the empty upper floor gain reflections without a cut. Silent study.
+
+- id: mdl-flow-slope-film
+  title: From bare hillside to villa
+  kind: video
+  file: media/maison-du-lac/mdl-flow-slope-film.mp4
+  thumb: media/maison-du-lac/mdl-flow-slope-film-poster.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V2-05b_S03_BareSlope_to_Villa_10s_4K.mp4
+  width: 1280
+  height: 720
+  duration: 10
+  date: 2026-12-21
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash via Google Flow
+  caption: Follow the photovoltaic array as the roof appears. This is a generated transition, not a record of
+    construction. Silent study.
+
+- id: mdl-flow-macro
+  title: Raking light on the stone threshold
+  kind: video
+  file: media/maison-du-lac/mdl-flow-macro.mp4
+  thumb: media/maison-du-lac/mdl-flow-macro-poster.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V4-03a_Macro_limestone_threshold_4K.mp4
+  width: 1280
+  height: 720
+  duration: 8
+  date: 2026-12-21
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash via Google Flow
+  caption: Follow one joint through the glass line, then look for any jump in its direction. Silent study.
+
+- id: mdl-flow-pivot
+  title: The oak door swings open
+  kind: video
+  file: media/maison-du-lac/mdl-flow-pivot.mp4
+  thumb: media/maison-du-lac/mdl-flow-pivot-poster.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V3-07a_Ep19_oak_pivot_door_hall_4K.mp4
+  width: 720
+  height: 1280
+  duration: 6
+  date: 2026-12-21
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash via Google Flow
+  caption: Look at the pivot edge throughout the move. This concept shot tests the movement of the door. Silent study.
+
+- id: mdl-flow-cellar
+  title: A slow move into the cellar
+  kind: video
+  file: media/maison-du-lac/mdl-flow-cellar.mp4
+  thumb: media/maison-du-lac/mdl-flow-cellar-poster.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V4-02c_Room_Wine_Cellar_4K.mp4
+  width: 1280
+  height: 720
+  duration: 8
+  date: 2026-12-20
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash via Google Flow
+  caption: The shelf spacing makes a useful guide to any bending during the camera move. Silent study.
+
+- id: mdl-flow-entrance-study
+  title: Entrance study, second take
+  kind: video
+  file: media/maison-du-lac/mdl-flow-entrance-study.mp4
+  thumb: media/maison-du-lac/mdl-flow-entrance-study-poster.jpg
+  width: 720
+  height: 1280
+  duration: 6
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/out/videos/v3/v3-07b_v02/4k/videos/2026-12-23/70c5c031-19a9-45fd-bd9d-72f88230dfc7_4k.mp4
+  date: 2026-12-23
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash via Google Flow
+  caption: Watch the door edge cross the glazing. Compare it with the first pivot-door angle. Silent work print.
+  approval: needed
+  approval_reason: Working study from the next batch, outside the version 19 inventory.
+
+- id: mdl-flow-rooflight-study
+  title: Clouds above a rooflight
+  kind: video
+  file: media/maison-du-lac/mdl-flow-rooflight-study.mp4
+  thumb: media/maison-du-lac/mdl-flow-rooflight-study-poster.jpg
+  width: 1280
+  height: 720
+  duration: 8
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/out/videos/v4/v4-03d/4k/videos/2026-12-23/17d099c1-98e6-4418-9d34-3d805b1f25e0_4k.mp4
+  date: 2026-12-23
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash via Google Flow
+  caption: Keep the corners in view. Movement in the sky should leave the aperture still. Silent work print.
+  approval: needed
+  approval_reason: Working study from the next batch, outside the version 19 inventory.
+
+- id: mdl-flow-mist-study
+  title: Morning mist above the vines
+  kind: video
+  file: media/maison-du-lac/mdl-flow-mist-study.mp4
+  thumb: media/maison-du-lac/mdl-flow-mist-study-poster.jpg
+  width: 1280
+  height: 720
+  duration: 8
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/out/videos/v4/v4-04a/4k/videos/2026-12-23/6ccde1e4-fcac-43e6-b0c7-c748d9a73600_4k.mp4
+  date: 2026-12-23
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash via Google Flow
+  caption: Look for movement in the pale strip between the vineyard and the water. Silent work print.
+  approval: needed
+  approval_reason: Working study from the next batch, outside the version 19 inventory.
+
+- id: mdl-flow-ridge-study
+  title: A distant ridge across the lake
+  kind: video
+  file: media/maison-du-lac/mdl-flow-ridge-study.mp4
+  thumb: media/maison-du-lac/mdl-flow-ridge-study-poster.jpg
+  width: 1280
+  height: 720
+  duration: 8
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/out/videos/v4/v4-04b/4k/videos/2026-12-23/75c753d0-0243-4c86-9d8b-80d276f22fba_4k.mp4
+  date: 2026-12-23
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash via Google Flow
+  caption: Without a foreground object the horizon does almost all the work. Silent work print.
+  approval: needed
+  approval_reason: Working study from the next batch, outside the version 19 inventory.
+
+- id: mdl-flow-rain-study
+  title: Weather over the far shore
+  kind: video
+  file: media/maison-du-lac/mdl-flow-rain-study.mp4
+  thumb: media/maison-du-lac/mdl-flow-rain-study-poster.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/out/videos/v4/v4-04c/b1d3ea3b-3971-47b4-83a2-4f906b75dcfc.mp4
+  width: 1280
+  height: 720
+  duration: 8
+  date: 2026-12-23
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash via Google Flow
+  caption: The foreground leaves frame a change of weather across the lake. This sample comes from the 720p
+    draft. Silent work print.
+  approval: needed
+  approval_reason: Working study from the next batch, outside the version 19 inventory.

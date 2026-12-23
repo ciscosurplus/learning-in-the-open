@@ -1,0 +1,25 @@
+# December 2026 field notes
+- date: 2026-12-23
+  kind: worked
+  title: Check more than the name after switching profiles
+  body: Pick a second test profile with a different focus. Check the drill title, the first item in the week and
+    the selected name together. A stale drill is easy to miss if the header looks right.
+  tools:
+    - playwright
+  ref: tests/fixture.js
+
+- date: 2026-12-20
+  kind: worked
+  title: Make the preview useful before asking for access
+  body: The rehearsal screen explains the drill and the device choices before asking for a microphone or camera.
+    A reader can decide whether to proceed without sharing anything.
+  tools: []
+  ref: web/live.js
+
+- date: 2026-12-20
+  kind: next
+  title: Separate what a still shows from what happened
+  body: The coaching prompt limits a still to visible setup. Ask for the outcome separately, then give one cue
+    and one way to check the next attempt.
+  tools: []
+  ref: turns.js

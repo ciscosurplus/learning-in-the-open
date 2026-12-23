@@ -41,9 +41,9 @@
   before_label: First render, Codex built-in, 1672 px
   after_label: Final, Nano Banana Pro at native 4K
   note: >-
-    The final asks for a monolithic sofa and long, sharp sun patches from a 20 degree sun. The light now proves
-    the passive solar point, but two columns moved slightly inboard and a glass balustrade appeared, both logged
-    as known flaws.
+    The final has the squared sofa and longer patches of light the prompt asked for. Two columns moved
+    and a glass balustrade appeared. A later check of the shadows placed the sun in the afternoon.
+    Use the June and December model views below to compare noon light.
 
 - id: mdl-cmp-s13-clay-section
   title: Section perspective, clay cut against render
@@ -90,3 +90,133 @@
   note: >-
     Same camera in the real-time model with a shadow pass through the house mesh. It answers why the roof
     projects 3 m: shade in summer, low sun reaching into the room in winter.
+
+# December 2026 field notes
+- id: mdl-flow-kitchen-compare
+  title: Which way should the kitchen island run?
+  kind: first-vs-final
+  before: mdl-flow-kitchen-first
+  after: mdl-flow-kitchen-fix
+  before_label: End towards camera
+  after_label: Long side towards camera
+  note: The first brief left room for a quarter turn. The retry says which wall the long side follows. Check
+    where the island meets the bottom of the frame, then check whether the camera moved too.
+
+- id: mdl-flow-living-compare
+  title: Where did that fireplace come from?
+  kind: first-vs-final
+  before: mdl-flow-living-first
+  after: mdl-flow-living-fix
+  before_label: Solid corner
+  after_label: Continuous glazing
+  note: Follow the glass round the corner. The first prompt named a fireplace in the reference. The next one
+    ruled it out on this wall. Fixing the view also changed the seating, so this stayed a study.
+
+- id: mdl-flow-twilight-compare
+  title: When does a window become a mirror?
+  kind: other
+  before: mdl-flow-day
+  after: mdl-flow-dusk
+  before_label: Daylight
+  after_label: Dusk
+  note: Slide across the glass just above the sofa. As the lake darkens, the room becomes visible in the
+    reflection. Both frames were ready before the camera was animated.
+
+- id: mdl-flow-seasons-compare
+  title: One roof, two seasons
+  kind: other
+  before: mdl-flow-autumn
+  after: mdl-flow-winter
+  before_label: Autumn
+  after_label: Winter
+  note: Start with the rows at the bottom edge. Then check the trees beyond the house. Changing the sky alone
+    left the vineyard in the wrong season.
+
+- id: mdl-flow-spring-compare
+  title: Where does the first colour change?
+  kind: other
+  before: mdl-flow-spring
+  after: mdl-flow-autumn
+  before_label: Spring
+  after_label: Autumn
+  note: The hillside shifts from fresh green to gold while the roof remains recognisable. Look for small changes
+    to the planting along its right edge.
+
+- id: mdl-flow-ridge-compare
+  title: What can the uphill neighbour see?
+  kind: other
+  before: mdl-flow-ridge-before
+  after: mdl-flow-ridge-after
+  before_label: Higher roof
+  after_label: Lower roof
+  note: Follow the thin line of shore behind the roof. A small change to the roofline makes it visible. Treat
+    this as an illustration and use the measured model to check the actual view.
+
+- id: mdl-flow-crane-compare
+  title: Is the building ready for its first pane?
+  kind: first-vs-final
+  before: mdl-flow-crane-first
+  after: mdl-flow-crane-fix
+  before_label: First lift
+  after_label: Empty shell
+  note: The first picture includes finishes that belong later in the build. Naming the work that is still
+    missing gave the crane a believable place in the sequence.
+
+- id: mdl-flow-concrete-compare
+  title: From excavation to the concrete base
+  kind: other
+  before: mdl-flow-excavation
+  after: mdl-flow-plinth
+  before_label: Excavation
+  after_label: Concrete base
+  note: Keep an eye on the tree line and the vineyard rows. The cut into the slope becomes the lower storey.
+
+- id: mdl-flow-glazing-compare
+  title: How do you show the glass arriving?
+  kind: other
+  before: mdl-flow-roof
+  after: mdl-flow-glass
+  before_label: Open frame
+  after_label: Glazed shell
+  note: Check the openings directly below the roof. The glass adds reflections while the roof and columns have
+    to stay put.
+
+- id: mdl-flow-fabric-compare
+  title: Same sofa, warm and cool accents
+  kind: other
+  before: mdl-flow-sofa-rust
+  after: mdl-flow-sofa-slate
+  before_label: Terracotta
+  after_label: Slate
+  note: Use the seams in the upholstery to check the edit, then judge the colour beside the lake. The base sofa
+    stays neutral.
+
+- id: mdl-flow-linen-compare
+  title: How much colour does one cushion add?
+  kind: other
+  before: mdl-flow-sofa-linen
+  after: mdl-flow-sofa-rust
+  before_label: Linen
+  after_label: Terracotta
+  note: Compare the small cushion at the front, then the stripe of colour across the throw. That gives two
+    places to judge how far the accent spreads.
+
+- id: mdl-flow-stone-compare
+  title: Read a stone finish in the reflected window
+  kind: other
+  before: mdl-flow-polished
+  after: mdl-flow-brushed
+  before_label: Polished
+  after_label: Brushed
+  note: Slide across the bright patch near the top. The polished surface gives a clearer reflection. Check the
+    diagonal joint to see how well the framing holds.
+
+- id: mdl-flow-hone-compare
+  title: How much shine does honing take away?
+  kind: other
+  before: mdl-flow-polished
+  after: mdl-flow-honed
+  before_label: Polished
+  after_label: Honed
+  note: Look at the transition from the bright window shape to the surrounding stone. The edge softens even
+    though the angle of light is similar.

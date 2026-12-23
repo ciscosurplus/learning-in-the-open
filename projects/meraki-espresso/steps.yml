@@ -36,3 +36,11 @@
   model: Claude Fable 5.2
   detail: The early preview says “brew”. The warm-up readings gave us no basis for treating that number as the temperature of the water reaching the coffee. The app now shows separate readings for the group and the water heater.
   ref: www/app/machine.js
+
+- date: 2026-12-23
+  title: Rechecked the idle timer against a second session
+  tools: []
+  detail: The updated notes compare two runs from 8 December. One display went offline after about 35 minutes.
+    The second stayed online for at least 56 minutes. A fixed countdown from switch-on would mislead the
+    person watching the dashboard.
+  ref: docs/protocol.md

@@ -87,7 +87,7 @@
   ref: 04_Renders/final/MDL_RND_prompts_v02.txt
 
 - id: s12-winter-fix
-  title: "Winter sun deep into the plan, winning fix"
+  title: "Winter light, the selected furniture revision"
   date: 2026-09-24
   tools: [higgsfield, nano-banana]
   model: "Nano Banana Pro (4K)"
@@ -111,7 +111,7 @@
   notes: >-
     Attempt a gave a pillowy sofa on a timber base, square dark mullions and a big snowy Alpine range. This
     attempt b added the furniture detail and the low far shore and won. Attempt c added one more column note and
-    re-composed the whole view.
+    re-composed the whole view. Episode 16 later showed the shadows here belong to the afternoon.
   media: [mdl-s12-winter-v01, mdl-s12-winter-v02]
   ref: 04_Renders/final/MDL_RND_prompts_v02.txt
 
@@ -287,3 +287,659 @@
     clay pass, so the room size and the low, distant view are written into the prompt.
   media: []
   ref: 04_Renders/final/MDL_RND_rooms_v01.md
+
+# December 2026 field notes
+- id: flow-living-first
+  title: The living room with a broken view
+  date: 2026-12-19
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Reference images: image 1 is the clay render of the 3D model and is the exact geometry and camera; keep
+    the ceiling height, horizon alignment, warm-white fireplace core, column spacing and furniture blocks
+    strictly faithful to image 1 (correcting v01 ceiling and sofa drift). Image 2 is the style anchor for
+    materials and calm editorial look. Photorealistic architectural photograph, medium-format tilt-shift lens,
+    level verticals, late afternoon light. Standing at the east side of the open living pavilion looking
+    south-west across the full volume: minimal-frame 3.0 m triple-glazed panels, slender 140 mm brushed
+    stainless columns, smooth warm-white rendered fireplace core and stone hearth bench, long tailored 4.4 m
+    oak-and-linen sofa with crisp square edges, stone coffee table, distant 3.6 m limestone kitchen island,
+    honed Jura limestone 900 x 600 mm slabs flowing flush onto the covered terrace beneath the 3.0 m overhang.
+    Long soft patches of low western sunlight stretch across the stone floor. Quiet blue-grey lake and very
+    low distant hills outside. Full-frame 16:9 image edge to edge. Do not add: black frames, pillows breaking
+    sofa lines, timber cladding, tall Alps, people or text.
+  notes: Look beyond the sofa. A solid fireplace interrupts the corner where the glass should continue.
+  media:
+    - mdl-flow-living-first
+  ref: 15_Flow_Plan/out/photos/a1/a1-05_result.json
+
+- id: flow-living-fix
+  title: Remove the fireplace from the glazing
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Photorealistic architectural interior photograph matching the EXACT camera perspective, 3.3 m flat
+    warm-white RAL 9010 ceiling plane, slender 140 mm brushed stainless steel columns, continuous
+    floor-to-ceiling minimal-frame glazing and exact furniture placement of image 1 (clay geometry pass),
+    rendered in the warm honed pale Jura limestone, natural-oiled European oak and minimalist Swiss material
+    palette of image 2. CRITICAL GEOMETRY RULES: (1) The entire south floor-to-ceiling glass wall running from
+    the left edge all the way to the corner is 100 percent continuous, clear, unbroken glass looking onto the
+    pale Jura limestone terrace, frameless glass balustrade and calm Lac Leman with low hazy Chablais hills
+    [...] there is NO fireplace breast, NO solid plaster column or chimney wall interrupting the south glazing
+    behind the kitchen island. (2) Foreground: tailored square-edged low pale oat-linen 4.4 m sofa (with
+    proper low backrest and cushions) facing the lake behind a low honed Jura limestone coffee table. (3)
+    Midground right-of-centre: clean monolithic 3.6 m honed pale Jura limestone kitchen island in the exact
+    orientation of the clay block, completely clear and uncluttered. (4) Far right background: convert the
+    flat tabletop block into a real natural-oiled European oak dining table standing firmly on solid tapered
+    oak legs with minimalist natural oak dining chairs tucked cleanly around it (NEVER a floating legless
+    slab). Warm late-afternoon Swiss golden sunlight raking softly across the continuous 900 x 600 mm honed
+    Jura limestone floor grid. Architectural photography, straight verticals, full-frame 16:9 edge to edge. No
+    fireplace on glazing, no heavy black mullions, no pendant lights, no people, no text.
+  notes: Trace the windows to the right of the frame. The glass is continuous in this revision, but the
+    furniture has moved too.
+  media:
+    - mdl-flow-living-fix
+  ref: 15_Flow_Plan/out/photos/a1/a1-05_v02/result_i2i.json
+
+- id: flow-kitchen-first
+  title: Kitchen island, first direction
+  date: 2026-12-19
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Reference images: image 1 is the clay render of the exact geometry and camera; keep island length, glass
+    corner, stainless columns and lake horizon strictly aligned to image 1 without adding extra downlights.
+    Image 2 is the style anchor. Photorealistic architectural photograph, medium-format tilt-shift lens, level
+    verticals, bright soft midday light. Maison du Lac kitchen: a monolithic 3.6 m honed pale Jura limestone
+    island on handleless natural-oiled European oak base joinery, tall matte oiled oak wall cabinetry behind
+    with a flush dark induction hob and integrated downdraft, two understated stoneware bowls and a small pot
+    of fresh herbs. Beyond the island, the 10-seat oak dining table sits beside a completely frameless
+    triple-glazed corner looking onto terraced vines, wide Lac Leman and low hazy far hills. Continuous 900 x
+    600 mm Jura limestone floor running flush through the threshold. Full-frame 16:9 image edge to edge. Do
+    not add: heavy mullions, pendant clutter, extra ceiling lights, tall mountains, people or text.
+  notes: The island points towards the lake. Look at the short end nearest the camera.
+  media:
+    - mdl-flow-kitchen-first
+  ref: 15_Flow_Plan/out/photos/a1/a1-06_result.json
+
+- id: flow-kitchen-fix
+  title: Turn the island without turning the camera
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Photorealistic architectural interior photograph matching the EXACT camera perspective, 3.3 m flat
+    warm-white RAL 9010 ceiling plane, slender 140 mm brushed stainless steel columns, continuous
+    floor-to-ceiling minimal-frame glazing and exact island placement of image 1 (clay geometry pass),
+    rendered in the warm honed pale Jura limestone, natural-oiled European oak and minimalist Swiss material
+    palette of image 2. CRITICAL GEOMETRY RULES: (1) Foreground kitchen island: the monolithic 3.6 m honed
+    pale Jura limestone island MUST stay in the EXACT position, width and orientation of the rectangular
+    foreground block in image 1 (spanning from lower-left toward mid-right, strictly parallel to the south
+    glass wall behind it [...] NEVER rotated sideways), with a clean minimalist flush under-mount stone sink
+    and slim brushed stainless tap, completely uncluttered top. (2) Left and centre background: 100 percent
+    continuous, clear, unbroken floor-to-ceiling south glazing all the way to the left frame edge looking onto
+    the pale Jura limestone terrace, frameless glass balustrade and calm Lac Leman with low hazy Chablais
+    hills [...] there is ABSOLUTELY NO oak cabinetry wall, NO tall cupboard and NO solid wall on the left side
+    of the frame. (3) Glass corner (right of centre): crisp FRAMELESS glass-to-glass structural silicone joint
+    with NO dark vertical corner post or black mullion. (4) Far right background: replace the flat clay
+    tabletop placeholder with the grounded natural-oiled European oak dining table standing firmly on solid
+    tapered oak legs with minimalist oak dining chairs matching image 2 (NEVER a floating legless slab). Crisp
+    clear Swiss midday sunlight casting clean soft geometry across the continuous 900 x 600 mm honed Jura
+    limestone floor grid. Architectural photography, straight verticals, full-frame 16:9 edge to edge. No
+    pendant lights, no stools blocking the island, no left wall, no heavy black mullions, no people, no text.
+  notes: Now the long side runs across the foreground. Compare the window posts as well as the worktop before
+    accepting the shot.
+  media:
+    - mdl-flow-kitchen-fix
+  ref: 15_Flow_Plan/out/photos/a1/a1-06_v02/result_i2i.json
+
+- id: flow-day
+  title: Turn dusk into daylight
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit this exact architectural photograph and keep EVERY architectural edge, camera angle, column, glazing
+    seam, ceiling soffit, honed Jura limestone slab joint, sofa, coffee table, tabletop objects, terrace
+    balustrade, vineyard slope, lake horizon, distant Chablais hills and tiny Mont Blanc summit 100 percent
+    pixel-locked in their exact positions. Change ONLY the time of day from civil dusk to crisp clear
+    late-afternoon daylight: turn OFF all interior warm lamps so the room is lit cleanly by natural
+    cool-neutral daylight from the glass wall, turn the sky clear pale afternoon blue with soft wispy clouds,
+    illuminate Lac Leman in crisp pale blue-grey daylight, brighten the terraced vineyards and distant far
+    hills in soft afternoon haze, and eliminate dusk reflections on the glass. Full-frame 16:9 image edge to
+    edge. Do NOT move, add or remove any furniture, object, plant or architectural line. No people, no text.
+  notes: Start with the dusk image and change the light. Follow the column and the horizon to see how closely
+    the edit held the room.
+  media:
+    - mdl-flow-day
+  ref: 15_Flow_Plan/out/photos/a1/a1-01-day_result.json
+
+- id: flow-dusk
+  title: Set the living room at dusk
+  date: 2026-12-19
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Reference images: image 1 is the clay render of the 3D model and is the exact geometry and camera; keep
+    its framing, perspective, horizon height and every edge where it is. Image 2 is the approved style frame;
+    match its dusk colour palette, light balance and materials faithfully at crisp 4K detail. Photorealistic
+    architectural photograph, medium-format camera, tilt-shift lens, level verticals, natural fine grain.
+    Maison du Lac living room on La Cote above Rolle looking due project south (150 degrees true) at civil
+    dusk: full-height minimal-frame triple glazing in 3.0 m panels, slender 140 mm round brushed stainless
+    columns, warm-white RAL 9010 plaster soffit at 3.3 m, honed pale Jura limestone 900 x 600 mm slabs
+    continuing flush onto the terrace, low tailored oak-and-linen sofa facing the lake, stone coffee table.
+    Warm subtle interior glow balanced against deep twilight blue. Across the wide calm lake 100 m below and
+    925 m away, the far shore 14.4 km distant sits low and hazy; dead centre on axis, the small white summit
+    dome of Mont Blanc catches soft pink alpenglow, barely clearing the Chablais ridge. Full-frame 16:9 image
+    edge to edge. Do not add: dark plinth, pitched roof, heavy black mullions, timber cladding, metal
+    railings, oversized mountains, text, logos, people or lens flare.
+  notes: The far shore grows darker and the glass starts to pick up the room. This served as the end frame for
+    the time-lapse.
+  media:
+    - mdl-flow-dusk
+  ref: 15_Flow_Plan/out/photos/a1/a1-01_result.json
+
+- id: flow-spring
+  title: Spring growth between the vines
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit this exact aerial architectural photograph keeping the camera position, Maison du Lac's flat white
+    36.6 x 13.8 m roof plane, flush dark PV array, east sky court, slender columns, warm-white rendered
+    plinth, straight rectangular infinity pool, vineyard row contours and access lane 100 percent unchanged.
+    Shift ONLY the season unmistakably to crisp early-April Swiss spring morning: transform the dense summer
+    vineyards into open early-spring rows showing brown tilled earth, bare wooden vine stakes and fresh tender
+    pale lime-green bud-break shoots with scattered delicate white spring orchard blossoms along the hedge and
+    lane; shift the dark summer woodland on the Jura ridge behind into airy pale yellow-green new spring leaf
+    buds mixed with bare winter branches and soft pale-blue April morning sky with thin bright spring clouds.
+    Cool, crisp morning spring light casting gentle pale shadows across the white pavilion. Full-frame 16:9
+    edge to edge. Keep the house 100 percent identical; no lake or snowy Alps behind, no cars, no people, no
+    text.
+  notes: Compare the green between the rows with the roof. The vineyard has to change season while the house
+    stays put.
+  media:
+    - mdl-flow-spring
+  ref: 15_Flow_Plan/out/photos/v4/v4-01a-plate/result_i2i.json
+
+- id: flow-autumn
+  title: Warm the vines for autumn
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit this exact aerial architectural photograph keeping the camera position, Maison du Lac's flat white
+    36.6 x 13.8 m roof plane, flush dark PV array, east sky court, slender columns, warm-white rendered
+    plinth, straight rectangular infinity pool, vineyard row contours and access lane 100 percent unchanged.
+    Shift ONLY the season unmistakably to golden mid-October Swiss grape-harvest late afternoon: transform
+    EVERY green vineyard row across the entire hillside into rich warm golden-yellow, ochre-gold and warm
+    amber Chasselas autumn vine leaves (ZERO lush dark summer green left on the vines); transform the
+    deciduous woodland on the Jura ridge behind into authentic European autumn tones of russet copper, burnt
+    sienna, deep gold and muted evergreen pines; cast low warm golden-amber October afternoon sunlight raking
+    gently across the white roof fascia and hillside with longer warm shadows and a soft pale golden-blue
+    autumn sky. Full-frame 16:9 edge to edge. Keep the house 100 percent identical; no lake or snowy Alps
+    behind, no cars, no people, no text.
+  notes: The long shadows and gold rows carry the change of season. Check the distant tree line as well.
+  media:
+    - mdl-flow-autumn
+  ref: 15_Flow_Plan/out/photos/v4/v4-01c-plate/result_i2i.json
+
+- id: flow-winter
+  title: Leave bare vines in winter
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit this exact aerial architectural photograph keeping the camera position, Maison du Lac's flat white
+    roof, flush dark PV array, east sky court, warm-white rendered plinth, straight infinity pool and vineyard
+    contours 100 percent unchanged. Shift ONLY the season unmistakably to quiet January winter blue hour: bare
+    pruned dark winter vine stakes with ZERO green leaves anywhere, a light dusting of frost and thin snow
+    across the vineyard earth and bare grey Jura woodland ridge behind, warm 2700K architectural light glowing
+    softly inside the glazed pavilion against a pale steel-blue winter dusk sky with subtle valley mist.
+    Full-frame 16:9 edge to edge. No snowstorm, no dark plinth, no lake or snowy Alps behind, no cars, no
+    people, no text.
+  notes: Look for bare rows and frost all the way across the frame. A blue tint alone would leave summer foliage
+    in place.
+  media:
+    - mdl-flow-winter
+  ref: 15_Flow_Plan/out/photos/v4/v4-01d-plate/result_i2i_attempt2.json
+
+- id: flow-ridge-before
+  title: Frame the view from uphill
+  date: 2026-12-19
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit image 1 and keep its exact bright summer La Cote vineyard slope, wide calm pale-blue Lac Leman, very
+    low hazy blue-grey far hills (strictly keeping the far hills as low and flat as image 1, never tall
+    mountains) and pale blue summer sky unchanged. Remove the metal gabarit profile poles and the concrete
+    path completely. In the middle foreground, seen from slightly uphill looking out toward the lake over
+    leafy green vine rows, place the crisp thin horizontal smooth warm-white flat roof plane of the modernist
+    pavilion from image 2 (smooth white render finish with flush dark photovoltaic field inside a clean white
+    margin, zero gravel ballast) positioned high enough in the frame that its straight white front roof fascia
+    rises just above the near lake shoreline, visually blocking and hiding the entire near shore strip and
+    lower third of the water expanse. Full-frame 9:16 documentary photograph edge to edge. Strictly NO tall
+    Alps, NO snowy peaks, NO gravel roof, NO railings, NO people, NO text.
+  notes: The first roofline cuts across the near shore. Keep the far hills as a fixed reference.
+  media:
+    - mdl-flow-ridge-before
+  ref: 15_Flow_Plan/out/photos/a2/a2-09_v02_result.json
+
+- id: flow-ridge-after
+  title: Lower just the roofline
+  date: 2026-12-19
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit this exact photograph and keep the camera position, foreground leafy summer vine rows, sky, wide
+    pale-blue Lac Leman and very low hazy far hills 100 percent unchanged. Move ONLY the smooth warm-white
+    flat pavilion roof plane slightly lower and further downhill into the vineyard slope so that a clean,
+    continuous ribbon of the green lakeside near shore and water edge reappears clearly above the crisp white
+    front roof fascia. Exact same July daylight, same smooth white roof with flush dark photovoltaic field
+    inside its white margin, zero gravel, zero tall Alps. Full-frame 9:16 image edge to edge. No people, no
+    railings, no text.
+  notes: A narrow strip of shore becomes visible above the roof. These pictures illustrate a sightline, without
+    measuring a clearance.
+  media:
+    - mdl-flow-ridge-after
+  ref: 15_Flow_Plan/out/photos/a2/a2-10_result.json
+
+- id: flow-excavation
+  title: Dig the hillside from a fixed viewpoint
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit image 1 keeping the exact camera position, foreground bare vineyard rows, stone wall, Jura woodland
+    backdrop, terrain contours and overcast cold December sky 100 percent unchanged. Inside the exact
+    rectangular 30.6 m plinth footprint shown in image 2, carve a crisp stepped architectural excavation pit
+    directly into the vineyard hillside: raw damp ochre-grey glacial clay retaining benches, neat pale gravel
+    drainage blinding at the base, and a single compact weathered unbranded dark-yellow/grey excavator parked
+    quietly beside the cut edge. Keep surrounding bare vine rows and Jura woodland untouched. Restrained Swiss
+    editorial documentary photography, natural cold December daylight, straight verticals, full-frame 16:9
+    edge to edge. No concrete walls yet, no house, no logos, no branding, no people, no text.
+  notes: The trench is the first frame for a move into the concrete base. Use the tree belt to check the camera.
+  media:
+    - mdl-flow-excavation
+  ref: 15_Flow_Plan/out/photos/a3/a3-12a/result_i2i.json
+
+- id: flow-plinth
+  title: Pour the concrete base
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit image 1 keeping the exact camera position, foreground vineyard rows, stone wall, Jura woodland
+    backdrop and terrain slope 100 percent unchanged. Remove the excavator. Inside the exact excavation
+    footprint matching the lower plinth outline of image 2, show the freshly cast, pale raw board-formed and
+    fair-faced architectural concrete walls of the lower plinth with its deep-set south openings and the raw,
+    EMPTY rectangular 12 x 4 m concrete infinity pool basin (dry raw concrete shell, zero water yet). NO upper
+    pavilion, NO steel columns, NO flat roof, and NO furniture yet; backfilled earth is being graded softly
+    against the rear retaining walls. Crisp early-spring March daylight with pale early buds starting on the
+    vines. Restrained Swiss editorial documentary photography, straight verticals, full-frame 16:9 edge to
+    edge. No water in pool, no roof, no columns, no crane logos, no people, no text.
+  notes: The lower openings now give the next stage something to line up with.
+  media:
+    - mdl-flow-plinth
+  ref: 15_Flow_Plan/out/photos/a3/a3-13a/result_i2i.json
+
+- id: flow-roof
+  title: Put the roof on an open frame
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit image 1 keeping the exact camera position, lower concrete plinth, empty dry rectangular pool shell
+    (no water yet), foreground vineyard contours, stone wall and Jura woodland backdrop 100 percent unchanged.
+    Shift the season smoothly to lush green early-summer June daylight: leafy green vineyard rows and dense
+    summer woodland. Rising above the lower plinth in exact alignment with image 2 are the slender 140 mm
+    round brushed stainless steel columns supporting the thin, perfectly flat 36.6 x 13.8 m architectural roof
+    plane with its 3.0 m overhang and 4.8 m east cantilever, completely OPEN to the air with ZERO glass walls,
+    ZERO window frames and ZERO furniture installed yet (seeing raw empty slab and daylight straight through
+    between the columns). A small green spruce topping-out tree (le bouquet, about 1.5 m tall with subtle
+    white and crimson ribbons) stands lashed to the left west roof corner. Crisp early-summer Swiss daylight,
+    straight verticals, full-frame 16:9 edge to edge. No glass installed, no water in pool, no furniture, no
+    scaffolding banners, no dark plinth, no pitched roof, no people, no text.
+  notes: You can see through the upper floor. Check the roof edge before introducing the glass.
+  media:
+    - mdl-flow-roof
+  ref: 15_Flow_Plan/out/photos/a3/a3-14a/result_i2i.json
+
+- id: flow-glass
+  title: Glaze the empty shell
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit image 1 keeping the exact camera position, pavilion silhouette, flat roof plane, 140 mm stainless
+    columns, lower plinth, foreground vineyard rows, stone wall and Jura woodland backdrop 100 percent
+    unchanged. Remove the small spruce roof tree from image 1 and finish the lower plinth and crisp 300 mm
+    roof fascia in clean warm-white RAL 9010 mineral render matching image 2 (keeping the interior completely
+    empty unfurnished shell and the rectangular infinity pool basin STILL DRY AND EMPTY, zero water yet, zero
+    sofas or tables inside). Two-thirds of the 3.0 m floor-to-ceiling minimal-frame triple-glazed glass panels
+    are now installed around the pavilion catching crisp pale September sky reflections, while one final
+    right-hand east corner bay remains open as a slim unbranded crane jib lowers the last frameless glass pane
+    smoothly on a suction lifter into position. Shift the vineyard foliage gently to warm golden-green
+    September harvest tones in clear late-summer Swiss afternoon daylight; remove loose dirt mounds and grade
+    the turf neatly. Straight verticals, full-frame 16:9 edge to edge. No furniture inside, no water in pool,
+    no logos, no lettering, no people.
+  notes: The faint reflections have to sell the change. The interior is still unoccupied.
+  media:
+    - mdl-flow-glass
+  ref: 15_Flow_Plan/out/photos/a3/a3-15a/result_i2i.json
+
+- id: flow-crane-first
+  title: Glass delivery, first attempt
+  date: 2026-12-19
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Photorealistic documentary photograph, vertical 9:16, in crisp clear September harvest sunlight on the La
+    Cote vineyard slope matching the razor-thin 300 mm warm-white flat roof fascia, slender 140 mm brushed
+    stainless columns and warm-white RAL 9010 plinth of the reference house. A sleek unbranded matte-grey
+    architectural vacuum suction lifter suspended from a steel crane hook holds a single vast 3.0 m wide by
+    3.3 m tall frameless triple-glazed glass panel mid-air just outside the open pavilion roof edge. The clear
+    glass catches a luminous crisp mirror reflection of blue Lac Leman, golden-green September vine leaves,
+    low distant far hills (no tall Alps) and pale autumn sky, so the lake appears suspended inside the glass
+    itself. Behind it stand the crisp white flat roof fascia and slender brushed stainless columns waiting to
+    receive the pane, with warm-white rendered plinth below. Full-frame 9:16 image edge to edge. No crane
+    branding, no logos, no lettering, no people, no dark plinth, no pitched roof.
+  notes: Inspect what is already behind the suspended pane. The construction sequence is further along than the
+    story allows.
+  media:
+    - mdl-flow-crane-first
+  ref: 15_Flow_Plan/out/photos/a3/a3-07_result.json
+
+- id: flow-crane-fix
+  title: Lift a pane beside an unfinished house
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Photorealistic documentary architectural photograph, vertical 9:16, in crisp clear September harvest
+    sunlight on the La Cote vineyard slope, matching the EXACT unfinished empty construction-site state of
+    image 1 (empty unfurnished interior concrete slab, open unglazed bays, raw unfinished terrace edge with NO
+    glass balustrade yet, dry EMPTY raw concrete pool basin below with ZERO water) while keeping the close
+    dramatic composition of image 2. A sleek unbranded architectural 4-cup vacuum suction lifter suspended
+    from a crane hook holds a single vast 3.0 m wide by 3.3 m tall frameless triple-glazed glass panel mid-air
+    just outside the open flat pavilion roof edge. The clear suspended glass catches a luminous crisp mirror
+    reflection of blue Lac Leman, golden-green September vine leaves and pale autumn sky, so the lake appears
+    suspended inside the glass itself. CRITICAL CHRONOLOGY RULES: Behind the suspended pane, the pavilion MUST
+    be an EMPTY raw construction shell under the thin warm-white 300 mm flat roof fascia and slender 140 mm
+    brushed stainless columns [...] bare swept raw concrete floor slab, bare plastered core walls, ZERO dining
+    tables, ZERO chairs, ZERO sofas, ZERO curtains, ZERO interior lighting turned on, ZERO glass terrace
+    balustrade, and ZERO water in the pool (empty dry concrete trough or out of frame below). Raw neat
+    construction site perimeter with golden-green September vineyards and wooded slope behind. Honest
+    documentary photography, straight verticals, full-frame 9:16 edge to edge. No furniture, no pool water, no
+    crane branding, no logos, no lettering, no people, no text.
+  notes: Making the empty shell explicit restores the order of work. Check the pool basin and the unfinished rooms.
+  media:
+    - mdl-flow-crane-fix
+  ref: 15_Flow_Plan/out/photos/a3/a3-07_v02/result_i2i.json
+
+- id: flow-sofa-linen
+  title: Set a neutral linen palette
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Photorealistic architectural interior photograph, vertical 9:16, matching the exact honed pale Jura
+    limestone 900 x 600 mm floor, tailored square-edged pale oat-linen 4.4 m low sofa, minimal
+    floor-to-ceiling glazing and warm late-afternoon Swiss light of the reference image. Close three-quarter
+    editorial framing of the east arm and seating corner of the long low sofa facing the south glass wall and
+    shimmering Lac Leman beyond: draped casually across the crisp square sofa arm is a tactile unbleached
+    heavy Belgian linen throw, paired with two clean square cushions in raw chalk-white linen and warm pale
+    oat boucle. Quiet architectural monochrome warmth, natural fabric weave and creases, soft western
+    afternoon light across the stone floor. Full-frame 9:16 edge to edge. No extra furniture, no heavy black
+    mullions, no people, no text or labels.
+  notes: Look at the throw and cushion covers. The folds and seams give a reference for the next two alternatives.
+  media:
+    - mdl-flow-sofa-linen
+  ref: 15_Flow_Plan/out/photos/a4/a4-01/result_i2i.json
+
+- id: flow-sofa-rust
+  title: Change linen accents to terracotta
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit this exact photograph and keep the camera position, pale oat-linen sofa geometry, honed Jura
+    limestone floor, minimal glass wall, lake glimmer and warm late-afternoon Swiss light 100 percent
+    unchanged. Replace ONLY the throw and the two cushions with Palette B: a matte muted terracotta-clay woven
+    merino wool throw folded and draped across the square sofa arm, paired with one muted burnt-walnut raw
+    silk cushion and one pale warm sand-linen cushion. Restrained architectural warmth, tactile natural fabric
+    weaves, never bright or oversaturated. Full-frame 9:16 edge to edge. No people, no text, no labels.
+  notes: The warmth comes from the textile accents. Use the floor joints and window frame to check for
+    unintended changes.
+  media:
+    - mdl-flow-sofa-rust
+  ref: 15_Flow_Plan/out/photos/a4/a4-02/result_i2i.json
+
+- id: flow-sofa-slate
+  title: Cool the sofa palette with slate
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit this exact photograph and keep the camera position, pale oat-linen sofa geometry, honed Jura
+    limestone floor, minimal glass wall, lake glimmer and warm late-afternoon Swiss light 100 percent
+    unchanged. Replace ONLY the throw and the two cushions with Palette C: a deep lake-slate blue brushed
+    cashmere-wool throw draped across the square sofa arm, paired with one muted alpine-sage linen cushion and
+    one soft charcoal-grey woven wool cushion echoing Lac Leman in winter. Restrained architectural palette,
+    tactile natural weaves. Full-frame 9:16 edge to edge. No people, no text, no labels.
+  notes: Compare how the blue fabric picks up the lake colour through the glass.
+  media:
+    - mdl-flow-sofa-slate
+  ref: 15_Flow_Plan/out/photos/a4/a4-03/result_i2i.json
+
+- id: flow-polished
+  title: Polished Jura limestone
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Photorealistic architectural material photograph, vertical 9:16, matching the warm pale beige Jura
+    limestone colour palette and natural fossil mineral veining of the floor in the reference image. Looking
+    down at a 45-degree angle across a large 900 x 600 mm pale beige Jura limestone floor slab finished in a
+    high-gloss mirror polish that throws a sharp bright specular glare and crisp reflection of a tall winter
+    sky window across its slick glassy surface, with a few stray droplets of clear water beading cleanly on
+    the polished stone. One clean straight 2 mm grout joint runs across the frame between adjacent slabs.
+    Crisp raking winter daylight, macro architectural editorial precision, full-frame 9:16 edge to edge. No
+    feet, no hands, no people, no tools, no text.
+  notes: The window reflection cuts across the stone. Watch its edge to judge the apparent shine.
+  media:
+    - mdl-flow-polished
+  ref: 15_Flow_Plan/out/photos/a4/a4-04/result_i2i.json
+
+- id: flow-honed
+  title: Honed Jura limestone
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit this exact photograph and keep the camera angle, slab dimensions, pale beige Jura limestone fossil
+    veining, 2 mm grout joints, raking winter window light direction and small clear water droplets 100
+    percent unchanged. Change ONLY the surface finish from glossy mirror polish to smooth velvety matte HONED
+    Jura limestone: completely eliminate the sharp glossy mirror window reflection and replace it with a soft,
+    calm, diffused satin-matte sheen with zero mirror glare and a quiet chalky-silky mineral grip, with the
+    small water droplets resting softly on the matte stone. Full-frame 9:16 edge to edge. No feet, no hands,
+    no people, no text.
+  notes: The window is harder to recognise in the softer reflection.
+  media:
+    - mdl-flow-honed
+  ref: 15_Flow_Plan/out/photos/a4/a4-05/result_i2i.json
+
+- id: flow-brushed
+  title: Brushed Jura limestone
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit this exact photograph and keep the camera angle, slab dimensions, pale beige Jura limestone tone, 2
+    mm grout joints, raking winter window light direction and small clear water droplets 100 percent
+    unchanged. Change ONLY the surface finish from smooth honed stone to finely bush-hammered and brushed
+    exterior Jura limestone with crisp, tactile micro-pitted and finely chiselled anti-slip mineral grain
+    casting tiny crisp dry micro-shadows across the pale stone in the raking side light (distinctly coarser,
+    drier and more textured than honed limestone). Full-frame 9:16 edge to edge. No feet, no hands, no people,
+    no text.
+  notes: Compare the grain across the patch of light. These are visual studies, not measured material samples.
+  media:
+    - mdl-flow-brushed
+  ref: 15_Flow_Plan/out/photos/a4/a4-06/result_i2i.json
+
+- id: flow-brief-v2-01
+  title: Motion brief · Turn a window into a mirror
+  date: 2026-12-20
+  tools:
+    - google-flow
+  model: Omni 1.2 · planning brief
+  prompt: >
+    Full-frame image filling the entire frame edge to edge, no bars, no border. Completely locked-off tripod
+    architectural camera, zero camera movement. Smooth continuous time-lapse transition from bright afternoon
+    daylight (start frame) to deep civil dusk (end frame): the sky and Lac Leman deepen gradually from clear
+    pale blue to rich twilight cobalt, distant Mont Blanc catches a whisper of pink alpenglow, subtle warm
+    interior light rises softly inside the room, and the clear floor-to-ceiling glass gradually picks up a
+    quiet mirror reflection of the room. Every column, floor slab joint, sofa outline and horizon line remains
+    100 percent locked in place. No people, no text, no music.
+  notes: The brief starts and ends with different light. In production the daylight image was made by editing
+    the dusk frame. This is the written plan, not a transcript of the final generation call.
+  media:
+    - mdl-flow-day-film
+    - mdl-flow-day
+    - mdl-flow-dusk
+  ref: 15_Flow_Plan/asset_data.py, V2-01
+
+- id: flow-brief-v2-07
+  title: Motion brief · Fit glass between fixed columns
+  date: 2026-12-21
+  tools:
+    - google-flow
+  model: Omni 1.2 · planning brief
+  prompt: >
+    Full-frame 9:16 vertical image filling the entire frame edge to edge, no bars, no border. Locked-off
+    camera looking up at the open pavilion roof and slender stainless columns above the leafy vines (start
+    frame). One by one, crystal-clear 3.0 m floor-to-ceiling glass panes settle cleanly between the columns
+    until the pavilion gleams weathertight under its thin white roof line in golden September light (end
+    frame). Columns, white plinth and roof fascia stay completely rigid. No people, no text, no music.
+  notes: The brief specifies portrait. The finished study here is landscape. Choose the frame shape before
+    reusing the instruction. This is the written plan, not a transcript of the final generation call.
+  media:
+    - mdl-flow-roof-film
+    - mdl-flow-roof
+    - mdl-flow-glass
+  ref: 15_Flow_Plan/asset_data.py, V2-07
+
+- id: flow-brief-v3-07
+  title: Motion brief · Move past a pivot door
+  date: 2026-12-23
+  tools:
+    - google-flow
+  model: Omni 1.2 · planning brief
+  prompt: >
+    Full-frame 9:16 vertical image filling the entire frame edge to edge, no bars, no border. Smooth unhurried
+    architectural glide forward past the edge of a tall natural-oiled European oak pivot front door swinging
+    gently open into the calm 2.3 m plaster entrance hall, revealing the bright 3.3 m living pavilion and calm
+    blue Lac Leman straight ahead. Clean warm-white plaster, honed Jura limestone floor, crisp 10 mm shadow
+    gaps, zero wobble. No hands, no people, no text, no music.
+  notes: Two entrance angles share this planning brief. Check the glazing for reflections when the camera passes
+    the door. This is the written plan, not a transcript of the final generation call.
+  media:
+    - mdl-flow-entrance-study
+    - mdl-flow-pivot
+  ref: 15_Flow_Plan/asset_data.py, V3-07
+  approval: needed
+  approval_reason: Working study from the next batch, outside the version 19 inventory.
+
+- id: flow-brief-v4-03
+  title: Motion brief · Four close-ups of a material junction
+  date: 2026-12-23
+  tools:
+    - google-flow
+  model: Omni 1.2 · planning brief
+  prompt: >
+    Full-frame 16:9 image filling the entire frame edge to edge, no bars, no border. Slow, contemplative macro
+    architectural camera study (4 clips): (1) flush indoor-outdoor threshold where honed 900 x 600 mm Jura
+    limestone passes seamlessly beneath a minimal glass track in raking afternoon sun; (2) slender 140 mm
+    brushed stainless steel round column catching subtle moving ripples of reflected lake light; (3) matte
+    natural-oiled European oak handleless joinery meeting warm-white RAL 9010 mineral render at a crisp 10 mm
+    shadow gap; (4) soft slow clouds drifting across a frameless square rooflight washing a smooth white
+    plaster wall in calm north light. Pure Swiss tectonic craft, no hands, no people, no text, no music.
+  notes: The plan groups four moves. Compare the threshold and the rooflight, then isolate the one movement
+    needed for your shot. This is the written plan, not a transcript of the final generation call.
+  media:
+    - mdl-flow-rooflight-study
+    - mdl-flow-macro
+  ref: 15_Flow_Plan/asset_data.py, V4-03
+  approval: needed
+  approval_reason: Working study from the next batch, outside the version 19 inventory.
+
+- id: flow-brief-v4-04
+  title: Motion brief · Establish a lakeside location in four shots
+  date: 2026-12-23
+  tools:
+    - google-flow
+  model: Omni 1.2 · planning brief
+  prompt: >
+    Full-frame 16:9 image filling the entire frame edge to edge, no bars, no border. Honest, restrained Swiss
+    landscape cinematography on La Cote above Rolle (4 clips): (1) pale morning mist rising slowly off
+    terraced vineyards 100 m above mirror-calm Lac Leman; (2) long telephoto view across 14.4 km of still dusk
+    water toward the low hazy Chablais ridge with only the tiny white dome of Mont Blanc glowing soft pink on
+    axis; (3) quiet autumn rain shower drifting far across the distant French shore under soft slate clouds;
+    (4) low golden late-afternoon light grazing dry-stone vineyard walls and pruned vine rows above the lake.
+    Keep mountains honestly low and distant (never huge Alps). No buildings, no villages, no boats close up,
+    no people, no text, no music.
+  notes: The first three studies show different ways of placing a viewer beside the lake. The fourth shot is
+    part of the plan. This is the written plan, not a transcript of the final generation call.
+  media:
+    - mdl-flow-mist-study
+    - mdl-flow-ridge-study
+    - mdl-flow-rain-study
+  ref: 15_Flow_Plan/asset_data.py, V4-04
+  approval: needed
+  approval_reason: Working study from the next batch, outside the version 19 inventory.

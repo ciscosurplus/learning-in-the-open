@@ -4,7 +4,7 @@ summary: Type “voiceover” and a shelf of 26 tools becomes a choice of two. T
 kind: website
 status: live
 started: 2026-12-08
-updated: 2026-12-18
+updated: 2026-12-23
 order: 6
 # The live site sits behind a login (HTTP basic auth on Coolify), so the link
 # asks for a password and only Gray can open it.

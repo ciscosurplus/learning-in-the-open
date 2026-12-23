@@ -59,3 +59,112 @@
     The October still was made on a different service with the anchor, this vertical reference and
     the loft still attached, and the identity invariants pasted word for word. The check found the
     freckles, hazel eyes, copper-brown hair and hoops matching on the first call.
+
+# December 2026 field notes
+- id: mv-ep12-soil-compare
+  title: Where should the wet seam appear?
+  kind: first-vs-final
+  before: mv-ep12-first
+  after: mv-ep12-fix
+  before_label: Repeated layers
+  after_label: One wet seam
+  note: The first prompt described the whole sequence of layers without saying where each run began. The retry
+    assigned a different stretch to each channel. Count the dark bands before and after.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep13-curtain-compare
+  title: Can you see through the curtain?
+  kind: other
+  before: mv-ep13-a
+  after: mv-ep13-c
+  before_label: A · Sheer linen
+  after_label: C · Lined wool
+  note: Look for the line of the balcony rail through the fabric. The prompt holds the framing, rail and light
+    steady and specifies what must disappear behind the wool.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep13-weave-compare
+  title: How much view does the oat fabric keep?
+  kind: other
+  before: mv-ep13-a
+  after: mv-ep13-b
+  before_label: A · Sheer linen
+  after_label: B · Heavy oat
+  note: Track the far shore across the pleats. Heavier cloth softens the light and takes away much of the view.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep14-shore-compare
+  title: What did the enlarger add to the lake?
+  kind: first-vs-final
+  before: mv-ep14-first
+  after: mv-ep14-fix
+  before_label: Paid enlargement
+  after_label: Rebuilt from source
+  note: The island looks convincing in both. The clue is far away, through the left window. A headland and town
+    appeared during enlargement. The fix used the original for the view and kept only fine detail elsewhere.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep15-floor-compare
+  title: How many floors can you see from the road?
+  kind: other
+  before: mv-ep15-road
+  after: mv-ep15-cut
+  before_label: Road view
+  after_label: Section
+  note: The cutaway shows a lower level hidden by the slope. The two views explain the change in height without
+    asking a model to invent the rooms.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep16-noon-compare
+  title: Where does the sun land at noon?
+  kind: other
+  before: mv-ep16-dec
+  after: mv-ep16-jun
+  before_label: December
+  after_label: June
+  note: The camera stays above the sofa. In December the light travels 4.9 metres into the model. In June it
+    stops outside the glass. The original winter render had afternoon shadows, so these frames came from the
+    walkthrough.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep17-corners-compare
+  title: Can four marks predict the roofline?
+  kind: other
+  before: mv-ep17-poles
+  after: mv-ep17-house
+  before_label: Four poles
+  after_label: Finished house
+  note: Try to land the line on one corner. The generated posts originally marked a diamond. Projecting the four
+    roof corners through the camera brought them within about two pixels of the rendered roof.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep17-ghost-compare
+  title: From a ghost outline to the finished villa
+  kind: other
+  before: mv-ep17-ghost
+  after: mv-ep17-house
+  before_label: Transparent outline
+  after_label: Solid roof
+  note: Use the near corner to judge the transition. The house appears on the same slope because the drawing and
+    the render share a camera.
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- id: mv-ep16-glitter-compare
+  kind: before-after-feedback
+  title: What else moved when we asked for a little more sunlight?
+  before: mv-ep16-d2-frame
+  after: mv-ep16-d4-frame
+  before_label: Light and water
+  after_label: Water and vines
+  note: Both frames are four seconds into a five-second draft. Compare the sofa and the shaded stone, then play
+    the two clips from their prompts. The retry explicitly holds brightness and colour constant.
+  approval: needed
+  approval_reason: Episode 16 production study for private review.

@@ -1,0 +1,46 @@
+# December 2026 field notes
+- id: golf-drill-1
+  title: First test profile, Start gate
+  kind: image
+  file: media/golf-coach/golf-drill-1.jpg
+  thumb: media/golf-coach/golf-drill-1-thumb.jpg
+  width: 846
+  height: 1600
+  original: Local browser capture with synthetic data from ~/Downloads/golf-coach/tests/fixture.js
+  date: 2026-12-23
+  tools:
+    - playwright
+  caption: The practice heading and first weekly task are for the selected test player.
+  approval: needed
+  approval_reason: Private app, shown only with the synthetic test fixture.
+
+- id: golf-drill-2
+  title: Second test profile, Brush the line
+  kind: image
+  file: media/golf-coach/golf-drill-2.jpg
+  thumb: media/golf-coach/golf-drill-2-thumb.jpg
+  width: 846
+  height: 1600
+  original: Local browser capture with synthetic data from ~/Downloads/golf-coach/tests/fixture.js
+  date: 2026-12-23
+  tools:
+    - playwright
+  caption: The active player, exercise and weekly list change together. The screen layout stays fixed.
+  approval: needed
+  approval_reason: Private app, shown only with the synthetic test fixture.
+
+- id: golf-drill-rehearsal
+  title: Rehearsal before device access
+  kind: image
+  file: media/golf-coach/golf-drill-rehearsal.jpg
+  thumb: media/golf-coach/golf-drill-rehearsal-thumb.jpg
+  width: 846
+  height: 1600
+  original: Local browser capture with synthetic data from ~/Downloads/golf-coach/tests/fixture.js
+  date: 2026-12-23
+  tools:
+    - playwright
+  caption: The cost, duration and limits of the session appear before the permission control. No microphone or
+    camera was used for this demonstration.
+  approval: needed
+  approval_reason: Private app, shown only with the synthetic test fixture.

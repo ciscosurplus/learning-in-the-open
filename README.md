@@ -10,13 +10,13 @@ For each piece of work it keeps:
 
 It also builds a website, deployed on Coolify at https://lab.ngnc.net behind a login, that shows the examples and the learning behind them.
 
-Sources it draws on (each stays in its own project, untouched): Maison du Lac, Film Studio and the Chippy and Tinker film, Tools Home (Toolbox), Meraki Espresso, Kuća Adria and its Living Version, the Mara Veyre series and the Muse DJ sets.
+Sources it draws on (each stays in its own project, untouched): Maison du Lac, Film Studio and the Chippy and Tinker film, Tools Home (Toolbox), Meraki Espresso, the Golf Coach app with synthetic test profiles, Kuća Adria and its Living Version, the Mara Veyre series and the Muse DJ sets.
 
 Private repository. Nothing here goes public until Gray approves it.
 
 ## Explore the library
 
-Each project opens with a short exercise. Compare two frames, reveal the lesson, then follow the steps or copy the prompt. The homepage filters projects by subject. Use the slash key to search across projects, lessons, comparisons, prompts and tools. Bookmarks are local to the browser.
+Each project opens with a short exercise. Compare two frames, reveal the lesson, then follow the steps or copy the prompt. The homepage filters projects by subject. The [prompt library](https://lab.ngnc.net/prompts/) lets you search the wording, filter by tool or project and open related comparisons. Use the slash key to search across projects, lessons, comparisons, prompts and tools. Bookmarks are local to the browser.
 
 The full 2:06 Chippy and Tinker edition and the 44-second final cut include the original family dedications and spoken greetings, approved for the login-protected site. Keep personal names out of text, prompts, captions and filenames. Both films and their WebVTT tracks stay out of the public build. Source masters and local preview copies stay outside the repository.
 

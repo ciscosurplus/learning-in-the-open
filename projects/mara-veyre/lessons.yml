@@ -162,3 +162,106 @@
     after saving. Each queued episode now needs the label checked on mobile before it goes out.
   tools: [instagram]
   ref: ~/Downloads/maison-du-lac/10_Creator/MDL_CR_Posting_Log.md
+
+# December 2026 field notes
+- date: 2026-12-18
+  kind: worked
+  title: Listen for the gaps before changing a voice
+  body: The pitch of the approved sample was close to the first cut. Matching pauses and reusing the performance
+    changed the delivery without a new voice identity.
+  tools:
+    - elevenlabs
+    - heygen
+    - ffmpeg
+  ref: 10_Creator/episodes/ep10/build/README.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-18
+  kind: worked
+  title: Let the other person ask the first awkward question
+  body: The seller asks why anyone would wait a year. That line gives the next sentence a job to do and makes
+    the offer easier to follow.
+  tools:
+    - elevenlabs
+  ref: 10_Creator/episodes/ep11/build/README.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-19
+  kind: failed
+  title: Count the repeated features in a generated diagram
+  body: The first soil tray repeated the wet layer in every channel. State how many times a feature should occur
+    and give its exact location.
+  tools:
+    - nano-banana
+  ref: 10_Creator/MDL_CR_Production_lessons_v01.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-19
+  kind: worked
+  title: Listen past the last syllable
+  body: The final word was cut short in the source take. A 90 millisecond fade fixed the ending without another
+    generation. Check the raw take first.
+  tools:
+    - ffmpeg
+  ref: 10_Creator/MDL_CR_Production_lessons_v01.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-20
+  kind: cost
+  title: Pay for a new ending once
+  body: The opening read used 258 ElevenLabs credits. Replacing only the final question took 56 more. Include
+    the preceding line for context and listen for a change of tone at the join.
+  tools:
+    - elevenlabs
+  ref: 10_Creator/MDL_CR_Production_lessons_v01.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-20
+  kind: failed
+  title: Check the horizon after enlargement
+  body: The room passed a coarse check. A closer look at the window revealed a new headland and town. Keep the
+    original view inside a mask and check a crop at full size.
+  tools:
+    - higgsfield
+  ref: 10_Creator/MDL_CR_Production_lessons_v01.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-20
+  kind: worked
+  title: Hold the camera while a graphic moves
+  body: When the camera followed the moving line it stayed under its own caption. Holding the shot let the line
+    cross the picture and reveal the lower floor.
+  tools:
+    - ffmpeg
+  ref: 10_Creator/MDL_CR_Production_lessons_v01.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-21
+  kind: failed
+  title: The name of a render cannot tell you the time
+  body: The shadows in the winter image pointed to afternoon. When a line of narration names a time, render that
+    time from the model and keep the same viewpoint for both seasons.
+  tools:
+    - threejs
+    - playwright
+  ref: 10_Creator/MDL_CR_Production_lessons_v01.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-21
+  kind: worked
+  title: Let the same camera place the outline and the roof
+  body: Mark the four roof corners in model coordinates, then project them into the frame. The roof met the
+    outline to within about two pixels. Leave out heights where the ground level is uncertain.
+  tools:
+    - blender
+  ref: 10_Creator/MDL_CR_Production_lessons_v01.md
+  approval: needed
+  approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.

@@ -219,3 +219,37 @@ if (task) {
   });
   filterTools();
 }
+
+const promptFilters = select('.prompt-filters');
+if (promptFilters) {
+  const params = new URLSearchParams(location.search);
+  const fields = ['q', 'project', 'tool'].map(name => promptFilters.elements.namedItem(name));
+  const entries = all('.prompt-index > li').map(item => ({
+    item, text: normal(item.textContent), tools: item.dataset.tools.split(' '),
+  }));
+  for (const field of fields) field.value = params.get(field.name) || '';
+  function showPrompts() {
+    const [search, project, tool] = fields.map(f => f.value.trim());
+    const words = normal(search).split(/\s+/);
+    let count = 0;
+    for (const {item, text, tools} of entries) {
+      item.hidden = Boolean((project && item.dataset.project !== project) ||
+        (tool && !tools.includes(tool)) || !words.every(word => text.includes(word)));
+      if (!item.hidden) count++;
+    }
+    promptFilters.querySelector('[role=status]').textContent = count
+      ? `Showing ${count} of ${entries.length} prompts`
+      : 'No matching prompts. Try fewer words or clear the filters.';
+    const url = new URL(location.href);
+    for (const field of fields) {
+      if (field.value.trim()) url.searchParams.set(field.name, field.value.trim());
+      else url.searchParams.delete(field.name);
+    }
+    history.replaceState(null, '', url);
+  }
+  promptFilters.addEventListener('input', showPrompts);
+  promptFilters.addEventListener('submit', e => e.preventDefault());
+  promptFilters.addEventListener('reset', () => queueMicrotask(showPrompts));
+  promptFilters.hidden = false;
+  showPrompts();
+}

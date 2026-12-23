@@ -109,3 +109,26 @@
   detail: The December update added Genspark, recorded the end date for CapCut Pro and separated the cloud balance from recurring allowances. We tried “voiceover” in the updated catalogue and got two matches from 26 tools. The screen previews hide personal plan badges.
   media: [th-tools-home, th-voiceover]
   ref: src/data/tools.yaml
+
+# December 2026 field notes
+- date: 2026-12-18
+  title: Replaced the keyword test in Auto with a question about intent
+  tools:
+    - gemini
+    - claude
+  model: Gemini Decision 2
+  detail: Gemini Decision 2 receives at most two user messages. A quick question goes to Haiku, a complex one to
+    Sonnet. If the router has no answer after one second, the local word list takes over.
+  prompt: th-decide
+  media: []
+  ref: server/router.mjs
+
+- date: 2026-12-23
+  title: Ran the local word list over the labelled test questions
+  tools: []
+  detail: The original split has 20 tuning questions and 40 test questions. On the test split, the word list
+    matched 21 of 24 ordinary labels and missed all 16 deliberately tricky ones. Only the local baseline was
+    run for this check.
+  prompt: th-criteria
+  media: []
+  ref: test/routing-questions.json

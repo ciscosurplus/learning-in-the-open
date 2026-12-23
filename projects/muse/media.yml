@@ -56,3 +56,51 @@
   duration: 20
   approval: needed
   approval_reason: Shows Gray at the decks with the Muse avatar.
+
+# December 2026 field notes
+- id: muse-zanzibar
+  title: Zanzibar funky house DJ mashup
+  kind: video
+  file: media/muse/muse-zanzibar.mp4
+  thumb: media/muse/muse-zanzibar-poster.jpg
+  original: ~/Downloads/zanzibar-funky-house-dj-mashup.mp4
+  width: 1280
+  height: 720
+  duration: 20
+  date: 2026-12-22
+  tools:
+    - muse
+  caption: A beach gathering at sunset. Watch the stage, the people nearest the decks and the open water when
+    the camera pulls back.
+  approval: needed
+  approval_reason: Shows Gray at the decks with Muse.
+
+- id: muse-ibiza-sunset-wide
+  title: Ibiza at 18.5 seconds
+  kind: image
+  file: media/muse/muse-ibiza-sunset-wide.jpg
+  thumb: media/muse/muse-ibiza-sunset-wide-thumb.jpg
+  width: 1280
+  height: 720
+  original: ibiza-sunset-dj-set.mp4, 18.5 s in the web cut
+  date: 2026-12-18
+  tools:
+    - muse
+  caption: The stage spans most of the horizon and the audience fills the foreground.
+  approval: needed
+  approval_reason: Shows Gray at the decks with Muse.
+
+- id: muse-zanzibar-wide
+  title: Zanzibar at 18.5 seconds
+  kind: image
+  file: media/muse/muse-zanzibar-wide.jpg
+  thumb: media/muse/muse-zanzibar-wide-thumb.jpg
+  width: 1280
+  height: 720
+  original: zanzibar-funky-house-dj-mashup.mp4, 18.5 s in the web cut
+  date: 2026-12-22
+  tools:
+    - muse
+  caption: The DJs stand among a small semicircle of guests and the beach takes up much of the frame.
+  approval: needed
+  approval_reason: Shows Gray at the decks with Muse.

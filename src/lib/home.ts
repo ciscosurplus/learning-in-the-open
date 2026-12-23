@@ -70,11 +70,18 @@ export const exercises: Record<string, Exercise> = {
     answer: 'The pavilion shortened from 30.6 to 25.8 metres and the family room disappeared from the west end. The camera stayed fixed, so the change in footprint is visible.',
     tryIt: 'Save your camera position before revising a model. Render the same untextured view after the edit and mark what moved before paying for polished pictures.',
   },
+  'golf-coach': {
+    topic: 'Web & apps', title: 'Test an AI coach with two sample players',
+    prompt: 'golf-cue', comparison: 'golf-active-player',
+    question: 'Which parts of the plan should change?',
+    answer: 'Look at the selected player, the main drill and the first task of the week. All three change together. The login and the navigation stay the same.',
+    tryIt: 'Use two fictional profiles with different goals. Switch between them and check the plan before you record a result. A correct name can hide an old recommendation.',
+  },
   muse: {
-    prompt: 'ibiza-sunset-dj-set', image: 'muse-ibiza-sunset',
+    prompt: 'zanzibar-dj-set', image: 'muse-zanzibar-wide',
     topic: 'Film', title: 'Direct a DJ set with a one-line brief',
-    question: 'What fits in the frame at the drop?',
-    answer: 'At ten seconds the portrait shot closes in on Muse. The wide Ibiza shot has room for both DJs and the confetti, then opens out to the crowd. The follow-up prompt left the shape of the frame open.',
+    question: 'How close are the DJs to the crowd?',
+    answer: 'The portrait shot keeps you in the booth. Ibiza puts the DJs on a stage above a sea of hands. In Zanzibar a few guests stand beside the decks. Both beach sets are wide, yet they feel very different.',
     tryIt: 'Name the venue, time of day, crowd, performers and frame shape in one sentence. Change only the venue for the second take and check the framing.',
   },
 };

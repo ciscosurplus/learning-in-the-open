@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import Elided from '../components/Elided.astro';
+import Save from '../components/Save.astro';
+import { getSite } from '../lib/content';
+import { count, day } from '../lib/format';
+
+const site = getSite();
+const projects = site.projects.filter(p => p.prompts.length);
+const entries = projects.flatMap(project => project.prompts.map(pr => {
+  const picture = pr.media.map(id => site.media.get(id)).find(Boolean);
+  const pairs = project.comparisons.filter(c => pr.media.includes(c.before) || pr.media.includes(c.after));
+  const href = `/projects/${project.slug}/#prompt-${pr.id}`;
+  const tools = pr.tools.map(id => site.tool(id).name).join(', ');
+  return {project, pr, picture, pairs, href, tools};
+})).sort((a,b) => b.pr.date.localeCompare(a.pr.date));
+const toolIds = new Set(entries.flatMap(e => e.pr.tools));
+---
+<Base title="Prompt library | Learning in the Open" current="prompts" description="Explore the wording behind each shot, compare different attempts and copy a prompt for your own work.">
+  <section class="hero page-head lessons-head" data-enter aria-labelledby="prompt-heading">
+    <div class="wrap">
+      <p class="kicker">{count(entries.length,'prompt')} from {count(projects.length,'project')}</p>
+      <h1 id="prompt-heading">Prompt library</h1>
+      <p>Open a prompt to copy it or compare the results. An ellipsis in brackets marks an omitted passage.</p>
+    </div>
+  </section>
+  <section class="section" id="all" aria-label="All prompts">
+    <div class="wrap">
+      <form class="filters prompt-filters" hidden aria-label="Filter prompts">
+        <div class="filters__row">
+          <div class="field">
+            <label for="prompt-search">Search wording, notes or models</label>
+            <input id="prompt-search" name="q" type="search" placeholder="Try curtain, camera or Seedance" />
+          </div>
+          <div class="field">
+            <label for="prompt-project">Project</label>
+            <select id="prompt-project" name="project">
+              <option value="">Every project</option>
+              {projects.map(p => <option value={p.slug}>{p.title}</option>)}
+            </select>
+          </div>
+          <div class="field">
+            <label for="prompt-tool">Tool</label>
+            <select id="prompt-tool" name="tool">
+              <option value="">Every tool</option>
+              {site.tools.filter(t => toolIds.has(t.id)).map(t => <option value={t.id}>{t.name}</option>)}
+            </select>
+          </div>
+          <button class="filters__reset" type="reset">Clear filters</button>
+        </div>
+        <p class="filters__status" role="status"></p>
+      </form>
+      <ul class="prompt-index">
+        {entries.map(({project, pr, picture, pairs, href, tools}) => (
+          <li data-project={project.slug} data-tools={pr.tools.join(' ')}>
+            <details>
+              <summary>
+                {picture && <img src={picture.thumb} alt="" width="104" height="76" loading="lazy" />}
+                <span class="prompt-info">
+                  <span class="kicker">{project.title} · {day(pr.date)}</span>
+                  <strong>{pr.title}</strong>
+                  <span class="muted">{[pr.model,tools].filter(Boolean).join(' · ')}</span>
+                </span>
+              </summary>
+              <div class="prompt-body">
+                <pre class="promptcard__text"><Elided text={pr.prompt}/></pre>
+                {pr.notes && <p>{pr.notes}</p>}
+                <button type="button" class="ink-button" data-copy hidden>Copy prompt</button>
+                <a class="plain-link" href={href}>View in project ↗</a>
+                {pairs.map(c => <a class="prompt-related" href={`/compare/#${c.id}`}>Compare · {c.title} →</a>)}
+              </div>
+            </details>
+            <Save href={href} title={pr.title} />
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>

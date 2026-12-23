@@ -1,21 +1,24 @@
 slug: mara-veyre
 title: Mara Veyre
 summary: >-
-  An openly AI character, Mara Veyre, documents a fictional glass house build above Lake Geneva
-  under real Swiss rules, one decision per episode on Instagram. Nine episodes made between
-  October and December 2026 settled a repeatable pipeline: one text-only identity anchor, a
-  designed voice, lip-sync driven by the finished voice track and every word on screen added in
-  the edit.
+  Mara Veyre is a fictional presenter following the build of a glass house above Lake Geneva.
+  Across 17 episodes the focus shifts from the presenter to the house. See how a soil sample,
+  three curtains and a row of poles became stories for a phone screen.
+public:
+  title: Mara Veyre
+  summary: >-
+    An AI presenter documents a fictional glass house above Lake Geneva. The early episodes
+    explore character continuity, voice design, lip-sync and words added in the edit.
 kind: creator-series
 status: live
 started: 2026-09-24
-updated: 2026-12-17
+updated: 2026-12-21
 order: 8
 live_url: https://www.instagram.com/maraveyre/
 source:
   - ~/Downloads/maison-du-lac/10_Creator
 repo: ciscosurplus/mara-veyre
-tools: [codex, elevenlabs, heygen, higgsfield, nano-banana, claude, claude-code, gemini, antigravity, ffmpeg, instagram, tiktok]
+tools: [google-flow, threejs, playwright, blender, codex, elevenlabs, heygen, higgsfield, nano-banana, claude, claude-code, gemini, antigravity, ffmpeg, instagram, tiktok]
 cover: mv-mara-anchor
 approval: none
 approval_reason: ""

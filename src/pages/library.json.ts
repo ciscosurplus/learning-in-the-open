@@ -15,7 +15,7 @@ export function GET() {
     });
     for (const pr of p.prompts) rows.push({
       href: url + '#prompt-' + pr.id, title: pr.title, group: 'Prompt · ' + p.title,
-      keywords: [pr.model, ...pr.tools.map(t => site.tool(t).name)].join(' '),
+      keywords: [pr.model, pr.prompt, pr.notes, ...pr.tools.map(t => site.tool(t).name)].join(' '),
     });
     for (const c of p.comparisons) rows.push({
       href: url + '#' + c.id, title: c.title, group: 'Comparison · ' + p.title, keywords: c.note ?? '',

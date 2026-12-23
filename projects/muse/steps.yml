@@ -19,3 +19,17 @@
   tools: [muse]
   detail: The Muse app saved the video to Photos as ibiza-sunset-dj-set.mp4 (34.2 MB) at 09:42. Asked how much video quota was left, Muse said video has no separate quota and draws on the general weekly limit.
   ref: Photos library asset 5126CDC0-20CB-495A-834D-2E32EB486B72 (ibiza-sunset-dj-set.mp4)
+
+# December 2026 field notes
+- date: 2026-12-22
+  title: Moved the DJ set to a small beach gathering
+  tools:
+    - muse
+  detail: The request at 20:28 asked for a smaller gathering in Zanzibar and nineties funky house. Muse returned
+    the 20-second cut at 20:33. We matched the wide shots from this and the Ibiza set at 18.5 seconds.
+  prompt: zanzibar-dj-set
+  media:
+    - muse-zanzibar
+    - muse-ibiza-sunset-wide
+    - muse-zanzibar-wide
+  ref: Muse chat, 22 December 2026, 20:28 to 20:33 UK
