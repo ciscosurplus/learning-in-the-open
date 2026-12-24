@@ -1,0 +1,179 @@
+- id: par-contract
+  title: Give each worker their own folders
+  date: 2026-12-24
+  tools: [codex, antigravity, claude]
+  model: Shared brief, read by all three
+  prompt: |-
+    Each area belongs to one worker. Do not edit another area; ask the coordinator.
+
+    - **Engine** owns `src/`, `test/`, `package.json`, `Dockerfile`, build files, `README.md`.
+    - **Art** owns `public/art/`, `public/fonts/`, `design/`.
+    - **Script and voice** owns `content/`, `public/voice/`, `tools/voice/`.
+    - **Everyone** adds a section to their own file in `credits/` (`credits/engine.md`, `credits/art.md`, `credits/voice.md`, `credits/film.md`): what made each asset, and proof it was free.
+
+    [...]
+
+    Content files (JSON arrays):
+
+    - `content/tall-tales.json`: `{id:"tt-001", prompt (with ____), answer, alsoAccept:[], decoys:[3], sourceUrl, kidFriendly:true}`. Decoys fill the list when there are few players or somebody runs out of time.
+    - `content/drawings.json`: `{id:"dr-001", title, decoys:[3]}`
+    - `content/numbers.json`: `{id:"nu-001", question, answer, unit, min, max, step, reveal, sourceUrl}`
+    - `content/jokes.json`: `{id:"joke-01", setup, punchline}`
+    - `content/lines.json`: `{id, text, spoken}` where `spoken` is optional respelling for the voice
+    - `public/voice/<id>.m4a` for every line, joke, tall tale prompt and number question, and `public/voice/manifest.json` as `{ "<id>": {"file": "...", "ms": 1234} }`
+  notes: Three jobs ran at once from this. Exact file names and data shapes meant the engine could load stand-in
+    content until the paintings and voice arrived. The cuts are lists of art files, screens and line names.
+  media: [par-tv-lobby]
+
+- id: par-art-job
+  title: Tell the art director that the clues are rules
+  date: 2026-12-24
+  tools: [antigravity]
+  model: Gemini 4 Neon
+  prompt: |-
+    You are the art director of Parlour, a TV-and-phones party game. BRIEF.md in the repo root is the full specification: read all of it first. You own the Art area in its file contract: `public/art/`, `public/fonts/`, `design/`, and `credits/art.md`. Do not edit anything else.
+
+    Deliver:
+
+    1. **Images**, made with Antigravity's built-in image generation: the eight suspects with thumbnails, Mr Figgis, and the nine scenes, at the sizes and paths in the file contract.
+       - Make one suspect first and settle the style. Then keep it the same across all of them: same paint, paper, light, framing and background treatment. They must look like one illustrator made them for one book.
+       - The clue traits are game rules. For each finished portrait, open the image and check it against all four columns of the table: hat, spectacles, red clothing, animal. Red anywhere on the clothes of a "no red" suspect is a failure. Regenerate anything that fails. Put a table of your checks in `credits/art.md`.
+       - No lettering inside images. No extra fingers, melted objects or half-drawn animals. Look at every image at full size before you accept it.
+       - Scenes need a calm area where large text can sit.
+    2. **Fonts**: one characterful display face and one very readable text face, open-licensed, self-hosted as woff2 with their licence files.
+    3. **`design/theme.css`**: tokens (colour, type, spacing, motion) and components for both TV and phone. Plain CSS, no framework, no remote requests.
+    4. **`design/lookbook.html`**: every TV screen and every phone screen the brief lists, as static HTML using `theme.css` and the real art, with believable sample content that includes the awkward cases: 8 players, a 14-character nickname, a long question, a long answer. The engine worker will copy this markup into the real game, so keep it clean, semantic and well named, with short notes where something should move and how.
+
+    Make it feel designed for this game, not a template. The suspicion board, the sealed envelope, the drawing pinned up as evidence, the clue reveal and the thief reveal are the five moments people will remember, so spend your effort there.
+
+    Check your work in a real browser at 1920x1080 and 390x844, plus 1280x720 and 375x667. Take screenshots, look at them, and fix overlaps, clipped text, weak contrast (WCAG AA) and touch targets under 48px.
+
+    Free only, and this is a hard rule: use the image generation built into Antigravity on the Google plan. Do not use GEMINI_API_KEY or any other API key, Google Flow, Higgsfield, or anything that spends credits. If the allowance runs out, stop generating, finish what you can, and list exactly which images are missing. They can be made with Codex instead.
+
+    Work only in this worktree. Commit in steps on your branch and push it to origin. Do not open a pull request and do not merge to main. Stop any server you start.
+
+    Report: branch and last commit, list of finished and missing files, the trait check table, screenshot file paths, and any weak image you would redo.
+  notes: The whole job message. It asked for every portrait to be checked against the clue table, and they
+    passed. It never asked for the same check on the small crops, which is where the pug went missing.
+  media: [par-tv-accusation]
+
+- id: par-sprout
+  title: Lady Sprout, the style anchor
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  prompt: |-
+    Mid-century British picture-book illustration (1950s-1960s style reminiscent of [ARTIST] and vintage British Christmas cracker box lids) on tactile heavy warm cream watercolour paper. A centred waist-up three-quarter portrait of Lady Araminta Sprout, an eccentric aristocratic British elderly lady in her late 60s with silver-grey upswept hair, bare eyes with NO glasses, NO spectacles, and NO monocle, wearing a haughty, mischievous half-smile. On her head is a grand, sculptural deep emerald-green velvet pillbox hat adorned with a golden-ochre and cream feather plume, with plenty of clean cream headroom above the hat. She wears a rich deep emerald-green velvet evening dress with a delicate cream lace collar and an antique gold and pearl brooch at the neckline. Gently cradled in her arms against her chest is a plump, adorable fawn-coloured pug dog with a dark charcoal-brown wrinkly muzzle, closed mouth, bright expressive dark eyes, a neat fawn coat, a curly fawn tail visible on one side, and anatomically accurate paws (no extra paws, no collar). Strictly ZERO red, crimson, burgundy, coral, rose, or pink anywhere in the entire image, use only emerald green, bottle green, pale sage, golden ochre, cream, warm fawn, slate-charcoal, and antique gold tones, with subtle ochre warmth on skin rather than pink cheeks or red lips. The background is warm matte cream archival paper featuring a soft hand-painted oval vignette wash of pale sage-green and warm candle-ochre directly behind her shoulders, leaving generous clean matte cream paper around all outer edges like a vintage British character plate. Executed in flat matte gouache paint with visible dry-brush strokes, crisp hand-cut paper collage shapes, and expressive fine charcoal-ink linework, with cosy candlelight warmth and a completely flat matte editorial print finish. Strictly NO text, NO letters, NO words, NO numbers, NO signatures, NO borders with labels, NO photorealism, NO 3D gloss, NO airbrush sheen, and anatomically clean hands with no extra fingers.
+  notes: Painted first with no reference, then attached to the prompts for the other suspects, the butler and
+    the first scenes. An artist’s name was taken out in the source, which is why the square brackets are
+    there.
+  media: [par-art-sprout]
+
+- id: par-nutmeg
+  title: Chef Nutmeg, three clues and one ban
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  prompt: |-
+    Style-matched mid-century British gouache and charcoal-ink picture-book portrait illustration using the exact brushwork, fine ink lineweight, cross-hatching, matte paper texture, warm speckled cream paper background, and soft hand-painted sage-green and warm-ochre oval wash behind the shoulders from the reference image. Do NOT include the woman or the pug from the reference image; depict a completely new character in the exact same style and scale.
+
+    Subject: Chef Nutmeg, a warm, bustling, slightly flustered British country-house head chef in his late 40s, waist-up three-quarter portrait facing slightly toward the viewer with an earnest, proud expression. He has a friendly rounded face with warm peach-ochre skin lightly dusted with white flour on his cheeks, kind expressive eyes, and a neat curly chestnut-brown beard and moustache.
+
+    Exact details:
+    - Hat: On his head sits a classic, unmistakable tall puffy white pleated chef's toque hat, completely visible in full with generous blank speckled cream paper headroom above the top of the toque (nothing cropped).
+    - Spectacles: He wears unmistakable round dark-ink-rimmed spectacles sitting clearly on the bridge of his nose with both circular lenses clearly visible.
+    - Clothing (strictly white and brown only, NO red anywhere): He wears a crisp warm-white double-breasted cotton chef's jacket fastened with dark chocolate-brown buttons, a warm nut-brown linen apron tied over the front, and a dark walnut-brown cotton neckerchief neatly tied at his throat. Strictly zero red, crimson, burgundy, coral, or pink anywhere on his neckerchief, apron, jacket, buttons, or background.
+    - Animal companion: Perched securely on his white chef's shoulder facing the viewer is a charming, completely drawn little warm-brown-and-cream kitchen mouse with round ears, bright dark eyes, tiny paws, delicate whiskers, and a curled tail, fully visible and anatomically accurate.
+    - Pose & Prop: Centred waist-up portrait ending smoothly with painterly gouache strokes at the waist like the reference image. With one hand held across his chest, he holds an upright plain carved wooden mixing spoon (ensure five normal, natural fingers).
+
+    Background & Finish: Surrounded by wide warm speckled matte cream paper margins on all sides, with the soft hand-painted sage-green and warm-ochre wash oval behind his shoulders and torso. Strictly no text, no letters, no numbers, no signatures, no photorealism or 3D gloss.
+  notes: The reference is used for style, with a clear instruction to leave the first woman and her pug out.
+    Hat, spectacles, clothing and animal each get their own line, so each can be checked.
+  media: [par-art-nutmeg]
+
+- id: par-title
+  title: Mistletoe Hall, with room for the title
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  prompt: |-
+    Full-bleed 16:9 widescreen landscape illustration painted edge-to-edge with no borders, no frames, and no blank margins, in the exact mid-century British picture-book matte gouache, subtle cut-paper collage, and expressive fine charcoal-ink linework style of the reference image, complete with visible warm tactile cotton-paper grain and dry-brush matte gouache textures. Palette inspired by a vintage British Christmas cracker box lid: deep bottle green, rich claret brick-red, warm amber candle yellow, soft snow cream, and crisp charcoal ink. Scene: Mistletoe Hall exterior on a frosty Christmas morning at winter twilight. Positioned in the lower-right and lower-third of the composition is a charming, rambling Tudor-Georgian British country manor house with steep snow-draped gables, claret-toned brick walls, half-timbered eaves, tall stone-mullioned windows glowing cosily from within with warm amber-yellow candlelight, and tall brick chimneys with gentle pale cream woodsmoke curling softly upward on the right side. Deep sculpted drifts of cream snow blanket the sweeping driveway and grounds. Framing the lower-left and lower-right foreground edges are snow-laden cedar branches, dark bottle-green holly hedges with tiny claret berries, and ornate black charcoal-ink wrought-iron entrance gates flanked by stone piers topped with warm glowing brass carriage lanterns. CRITICAL COMPOSITION: The upper-centre and middle-left of the image form a wide, calm, dark, uncluttered expanse of deep painterly bottle-green and charcoal-slate twilight sky with rich matte gouache brushwork and only very sparse, gentle cream snowflakes, leaving plenty of clean, high-contrast negative space for typography. No people, no figures, no animals, no text, no letters, no signs, no numbers, no signatures, no photorealism, no 3D gloss.
+  notes: The capitals say where nothing should happen. The game puts its name and the start button in that empty
+    sky.
+  media: [par-art-title, par-tv-doors]
+
+- id: par-pudding
+  title: The pudding in its glory
+  date: 2026-12-24
+  tools: [codex]
+  model: Codex built-in image generation
+  prompt: |-
+    Create a landscape 16:9 widescreen full bleed illustration for a British midcentury picture-book mystery. A NEW view in the dining room of the exact same house as the reference entrance hall; match the fine warm ink outlines and gouache on cream paper, dark green painted wood panelling, holly and candlelit atmosphere precisely. Hero close-up: in the middle of a long table with a cream damask cloth stands a single magnificent English Christmas plum pudding in glory on an ornate oval silver serving platter. Pudding fills 40 percent of frame width, domed, deep rich dark brown, studded with raisins and candied peel, a little thick white brandy cream dripping down its top and one bright sprig of holly with three berries perched proudly on top. Show the whole platter, elegant engraved rim with glints of light, slightly elevated viewpoint. The tabletop fills lower half of picture. Frame the hero symmetrically at outer edges with two lit tall ivory candles in brass holders, claret napkins, cut glass goblets, festive crackers, silver cutlery. Quiet dark green panel behind hero, green garland with red bows across top. A mullioned window at far left looks onto midday snow. Gentle warmth. Everything painted, no photography, no text or numbers, no borders or lettering, no people, no hands.
+  notes: The entrance hall painting went in as the reference. The recorded call names no image model version.
+  media: [par-film-pudding]
+
+- id: par-empty-dish
+  title: Take the pudding, leave everything else
+  date: 2026-12-24
+  tools: [codex]
+  model: Codex built-in image generation
+  prompt: |-
+    Surgical edit. Lock the viewpoint and framing. Preserve every pixel outside the pudding. Remove the entire brown Christmas pudding and white icing from the centre of the silver oval platter. It has been stolen! The now EMPTY silver platter contains only a few tiny scattered dark brown cake crumbs and one single fallen sprig of holly with three berries lying flat a little off-centre on the silver. Show the panelled wall and table behind where the pudding stood, continuing existing shapes exactly. Keep the silver rim unchanged. Preserve every other item exactly including two chairs, crackers, cutlery, candles and their flames, glassware, napkins, snowy window, garlands, panelling, lighting, colours, textures and the exact same angle. No lettering, no people. Keep full landscape aspect.
+  notes: An edit of the pudding picture instead of a second painting. The chairs, candles and silver stay close
+    enough for a straight cut.
+  media: [par-film-empty]
+
+- id: par-snowbound
+  title: Shut the gates on the same house
+  date: 2026-12-24
+  tools: [codex]
+  model: Codex built-in image generation
+  prompt: |-
+    Edit this illustration of Mistletoe Hall to midday in a very snowy winter. Keep the exact house and its recognisable architecture and front door, brickwork, mullions, chimneys, smoke, Tudor gable and surrounding woodland. Match the original vintage British picture book illustration style, warm ink outlines, cream paper grain and painterly gouache. Pale icy blue sky with scudding clouds, snow flurries, soft low golden December noonday daylight, blue shadows on great drifts, deep green firs and bright holly. Heavy snow blocks the drive. CLOSE the wrought iron gates in the foreground across the entrance so that the road is impassable; their two ornate halves meet in the centre. Snow piled halfway up them, snow on railings, a claret ribboned Christmas wreath on the centre. The house behind is beautifully clear above the gates. No tracks. No signs, absolutely no lettering, no text, no people, no cars. Full bleed 16:9 landscape.
+  notes: The title painting went in as the reference. The prompt lists what must stay before it asks for the
+    snow and the closed gates.
+  media: [par-film-snow]
+
+- id: par-fresh-player
+  title: Ask for a playtest from someone who did not build it
+  date: 2026-12-24
+  tools: [antigravity]
+  model: Gemini 4 Neon
+  prompt: |-
+    You are a fresh, independent playtester for Parlour, a party game played on one TV with phones as controllers. You did not build it, and your job is to find what would spoil it for a real family of mixed ages playing after Christmas lunch. BRIEF.md says what it should be. Your workspace is at the commit under review. Do not change the game's code.
+
+    Install, build and run it locally, then actually play it: open /tv in one browser window at 1920x1080 and join with separate phone-sized browser profiles. Play at least one Short game with 3 players and one Full game with 6 or more, making choices as people would (typing real lies, drawing real sketches, guessing, being slow, changing their minds). Do not rely on the existing automated tests: watch every screen with your own eyes through screenshots, and read what it says. If Xcode's iOS Simulator is already installed, use Safari in it for one phone. Do not install Xcode.
+
+    Judge in particular:
+    - Would a grandparent and a nine-year-old know what to do on every screen, with nobody explaining?
+    - Can anybody work out the thief, or a true answer, from something that is not meant to be a clue (wording, layout, order, timing, what the TV shows, a glance at a neighbour's phone)?
+    - Is each clue true to the portrait, and do the crossed-out suspects follow from it?
+    - Are the scores right? Work out one whole game by hand and compare.
+    - Pace: anywhere people sit waiting, or are rushed. Is the drawing pad good?
+    - What happens when somebody locks their phone, refreshes, joins late, types nothing, closes the TV page, or everybody finishes early?
+    - Is anything ugly, cut off, repeated too often, unkind, or wrong in British English?
+
+    Free tools only, no API keys or paid credits. Stop any server you start. Do not deploy, merge, or open a pull request.
+
+    Report findings in order of importance. For each: what happened, how to repeat it, a screenshot path, and a suggested fix. Separate "must fix before people play" from "nice to have". Say what you did not test. If it is good, say so plainly; do not invent problems.
+  notes: The reviewer was asked to watch every screen and work out one game’s scores by hand. The report led to
+    private retries for true answers, clearer number reveals and a visible pug.
+  media: [par-tv-number]
+
+- id: par-early-fixes
+  title: Make a glance at the thief’s phone useless
+  date: 2026-12-24
+  tools: [codex]
+  model: GPT-6.3 Astra
+  prompt: |-
+    The design is accepted and looks excellent. Two fresh reviewers are now going over c6307d9. While they do, fix these on your branch:
+
+    1. The truth gives itself away in Tall Tales: it shows as "score goals with a tiny ball" while guests' lies start with a capital. Treat every option the same way on phones and TV: same capitalisation, no trailing full stop, tidied spaces. A keyboard's automatic capital must not mark out a lie, and names such as Donald Duck and H0H 0H0 must survive.
+    2. Check that the thief's open envelope and an innocent one have the same colours, layout and roughly the same amount of text, so a glance from the next chair tells you nothing. Do the same for every thief and innocent phone screen up to the reveal, including waiting screens, button states and vibration.
+    3. The nickname MincePieBandit breaks across two lines on the TV envelope screen. A 14-character name must fit on one line everywhere.
+    4. On tall phones the join and writing cards sit low, so the keyboard may push them about. Put them near the top.
+
+    Keep a list of the exact commit for each fix. Commit, push and report. Reviewers' findings follow, then deployment.
+  notes: Sent while both reviewers were still working. Point 2 is the envelope check. The fix was in before the
+    playtest report, which described the older version.
+  media: [par-phone-envelope]

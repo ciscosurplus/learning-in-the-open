@@ -77,6 +77,13 @@ export const exercises: Record<string, Exercise> = {
     answer: 'Look at the selected player, the main drill and the first task of the week. All three change together. The login and the navigation stay the same.',
     tryIt: 'Use two fictional profiles with different goals. Switch between them and check the plan before you record a result. A correct name can hide an old recommendation.',
   },
+  parlour: {
+    topic: 'Web & apps', title: 'Build a party game with three AI agents',
+    comparison: 'par-cmp-pug', prompt: 'par-art-job', image: 'par-tv-lobby',
+    question: 'Which clue has gone missing?',
+    answer: 'The pug. Mr Figgis can say that the thief has an animal, so a picture without the pug clears Lady Sprout by mistake. The full painting was right all along. The crop was not.',
+    tryIt: 'List the details your pictures must show. Open every size you publish, down to the smallest, and tick off each detail. Write down anything a small picture cannot hold.',
+  },
   muse: {
     prompt: 'zanzibar-dj-set', image: 'muse-zanzibar-wide',
     topic: 'Film', title: 'Direct a DJ set with a one-line brief',

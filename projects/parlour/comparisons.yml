@@ -1,0 +1,32 @@
+- id: par-cmp-pug
+  title: Lady Sprout, before and after the pug
+  kind: first-vs-final
+  before: par-pug-hidden
+  after: par-pug-shown
+  before_label: First small picture
+  after_label: The one in the game
+  note: >-
+    “The thief has an animal” is one of the clues. The full portrait always had the pug, but the first crop left it
+    out. Both framings are cut again here from the full painting so they are sharp.
+
+- id: par-cmp-pudding
+  title: The theft, in one edit
+  kind: other
+  before: par-film-pudding
+  after: par-film-empty
+  before_label: Before Mr Figgis says “vanished”
+  after_label: After
+  note: >-
+    The empty dish is an edit of the first picture, with a prompt that names everything to leave alone. The game
+    goes dark between the two.
+
+- id: par-cmp-snow
+  title: The same house, snowed in
+  kind: other
+  before: par-art-title
+  after: par-film-snow
+  before_label: Title painting, Antigravity
+  after_label: Opening film, Codex
+  note: >-
+    Neon painted the house for the title. Codex took that painting as its reference, moved the time to midday and
+    shut the gates. The gables, chimneys and windows carry across.

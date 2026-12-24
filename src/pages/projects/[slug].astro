@@ -90,7 +90,7 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
             <dl class="facts">
               <div><dt>{KIND_LABEL[p.kind]}</dt><dd>{STATUS_LABEL[p.status]}</dd></div>
               {p.started && <div><dt>Dates</dt><dd>{span(p.started,p.updated)}</dd></div>}
-              {p.repo && !site.isPublic && <div><dt>Repository</dt><dd>{p.repo}</dd></div>}
+              {p.repo && !site.isPublic && <div class="full"><dt>Repository</dt><dd><a class="link" href={`https://github.com/${p.repo}`} rel="noopener">{p.repo}</a></dd></div>}
               {p.tools.length > 0 && <div class="full"><dt>Tools</dt><dd><ToolChips ids={p.tools} link /></dd></div>}
             </dl>
             {p.source.map(s => <Original path={s} label="Files on the Mac" />)}

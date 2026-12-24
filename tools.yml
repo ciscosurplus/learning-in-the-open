@@ -137,6 +137,13 @@
   what: OpenAI's open-source speech recognition model, which transcribes and translates audio.
   use_for: transcribing film audio locally for captions and for checking what a take actually says before it is shared
 
+- id: kokoro
+  name: Kokoro
+  kind: voice
+  url: https://huggingface.co/hexgrad/Kokoro-82M
+  what: Open-weight text-to-speech model with 82 million parameters, small enough to run on a laptop.
+  use_for: recording the butler in the Parlour party game on the Mac, with no account or credits
+
 - id: threejs
   name: Three.js
   kind: 3d

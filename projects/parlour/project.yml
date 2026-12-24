@@ -1,0 +1,17 @@
+slug: parlour
+title: Parlour
+summary: >-
+  The Great Pudding Heist, a Christmas party game for one television and 3 to 8 phones, made in a day by three AI agents using tools we
+  already had. Open the link on a big screen, then join from phones at parlour.ngnc.net.
+kind: website
+status: live
+started: 2026-12-24
+updated: 2026-12-24
+order: 11
+live_url: https://parlour.ngnc.net/tv
+source:
+  - ciscosurplus/parlour, a private GitHub repository. The other prompts are in its prompts/ folder.
+repo: ciscosurplus/parlour
+tools: [codex, antigravity, nano-banana, claude, kokoro, whisper, ffmpeg, playwright, coolify]
+cover: par-tv-doors
+approval: none

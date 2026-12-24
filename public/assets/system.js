@@ -545,13 +545,14 @@ function pictures() {
    explains or apologises ("Names and figures on this page are examples", "made in code", "photographs
    follow"), a printed .example address, and one effect in more than two sections. Each is marked so it
    shows in every screenshot and the checker can read it: [data-placeholder] (a red dashed outline,
-   system.css) and <html data-placeholders="n">; <html data-fx-repeat="id ...">. */
+   system.css) and <html data-placeholders="n">; <html data-fx-repeat="id ...">. A <pre> is skipped:
+   it quotes a prompt as recorded, brackets included. */
 const PLACEHOLDER = /\[[^\]\n]{1,60}\]|\((?:sample|placeholder|example)[^)]{0,30}\)|\bsample (?:figure|price|name|quote|number|photo|page)s?\b|\bplaceholder\b|\bnames and figures\b|\b(?:are|is) (?:examples?|illustrative|invented)\b|\bfor illustration\b|\b(?:made|drawn|rendered) in code\b|\bphotographs? (?:follow|to follow|coming)\b|\bto be replaced\b|[\w.+-]+@[\w-]+\.example\b|\bwww\.[\w-]+\.example\b/i;
 function guards() {
   const html = document.documentElement;
   let n = 0;
   const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
-    acceptNode: t => (t.parentElement?.closest('script, style, template, noscript') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
+    acceptNode: t => (t.parentElement?.closest('script, style, template, noscript, pre') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
   });
   for (let t = walk.nextNode(); t; t = walk.nextNode()) {
     if (PLACEHOLDER.test(t.textContent)) { t.parentElement.setAttribute('data-placeholder', ''); n++; }

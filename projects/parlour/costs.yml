@@ -1,0 +1,29 @@
+- date: 2026-12-24
+  tools: [antigravity]
+  amount: 0
+  unit: credits
+  what: Eighteen paintings with the image tool built into Antigravity, on the Google plan we already pay for. No API key.
+  media: [par-art-sprout]
+  ref: credits/art.md
+
+- date: 2026-12-24
+  tools: [codex]
+  amount: 0
+  unit: credits
+  what: Three opening pictures with the image tool built into Codex, on the ChatGPT plan we already pay for. No API key.
+  media: [par-film-pudding, par-film-empty, par-film-snow]
+  ref: credits/film.md
+
+- date: 2026-12-24
+  tools: [kokoro]
+  amount: 0
+  unit: credits
+  what: 144 voice clips, recorded on the Mac with an open model.
+  ref: credits/voice.md
+
+- date: 2026-12-24
+  tools: [higgsfield, picsart]
+  amount: 0
+  unit: credits
+  what: Looking for a free Seedance draft. No clip was made, and the Higgsfield balance was the same before and after.
+  ref: credits/film.md

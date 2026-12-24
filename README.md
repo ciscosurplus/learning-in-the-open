@@ -10,7 +10,7 @@ For each piece of work it keeps:
 
 It also builds a website, deployed on Coolify at https://lab.ngnc.net behind a login, that shows the examples and the learning behind them.
 
-Sources it draws on (each stays in its own project, untouched): Maison du Lac, Film Studio and the Chippy and Tinker film, Tools Home (Toolbox), Meraki Espresso, the Golf Coach app with synthetic test profiles, Kuća Adria and its Living Version, the Mara Veyre series and the Muse DJ sets.
+Sources it draws on (each stays in its own project, untouched): Maison du Lac, Film Studio and the Chippy and Tinker film, Tools Home (Toolbox), Meraki Espresso, the Golf Coach app with synthetic test profiles, Kuća Adria and its Living Version, the Mara Veyre series, the Muse DJ sets and the Parlour party game.
 
 Private repository. Nothing here goes public until Gray approves it.
 

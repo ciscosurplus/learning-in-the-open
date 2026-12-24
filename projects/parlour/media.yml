@@ -1,0 +1,490 @@
+- id: par-tv-doors
+  title: The opening screen on the television
+  kind: image
+  file: media/parlour/par-tv-doors.jpg
+  thumb: media/parlour/par-tv-doors-thumb.jpg
+  original: ciscosurplus/parlour, docs/screenshots/doors.jpg
+  date: 2026-12-24
+  tools: [playwright]
+  caption: One button starts the evening. It also unlocks the sound, which browsers block until somebody presses
+    something.
+  width: 1600
+  height: 900
+
+- id: par-tv-lobby
+  title: The lobby, with eight suspects and a room code
+  kind: image
+  file: media/parlour/par-tv-lobby.jpg
+  thumb: media/parlour/par-tv-lobby-thumb.jpg
+  original: ciscosurplus/parlour, docs/screenshots/lobby.jpg
+  date: 2026-12-24
+  tools: [playwright]
+  caption: Guests scan the code or type four letters. This capture is from a local game with invented guests, so
+    its QR code leads nowhere.
+  width: 1600
+  height: 900
+  featured: true
+
+- id: par-phone-pick
+  title: Choosing a suspect on a phone
+  kind: image
+  file: media/parlour/par-phone-pick.jpg
+  thumb: media/parlour/par-phone-pick-thumb.jpg
+  original: ciscosurplus/parlour, docs/screenshots/phone-pick.jpg
+  date: 2026-12-24
+  tools: [playwright]
+  caption: Every clue trait is written beside the portrait, because a picture this small can lose a pug.
+  width: 390
+  height: 844
+
+- id: par-phone-envelope
+  title: The private envelope
+  kind: image
+  file: media/parlour/par-phone-envelope.jpg
+  thumb: media/parlour/par-phone-envelope-thumb.jpg
+  original: ciscosurplus/parlour, docs/screenshots/phone-envelope.jpg
+  date: 2026-12-24
+  tools: [playwright]
+  caption: The secret shows only while the wax seal is held down. Thief and innocent see the same colours and layout.
+  width: 390
+  height: 844
+
+- id: par-phone-write
+  title: Writing a lie on a phone
+  kind: image
+  file: media/parlour/par-phone-write.jpg
+  thumb: media/parlour/par-phone-write-thumb.jpg
+  original: ciscosurplus/parlour, docs/screenshots/phone-write.jpg
+  date: 2026-12-24
+  tools: [playwright]
+  caption: If a guest types the true answer by accident, the phone quietly asks for another invention.
+  width: 390
+  height: 844
+
+- id: par-tv-tales
+  title: A Tall Tales question on the television
+  kind: image
+  file: media/parlour/par-tv-tales.jpg
+  thumb: media/parlour/par-tv-tales-thumb.jpg
+  original: ciscosurplus/parlour, docs/screenshots/tall-tales.jpg
+  date: 2026-12-24
+  tools: [playwright]
+  caption: A strange true fact with a gap. Everyone fills it with a lie, then votes for the answer they believe.
+  width: 1600
+  height: 900
+
+- id: par-tv-truth
+  title: The truth about a Canadian postcode
+  kind: image
+  file: media/parlour/par-tv-truth.jpg
+  thumb: media/parlour/par-tv-truth-thumb.jpg
+  original: ciscosurplus/parlour, docs/screenshots/truth-reveal.jpg
+  date: 2026-12-24
+  tools: [playwright]
+  caption: The true answer comes last, after the lies.
+  width: 1600
+  height: 900
+
+- id: par-phone-draw
+  title: Drawing the evidence on a phone
+  kind: image
+  file: media/parlour/par-phone-draw.jpg
+  thumb: media/parlour/par-phone-draw-thumb.jpg
+  original: ciscosurplus/parlour, docs/screenshots/phone-draw.jpg
+  date: 2026-12-24
+  tools: [playwright]
+  caption: Seventy-five seconds, five colours and an undo button.
+  width: 390
+  height: 844
+
+- id: par-tv-sketch
+  title: The same drawing pinned up on the television
+  kind: image
+  file: media/parlour/par-tv-sketch.jpg
+  thumb: media/parlour/par-tv-sketch-thumb.jpg
+  original: ciscosurplus/parlour, docs/screenshots/sketch.jpg
+  date: 2026-12-24
+  tools: [playwright]
+  caption: Everybody else picks the title from four. The artist earns points for each guest who gets it.
+  width: 1600
+  height: 900
+  featured: true
+
+- id: par-tv-number
+  title: Wild Guess, with every answer on the scale
+  kind: image
+  file: media/parlour/par-tv-number.jpg
+  thumb: media/parlour/par-tv-number-thumb.jpg
+  original: ciscosurplus/parlour, docs/screenshots/number-reveal.jpg
+  date: 2026-12-24
+  tools: [playwright]
+  caption: Each guess gets a face, a number and its points. That came out of the playtest.
+  width: 1600
+  height: 900
+
+- id: par-tv-spoiled
+  title: The suspicion board after the Hush
+  kind: image
+  file: media/parlour/par-tv-spoiled.jpg
+  thumb: media/parlour/par-tv-spoiled-thumb.jpg
+  original: ciscosurplus/parlour, docs/screenshots/spoiled.jpg
+  date: 2026-12-24
+  tools: [playwright]
+  caption: Innocent guests name a suspect while the thief picks a score to spoil. The television says who was
+    hit, never who did it.
+  width: 1600
+  height: 900
+  featured: true
+
+- id: par-tv-clue
+  title: Mr Figgis gives a clue
+  kind: image
+  file: media/parlour/par-tv-clue.jpg
+  thumb: media/parlour/par-tv-clue-thumb.jpg
+  original: ciscosurplus/parlour, docs/screenshots/clue.jpg
+  date: 2026-12-24
+  tools: [playwright]
+  caption: Each clue names one thing about how the thief looks, so the paintings have to be right.
+  width: 1600
+  height: 900
+
+- id: par-tv-accusation
+  title: The final accusation
+  kind: image
+  file: media/parlour/par-tv-accusation.jpg
+  thumb: media/parlour/par-tv-accusation-thumb.jpg
+  original: ciscosurplus/parlour, docs/screenshots/accusation.jpg
+  date: 2026-12-24
+  tools: [playwright]
+  caption: Whole portraits, with the traits in words underneath. Ruled-out suspects are dimmed but can still be
+    chosen.
+  width: 1600
+  height: 900
+  featured: true
+
+- id: par-tv-reveal
+  title: The thief gets away
+  kind: image
+  file: media/parlour/par-tv-reveal.jpg
+  thumb: media/parlour/par-tv-reveal-thumb.jpg
+  original: ciscosurplus/parlour, docs/screenshots/reveal.jpg
+  date: 2026-12-24
+  tools: [playwright]
+  caption: None of the seven innocent guests was right, so Captain Cracker keeps the pudding.
+  width: 1600
+  height: 900
+  featured: true
+
+- id: par-tv-podium
+  title: The prize-giving
+  kind: image
+  file: media/parlour/par-tv-podium.jpg
+  thumb: media/parlour/par-tv-podium-thumb.jpg
+  original: ciscosurplus/parlour, docs/screenshots/podium.jpg
+  date: 2026-12-24
+  tools: [playwright]
+  caption: The leader can press Play again to keep the guests. The game draws unused questions first.
+  width: 1600
+  height: 900
+
+- id: par-film-pudding
+  title: The Christmas pudding, before the theft
+  kind: image
+  file: media/parlour/par-film-pudding.jpg
+  thumb: media/parlour/par-film-pudding-thumb.jpg
+  original: ciscosurplus/parlour, public/film/story-2.webp
+  date: 2026-12-24
+  tools: [codex]
+  model: Codex built-in image generation
+  caption: The first of the three opening pictures, painted to match the entrance hall.
+  width: 1600
+  height: 900
+  featured: true
+
+- id: par-film-empty
+  title: The same table with an empty dish
+  kind: image
+  file: media/parlour/par-film-empty.jpg
+  thumb: media/parlour/par-film-empty-thumb.jpg
+  original: ciscosurplus/parlour, public/film/story-3.webp
+  date: 2026-12-24
+  tools: [codex]
+  model: Codex built-in image generation
+  caption: An edit of the pudding picture. The game cuts to this one just before Mr Figgis says “vanished”.
+  width: 1600
+  height: 900
+
+- id: par-film-snow
+  title: The hall, snowed in at midday
+  kind: image
+  file: media/parlour/par-film-snow.jpg
+  thumb: media/parlour/par-film-snow-thumb.jpg
+  original: ciscosurplus/parlour, public/film/story-1.webp
+  date: 2026-12-24
+  tools: [codex]
+  model: Codex built-in image generation
+  caption: An edit of the title painting. The gates are shut and the drive is buried, so the thief is still in
+    the house.
+  width: 1600
+  height: 900
+
+- id: par-art-sprout
+  title: Lady Araminta Sprout
+  kind: image
+  file: media/parlour/par-art-sprout.jpg
+  thumb: media/parlour/par-art-sprout-thumb.jpg
+  original: ciscosurplus/parlour, public/art/suspects/sprout.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: Hat, no spectacles, no red, one pug. She was the style reference for the rest of the cast.
+  width: 1024
+  height: 1280
+
+- id: par-art-cranberry
+  title: Colonel Cranberry
+  kind: image
+  file: media/parlour/par-art-cranberry.jpg
+  thumb: media/parlour/par-art-cranberry-thumb.jpg
+  original: ciscosurplus/parlour, public/art/suspects/cranberry.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: Spectacles and red, with no hat and no animal.
+  width: 1024
+  height: 1280
+
+- id: par-art-parsnip
+  title: Professor Parsnip
+  kind: image
+  file: media/parlour/par-art-parsnip.jpg
+  thumb: media/parlour/par-art-parsnip-thumb.jpg
+  original: ciscosurplus/parlour, public/art/suspects/parsnip.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: Spectacles and an owl. No hat and no red.
+  width: 1024
+  height: 1280
+
+- id: par-art-clementine
+  title: Dame Clementine
+  kind: image
+  file: media/parlour/par-art-clementine.jpg
+  thumb: media/parlour/par-art-clementine-thumb.jpg
+  original: ciscosurplus/parlour, public/art/suspects/clementine.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: Hat, spectacles and red. No animal.
+  width: 1024
+  height: 1280
+
+- id: par-art-butterworth
+  title: Baron Butterworth
+  kind: image
+  file: media/parlour/par-art-butterworth.jpg
+  thumb: media/parlour/par-art-butterworth-thumb.jpg
+  original: ciscosurplus/parlour, public/art/suspects/butterworth.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: Red and a goose. No hat and no spectacles.
+  width: 1024
+  height: 1280
+
+- id: par-art-thistle
+  title: Miss Holly Thistle
+  kind: image
+  file: media/parlour/par-art-thistle.jpg
+  thumb: media/parlour/par-art-thistle-thumb.jpg
+  original: ciscosurplus/parlour, public/art/suspects/thistle.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: None of the four traits, which is a combination of its own.
+  width: 1024
+  height: 1280
+
+- id: par-art-cracker
+  title: Captain Cracker
+  kind: image
+  file: media/parlour/par-art-cracker.jpg
+  thumb: media/parlour/par-art-cracker-thumb.jpg
+  original: ciscosurplus/parlour, public/art/suspects/cracker.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: Hat and red. No spectacles and no animal.
+  width: 1024
+  height: 1280
+
+- id: par-art-nutmeg
+  title: Chef Nutmeg
+  kind: image
+  file: media/parlour/par-art-nutmeg.jpg
+  thumb: media/parlour/par-art-nutmeg-thumb.jpg
+  original: ciscosurplus/parlour, public/art/suspects/nutmeg.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: Hat, spectacles and a mouse. No red anywhere on the clothes.
+  width: 1024
+  height: 1280
+
+- id: par-art-figgis
+  title: Mr Figgis, the butler
+  kind: image
+  file: media/parlour/par-art-figgis.jpg
+  thumb: media/parlour/par-art-figgis-thumb.jpg
+  original: ciscosurplus/parlour, public/art/figgis.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: The host, lifting the cloche from an empty dish.
+  width: 1024
+  height: 1280
+
+- id: par-art-title
+  title: Mistletoe Hall at twilight
+  kind: image
+  file: media/parlour/par-art-title.jpg
+  thumb: media/parlour/par-art-title-thumb.jpg
+  original: ciscosurplus/parlour, public/art/scenes/title.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: "The dark sky is empty on purpose: the title and the start button go there."
+  width: 1600
+  height: 900
+
+- id: par-art-hall
+  title: The entrance hall
+  kind: image
+  file: media/parlour/par-art-hall.jpg
+  thumb: media/parlour/par-art-hall-thumb.jpg
+  original: ciscosurplus/parlour, public/art/scenes/hall.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: The other rooms used this painting as their style reference.
+  width: 1600
+  height: 900
+
+- id: par-art-library
+  title: The library
+  kind: image
+  file: media/parlour/par-art-library.jpg
+  thumb: media/parlour/par-art-library-thumb.jpg
+  original: ciscosurplus/parlour, public/art/scenes/library.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: The room for Tall Tales.
+  width: 1600
+  height: 900
+
+- id: par-art-studio
+  title: The attic studio
+  kind: image
+  file: media/parlour/par-art-studio.jpg
+  thumb: media/parlour/par-art-studio-thumb.jpg
+  original: ciscosurplus/parlour, public/art/scenes/studio.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: The room for Sketchy Evidence.
+  width: 1600
+  height: 900
+
+- id: par-art-pantry
+  title: The pantry
+  kind: image
+  file: media/parlour/par-art-pantry.jpg
+  thumb: media/parlour/par-art-pantry-thumb.jpg
+  original: ciscosurplus/parlour, public/art/scenes/pantry.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: The room for Wild Guess.
+  width: 1600
+  height: 900
+
+- id: par-art-hush
+  title: The drawing room at dusk
+  kind: image
+  file: media/parlour/par-art-hush.jpg
+  thumb: media/parlour/par-art-hush-thumb.jpg
+  original: ciscosurplus/parlour, public/art/scenes/hush.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: The background for the Hush.
+  width: 1600
+  height: 900
+
+- id: par-art-accusation
+  title: The dining room, ready for the accusation
+  kind: image
+  file: media/parlour/par-art-accusation.jpg
+  thumb: media/parlour/par-art-accusation-thumb.jpg
+  original: ciscosurplus/parlour, public/art/scenes/accusation.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: The panelled wall stays bare so eight suspects can stand in front of it.
+  width: 1600
+  height: 900
+
+- id: par-art-caught
+  title: The pudding comes home
+  kind: image
+  file: media/parlour/par-art-caught.jpg
+  thumb: media/parlour/par-art-caught-thumb.jpg
+  original: ciscosurplus/parlour, public/art/scenes/caught.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: Shown when more than half of the innocent guests name the thief.
+  width: 1600
+  height: 900
+
+- id: par-art-escaped
+  title: Footprints in the snow
+  kind: image
+  file: media/parlour/par-art-escaped.jpg
+  thumb: media/parlour/par-art-escaped-thumb.jpg
+  original: ciscosurplus/parlour, public/art/scenes/escaped.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: Shown when the thief gets away.
+  width: 1600
+  height: 900
+
+- id: par-pug-hidden
+  title: Lady Sprout’s first small picture
+  kind: image
+  file: media/parlour/par-pug-hidden.jpg
+  thumb: media/parlour/par-pug-hidden-thumb.jpg
+  original: ciscosurplus/parlour, first version of public/art/suspects/sprout-thumb.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: The framing of the first thumbnail, cut again from the full painting so it is sharp here. The pug is
+    out of shot.
+  width: 684
+  height: 684
+
+- id: par-pug-shown
+  title: Lady Sprout’s small picture, widened
+  kind: image
+  file: media/parlour/par-pug-shown.jpg
+  thumb: media/parlour/par-pug-shown-thumb.jpg
+  original: ciscosurplus/parlour, public/art/suspects/sprout-thumb.webp
+  date: 2026-12-24
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon, built-in image generation
+  caption: The framing the game uses now, cut again from the full painting. The clue is back in the picture.
+  width: 928
+  height: 928

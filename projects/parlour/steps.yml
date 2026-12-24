@@ -1,0 +1,101 @@
+- date: 2026-12-24
+  title: Wrote one brief for three workers
+  tools: []
+  detail: >-
+    The request was open: bring in GPT-6.3 Astra and Gemini 4 Neon, let the agents choose something useful and
+    fun, use only free tools and put it on Coolify. The brief that came out of it set the rules of the game, the
+    clue table and who owned which files.
+  prompt: par-contract
+  media: [par-tv-lobby]
+  ref: prompts/jobs/BRIEF.md
+
+- date: 2026-12-24
+  title: Built a playable game with stand-in content
+  tools: [codex, playwright]
+  model: GPT-6.3 Astra
+  detail: >-
+    Astra wrote the server, the television and phone screens, the drawing pad, the music and the tests. It used
+    stand-in questions and initials for faces, so it could play whole games before any art or voice existed.
+  media: [par-phone-draw, par-tv-sketch]
+  ref: prompts/jobs/engine.md
+
+- date: 2026-12-24
+  title: Painted the cast, the rooms and a mock-up of every screen
+  tools: [antigravity, nano-banana]
+  model: Gemini 4 Neon
+  detail: >-
+    Neon painted eight suspects, the butler and nine scenes with the image tool built into Antigravity. Lady
+    Sprout came first and set the style for the rest. Neon also laid out every television and phone screen as a
+    static page for Astra to build from.
+  prompt: par-sprout
+  media: [par-art-sprout, par-art-nutmeg, par-art-figgis, par-art-library]
+  ref: credits/art.md
+
+- date: 2026-12-24
+  title: Wrote the questions and recorded Mr Figgis on the Mac
+  tools: [claude, kokoro, whisper, ffmpeg]
+  model: Claude Opus 5.6, Kokoro bm_george
+  detail: >-
+    Claude wrote 30 tall tales, 60 drawing titles, 24 number questions, 20 jokes and the butler’s lines, and
+    checked each fact on a web page. A stock Kokoro voice read them locally. Whisper transcribed the clips so the
+    words could be compared with the script. The finished game has 144 clips.
+  media: [par-tv-tales, par-tv-truth]
+  ref: prompts/jobs/voice.md
+
+- date: 2026-12-24
+  title: Made the opening film from three paintings
+  tools: [codex]
+  model: GPT-6.3 Astra, built-in image generation
+  detail: >-
+    The plan was a free Seedance 4.5 draft clip. Neither catalogue we checked offered it, so no video was
+    made. Astra painted three stills and moved them with CSS. The lights go out just before Mr Figgis says
+    “vanished”.
+  prompt: par-empty-dish
+  media: [par-film-pudding, par-film-empty, par-film-snow]
+  ref: credits/film.md
+
+- date: 2026-12-24
+  title: Joined the voice, the paintings and the game
+  tools: [codex, playwright]
+  model: GPT-6.3 Astra
+  detail: >-
+    Astra timed the film and the jokes to the real recordings, then rebuilt every screen from Neon’s mock-up. The
+    job message caught two problems on the way: some crops lost the animals, and a note on the mock-up gave away
+    what the thief sees.
+  media: [par-tv-clue, par-phone-pick]
+  ref: prompts/jobs/join2.md
+
+- date: 2026-12-24
+  title: Asked two fresh reviewers to break it
+  tools: [claude, antigravity]
+  model: Claude Opus 5.6 and Gemini 4 Neon
+  detail: >-
+    Neither had written the code under review. Claude attacked the server and found two requests that could end
+    every game at once. Neon played it like a family after lunch and checked the scores, the clues and what a
+    neighbour could see.
+  prompt: par-fresh-player
+  media: [par-phone-envelope]
+  ref: prompts/README.md
+
+- date: 2026-12-24
+  title: Fixed the crashes, the lost seats and the giveaways
+  tools: [codex, playwright]
+  model: GPT-6.3 Astra
+  detail: >-
+    A fault now closes one room and leaves the others running. A phone that locks in the lobby keeps its seat.
+    The thief’s envelope and an innocent one share the same colours and layout.
+  prompt: par-early-fixes
+  media: [par-phone-envelope]
+  ref: prompts/jobs/fix2.md
+
+- date: 2026-12-24
+  title: Put it online, then applied the playtest
+  tools: [codex, coolify]
+  model: GPT-6.3 Astra
+  detail: >-
+    The game went onto Coolify as one new app. The playtest report arrived during that first release, so a second
+    one followed with clearer scores, private retries and a television that can rejoin its room. Anyone with the
+    link can play. Search engines are asked to stay away.
+    The code repository is private and keeps the other job briefs and picture prompts in its prompts folder.
+  media: [par-tv-number, par-tv-accusation, par-tv-podium]
+  ref: prompts/jobs/fix3.md

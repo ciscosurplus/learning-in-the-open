@@ -1,0 +1,79 @@
+- date: 2026-12-24
+  title: Agree the file names before splitting the work
+  kind: worked
+  body: >-
+    The brief gave each worker its own folders and spelled out every file name and data shape. The game ran on
+    stand-ins while the paintings and voice were still being made. In the Git history the brief is at 13:40 and
+    the last of the three branches at 14:02.
+  tools: [codex, antigravity, claude]
+  ref: prompts/jobs/BRIEF.md
+
+- date: 2026-12-24
+  title: Check the crops as well as the paintings
+  kind: failed
+  body: >-
+    Clues depend on what a suspect wears or carries. Lady Sprout’s portrait passed its check against the clue
+    table, but her small picture stopped above the pug. The game now writes the traits beside each face, and
+    the small picture was cut again. Check every size a player will see.
+  tools: [antigravity]
+  ref: prompts/jobs/fix3.md
+
+- date: 2026-12-24
+  title: Give the finished build to someone who did not make it
+  kind: worked
+  body: >-
+    The builder had its own tests and full simulated games. A fresh Claude review still found two requests that
+    could stop the whole server, and a fresh Neon playtest found scores that were hard to read and a pug nobody
+    could see. Each reviewer got the brief and a list of ways to break it.
+  tools: [claude, antigravity]
+  ref: prompts/README.md
+
+- date: 2026-12-24
+  title: Look at the secret from the next chair
+  kind: failed
+  body: >-
+    The first version opened a red card for the thief and a green one for everybody else, so one glance ended the
+    mystery. We asked for a check while the reviews were still running and Astra matched the two. The
+    playtester, working on the older version, then reported the same fault independently.
+  tools: [codex, antigravity]
+  ref: prompts/jobs/fix1.md
+
+- date: 2026-12-24
+  title: Check that a tool is free before planning around it
+  kind: cost
+  body: >-
+    We expected a free Seedance 4.5 draft mode. It was not in the Picsart or Higgsfield catalogues available
+    through Codex, so there was no quote to accept. The rule was no zero quote, no clip. Three stills with CSS
+    motion were already the fallback, and they became the film.
+  tools: [codex, picsart, higgsfield]
+  ref: credits/film.md
+
+- date: 2026-12-24
+  title: Record the evidence before the screen moves on
+  kind: failed
+  body: >-
+    Both live test games finished, yet both audio checks failed. The script compared the clips after Play again
+    had added a new welcome to the expected list. The lists captured before the replay matched exactly, 50 and 58
+    clips. We compared the saved lists and did not repeat the live games.
+  tools: [playwright]
+  ref: docs/making-of.md
+
+- date: 2026-12-24
+  title: Keep the questions out of the code
+  kind: worked
+  body: >-
+    Questions, drawings, jokes and lines are data files with a checker, so new questions for the same house are a
+    small job. A new setting costs more. The title, suspects, clue table, art and film cues would all need to
+    change, and the checker expects the same number of each item.
+  tools: [claude, codex]
+  ref: docs/workshop.md
+
+- date: 2026-12-24
+  title: Try it on a real sofa before calling it finished
+  kind: next
+  body: >-
+    The tests used desktop browsers, a mobile WebKit engine and simulated keyboards. Nobody has tried a real
+    iPhone or a living-room television. Nobody has listened to the whole voice track either: the clips were
+    checked by transcript.
+  tools: [playwright]
+  ref: README.md

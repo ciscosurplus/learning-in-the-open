@@ -28,7 +28,7 @@ npm run add -- help
 
 - **Lesson kinds:** `worked`, `failed`, `cost`, `next` (what we would do differently).
 - **Comparison kinds:** `first-vs-final`, `sketch-vs-render`, `model-vs-model`, `before-after-feedback`, `other`. Both sides must be images. For two videos, save a matching still from each first (`ffmpeg -ss 3 -i clip.mp4 -frames:v 1 still.png`) and add the stills.
-- **Media ids** are unique across the whole repo, so start them with a short project code (`mdl-`, `ka-`, `kalv-`, `ct-`, `fs-`, `mv-`, `muse-`).
+- **Media ids** are unique across the whole repo, so start them with a short project code (`mdl-`, `ka-`, `kalv-`, `ct-`, `fs-`, `mv-`, `muse-`, `par-`).
 - **Videos:** `--start 4 --duration 12` keeps the best 12 seconds from second 4. `--mute` drops the sound.
 
 The media command never touches the original. It writes a compressed copy to `public/media/<slug>/` (JPEG up to 1600 px plus a thumb, or H.264 up to 1280 px plus a poster), strips metadata including GPS, and records the original's path so you can find it again.

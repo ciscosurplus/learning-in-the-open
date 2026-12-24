@@ -17,7 +17,7 @@ const clip = site.media.get(elves ? 'ct-teaser' : 'mdl-film-dusk')!;
 const poster = elves ? site.media.get('ct-goodbye-final')!.file : clip.thumb;
 const href = `/projects/${feature.slug}/`;
 const topics = [...new Set(site.projects.map(topic))];
-const order = ['maison-du-lac', 'mara-veyre', 'muse', 'chippy-and-tinker', 'tools-homepage',
+const order = ['maison-du-lac', 'mara-veyre', 'muse', 'parlour', 'chippy-and-tinker', 'tools-homepage',
   'golf-coach', 'meraki-espresso', 'film-studio', 'kuca-adria', 'kuca-adria-living-version'];
 const rank = (slug: string) => order.includes(slug) ? order.indexOf(slug) : order.length;
 const projects = [...site.projects].sort((a,b) => rank(a.slug) - rank(b.slug));
