@@ -1,3 +1,4 @@
+import { fivePath, fiveTest, fiveTitle, fiveSource } from '../lib/five';
 import { getSite } from '../lib/content';
 import { exerciseFor } from '../lib/home';
 import { lessonId } from '../lib/format';
@@ -6,6 +7,11 @@ import { lessonId } from '../lib/format';
 export function GET() {
   const site = getSite();
   const rows: { href: string; title: string; group: string; keywords: string }[] = [];
+  const test = fiveTest(site);
+  if (test) rows.push({
+    href: fivePath, title: fiveTitle, group: 'Model test · Maison du Lac',
+    keywords: [fiveSource, 'dining room S08 price scorecard Higgsfield', test.prompt.model].join(' '),
+  });
   for (const p of site.projects) {
     const url = `/projects/${p.slug}/`;
     rows.push({ href: url, title: p.title, group: 'Project', keywords: exerciseFor(p, site.isPublic)?.title ?? p.kind });

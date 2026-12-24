@@ -33,6 +33,10 @@ npm run add -- help
 
 The media command never touches the original. It writes a compressed copy to `public/media/<slug>/` (JPEG up to 1600 px plus a thumb, or H.264 up to 1280 px plus a poster), strips metadata including GPS, and records the original's path so you can find it again.
 
+For a short H.264 model test that already fits the web limits, run
+`scripts/add-media.sh <slug> <file> <id> --keep-frames`. This keeps the compressed video stream intact,
+drops audio and writes a poster. Use it for comparisons where re-encoding could change the result.
+
 ## Before you push
 
 ```sh

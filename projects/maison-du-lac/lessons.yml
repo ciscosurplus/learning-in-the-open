@@ -274,3 +274,49 @@
     - threejs
     - playwright
   ref: 10_Creator/MDL_CR_Production_lessons_v01.md
+
+# Five seconds, five AI video models
+- date: 2026-12-24
+  kind: worked
+  title: Track a chair, a column and the far shore
+  body: When the camera tracks right, nearby objects should move left faster than distant ones. With Kling the
+    chairs moved 18% of the frame width and the column 12%. The distant shore stayed steady.
+  tools:
+    - higgsfield
+    - kling
+    - muse
+  ref: 16_Video_Comparison/public/index.html
+
+- date: 2026-12-24
+  kind: failed
+  title: A wider reveal can add furniture
+  body: Happy Wan moved the chairs over half a frame to the left. A new chair and table end appeared on the
+    right. Compare the final frame to the original before using a shot of a fixed design.
+  tools:
+    - higgsfield
+    - kling
+    - muse
+  ref: 16_Video_Comparison/public/index.html
+
+- date: 2026-12-24
+  kind: cost
+  title: Choose the length of the edit before paying for a take
+  body: For a two-second insert, Kling at an estimated $0.245 held the shore steady. For a quiet five-second
+    shot, Seedance 2.6 at $1.3235 gave the gentlest move. Both prices cover the full five seconds.
+  tools:
+    - higgsfield
+    - kling
+    - muse
+  ref: 16_Video_Comparison/public/index.html
+
+- date: 2026-12-24
+  kind: next
+  title: Repeat a close result before choosing a model
+  body: Kling and Muse finished a tenth of a point apart on the combined score. These were single takes at
+    different resolutions, with a discount on Muse. Run several matched takes before making a general
+    recommendation.
+  tools:
+    - higgsfield
+    - kling
+    - muse
+  ref: 16_Video_Comparison/public/index.html

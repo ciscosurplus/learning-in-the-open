@@ -1,0 +1,57 @@
+[
+  {
+    "id": "mdl-five-kling",
+    "resolution": "480p",
+    "endpoint": "kling-video/v4.5-preview/image-to-video",
+    "fidelity": 9.5,
+    "realism": 9,
+    "motion": 8.5,
+    "detail": 7.5,
+    "chairs": 18,
+    "column": 12
+  },
+  {
+    "id": "mdl-five-sd26",
+    "resolution": "720p",
+    "endpoint": "bytedance/seedance-2.6/image-to-video",
+    "fidelity": 9.5,
+    "realism": 9,
+    "motion": 9.5,
+    "detail": 8.5,
+    "chairs": 8,
+    "column": 7
+  },
+  {
+    "id": "mdl-five-muse",
+    "resolution": "720p",
+    "endpoint": "meta/muse-video-2.0/reference-to-video",
+    "fidelity": 8.5,
+    "realism": 8.5,
+    "motion": 7,
+    "detail": 9,
+    "chairs": 13,
+    "column": 6
+  },
+  {
+    "id": "mdl-five-sd25",
+    "resolution": "480p",
+    "endpoint": "bytedance/seedance-2.5/image-to-video",
+    "fidelity": 8,
+    "realism": 7.5,
+    "motion": 6.5,
+    "detail": 6.5,
+    "chairs": 31,
+    "column": 26
+  },
+  {
+    "id": "mdl-five-wan",
+    "resolution": "480p",
+    "endpoint": "alibaba/happy-wan/image-to-video",
+    "fidelity": 6.5,
+    "realism": 7.5,
+    "motion": 4.5,
+    "detail": 7.5,
+    "chairs": 56,
+    "column": 40
+  }
+]

@@ -74,6 +74,7 @@ approval_reason: ""              # e.g. "Client work" or "Shows a real person's 
   amount: 120
   unit: credits         # credits | GBP | USD | EUR
   what: Twelve Kling 2.5 clips at 10 credits each
+  media: [mdl-clip]     # optional, links the cost to its output and inherits its visibility
   ref: 06_Film/log.md
 ```
 

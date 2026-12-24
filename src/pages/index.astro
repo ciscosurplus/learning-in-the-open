@@ -5,6 +5,7 @@ import StepItem from '../components/StepItem.astro';
 import Compare from '../components/Compare.astro';
 import { getSite } from '../lib/content';
 import { topic } from '../lib/home';
+import { fivePath, fiveTest, fiveTitle } from '../lib/five';
 import { films } from '../lib/films';
 import { duration } from '../lib/format';
 
@@ -20,8 +21,9 @@ const order = ['maison-du-lac', 'mara-veyre', 'muse', 'chippy-and-tinker', 'tool
   'golf-coach', 'meraki-espresso', 'film-studio', 'kuca-adria', 'kuca-adria-living-version'];
 const rank = (slug: string) => order.includes(slug) ? order.indexOf(slug) : order.length;
 const projects = [...site.projects].sort((a,b) => rank(a.slug) - rank(b.slug));
+const five = fiveTest(site);
 const recent = [
-  ['maison-du-lac', 'mdl-flow-kitchen-compare', 'Which way should the kitchen island run?'],
+  ...(!five ? [['maison-du-lac', 'mdl-flow-kitchen-compare', 'Which way should the kitchen island run?']] : []),
   ['mara-veyre', 'mv-ep17-corners-compare', 'Can four poles predict a roofline?'],
   ['muse', 'muse-crowd-scale', 'A festival stage or a beach gathering?'],
 ].flatMap(([slug, id, title]) => {
@@ -59,13 +61,22 @@ const drone = site.media.get('mdl-drone-four-way');
     </div>
   </section>
 
-  {recent.length > 1 && <section class="shelf" id="new" aria-labelledby="new-heading">
+  {(five || recent.length > 1) && <section class="shelf" id="new" aria-labelledby="new-heading">
     <div class="wrap">
       <div class="shelf-head">
         <h2 id="new-heading">New comparisons</h2>
         <a class="plain-link" href="/prompts/">Browse all prompts →</a>
       </div>
-      <div class="recent-pairs">
+      <div class:list={['recent-pairs', { 'one-test': five && !recent.length }]}>
+        {five && (
+          <a href={fivePath}>
+            <div class="pair-preview five-preview">
+              <img src={five.film.thumb} alt="Five views across the same dining room" width={five.film.width} height={five.film.height}/>
+            </div>
+            <p class="kicker">Maison du Lac · Video test</p>
+            <h3>{fiveTitle}</h3>
+          </a>
+        )}
         {recent.map(({project, pair, title, before, after}) => (
           <a href={`/compare/#${pair.id}`}>
             <div class="pair-preview">

@@ -5,6 +5,7 @@
   its prompts and costs; then every picture and film it holds.
 */
 import { exerciseFor } from '../../lib/home';
+import { fivePath, fiveTest, fiveTitle } from '../../lib/five';
 import { films } from '../../lib/films';
 import Save from '../../components/Save.astro';
 import Base from '../../layouts/Base.astro';
@@ -36,6 +37,7 @@ const lessonGroups = LESSON_KINDS.map(kind => ({ kind, list: p.lessons.filter(l 
 const usedPrompts = p.prompts;
 const host = (url: string) => url.replace(/^https:\/\//, '').replace(/\/$/, '');
 
+const five = p.slug === 'maison-du-lac' ? fiveTest(site) : null;
 const editions = p.slug === 'chippy-and-tinker' ? films(site) : [];
 const sets = p.slug === 'muse' ? p.media.filter(m => m.kind === 'video').sort((a,b) => b.date.localeCompare(a.date)) : [];
 const [leadSet, ...otherSets] = sets;
@@ -78,8 +80,9 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
           </div>
           <h1 id="project-h">{p.title}</h1>
           <p class="hero__lead">{p.summary}</p>
-          <div class="feature-links">
+          <div class:list={['feature-links', { 'has-five': !!five }]}>
             {practice && <a class="ink-button" href="#practice">Start lesson <span aria-hidden="true">↓</span></a>}
+            {five && <a class="plain-link" href={fivePath}>Five-model test ↗</a>}
             <Save href={url} title={p.title} label />
           </div>
           <details class="project-details">
@@ -260,6 +263,7 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
             {usedPrompts.map(pr => (
               <li class="promptcard" id={`prompt-${pr.id}`}>
                 <h3 class="promptcard__title">{pr.title}</h3>
+                {five?.prompt === pr && <a class="prompt-related" href={fivePath}>{fiveTitle} →</a>}
                 <p class="promptcard__meta">
                   <time datetime={pr.date}>{day(pr.date)}</time>
                   {pr.model && <span> · {pr.model}</span>}

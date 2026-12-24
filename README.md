@@ -20,6 +20,10 @@ Each project opens with a short exercise. Compare two frames, reveal the lesson,
 
 The full 2:06 Chippy and Tinker edition and the 44-second final cut include the original family dedications and spoken greetings, approved for the login-protected site. Keep personal names out of text, prompts, captions and filenames. Both films and their WebVTT tracks stay out of the public build. Source masters and local preview copies stay outside the repository.
 
+### Five seconds, five AI video models
+
+[The Maison du Lac test](https://lab.ngnc.net/projects/maison-du-lac/five/) uses the five compressed H.264 picture streams from [the original experiment](https://five.ngnc.net/). The player compares the first 120 frames of each. The stills retain the original endpoints. Price and visual scores are derived from the API estimates in `costs.yml` and the marks in `projects/maison-du-lac/five.json`. Changing the price weight only affects the current view.
+
 ## Add something
 
 See [CAPTURE.md](CAPTURE.md). In short:

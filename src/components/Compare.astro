@@ -4,6 +4,7 @@
    that works by drag and by the arrow keys; the frame takes the after image's proportions from
    data-ratio, read by the script (no inline style, for the Content-Security-Policy). */
 import type { Comparison } from '../lib/content';
+import { fivePath, fiveTest } from '../lib/five';
 import { getSite } from '../lib/content';
 import { fullSize } from '../lib/media';
 import { COMPARISON_LABEL } from '../lib/format';
@@ -21,6 +22,7 @@ const a = fullSize(after);
 const bs = fullSize(before);
 const id = practice ? `practice-${c.id}` : `cmp-${c.id}`;
 const H = headingLevel;
+const showFive = c.id.startsWith('mdl-five-') && fiveTest(site);
 const linkedPrompts = project.prompts.filter(p => p.media.includes(c.before) || p.media.includes(c.after));
 ---
 <article class="compare" data-compare-project={c.project} id={practice ? undefined : c.id} aria-labelledby={practice ? 'practice-h' : `${id}-h`}>
@@ -44,6 +46,7 @@ const linkedPrompts = project.prompts.filter(p => p.media.includes(c.before) || 
     <label class="cmp__hint" for={`${id}-range`} hidden>Drag the line or use the arrow keys to compare</label>
   </figure>
   {!practice && c.note && <p class="compare__note">{c.note}</p>}
+  {!practice && showFive && <a class="prompt-related" href={fivePath}>Play all five takes →</a>}
   {!practice && linkedPrompts.length > 0 && (
     <details class="comparison-prompts">
       <summary>{linkedPrompts.length === 1 ? 'See the prompt' : `See ${linkedPrompts.length} prompts`}</summary>

@@ -981,3 +981,285 @@
     draft. Silent work print.
   approval: needed
   approval_reason: Working study from the next batch, outside the version 19 inventory.
+
+# Five seconds, five AI video models
+- id: mdl-five-reference
+  title: Dining room S08, the portrait reference
+  kind: image
+  file: media/maison-du-lac/mdl-five-reference.jpg
+  thumb: media/maison-du-lac/mdl-five-reference-thumb.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/reference.jpg
+  width: 540
+  height: 960
+  date: 2026-12-24
+  tools: []
+  caption: The frame sent to all five models. Pick out the chair backs, pendant cable, steel column and far
+    shore before playing a take.
+
+- id: mdl-five-all
+  title: Five seconds, five video models
+  kind: video
+  file: media/maison-du-lac/mdl-five-all.mp4
+  thumb: media/maison-du-lac/mdl-five-all-poster.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/comparison.mp4
+  width: 1280
+  height: 600
+  duration: 5
+  date: 2026-12-24
+  tools:
+    - ffmpeg
+  caption: The first 120 frames of each take, aligned at 24 frames per second. Play the silent film to compare
+    the pace of all five moves.
+
+- id: mdl-five-scores
+  title: Dining room test, scorecard
+  kind: image
+  file: media/maison-du-lac/mdl-five-scores.jpg
+  thumb: media/maison-du-lac/mdl-five-scores-thumb.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/scores.jpg
+  width: 1200
+  height: 1200
+  date: 2026-12-24
+  tools:
+    - higgsfield
+  caption: Picture quality counts for 85% and price for 15%. The prices are API estimates at submission.
+
+- id: mdl-five-cover
+  title: One dining room, five camera moves
+  kind: image
+  file: media/maison-du-lac/mdl-five-cover.jpg
+  thumb: media/maison-du-lac/mdl-five-cover-thumb.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/cover.jpg
+  width: 1200
+  height: 630
+  date: 2026-12-24
+  tools:
+    - higgsfield
+  caption: The five frames from the Maison du Lac comparison, in order of the original score graphic.
+
+- id: mdl-five-kling
+  title: Kling 4.5 Preview in the dining room
+  kind: video
+  file: media/maison-du-lac/mdl-five-kling.mp4
+  thumb: media/maison-du-lac/mdl-five-kling-poster.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/kling.mp4
+  width: 480
+  height: 848
+  duration: 5
+  date: 2026-12-24
+  tools:
+    - higgsfield
+    - kling
+  caption: The near chairs slide left faster than the column. The shore holds and the pendant cable stays
+    straight. The camera travels a little far and the leaves soften, but the first two seconds make a steady
+    insert.
+  model: Kling 4.5 Preview
+
+- id: mdl-five-kling-first
+  title: Kling 4.5 Preview, opening frame
+  kind: image
+  file: media/maison-du-lac/mdl-five-kling-first.jpg
+  thumb: media/maison-du-lac/mdl-five-kling-first-thumb.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/kling-first.jpg
+  width: 540
+  height: 960
+  date: 2026-12-24
+  tools:
+    - higgsfield
+    - kling
+  caption: The S08 still was supplied as the first frame. Use the pendant and column as landmarks.
+  model: Kling 4.5 Preview
+
+- id: mdl-five-kling-last
+  title: Kling 4.5 Preview, final frame
+  kind: image
+  file: media/maison-du-lac/mdl-five-kling-last.jpg
+  thumb: media/maison-du-lac/mdl-five-kling-last-thumb.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/kling-last.jpg
+  width: 540
+  height: 960
+  date: 2026-12-24
+  tools:
+    - higgsfield
+    - kling
+  caption: The chairs moved about 18% of the frame width to the left. The column moved about 12% to the left.
+  model: Kling 4.5 Preview
+
+- id: mdl-five-sd26
+  title: Seedance 2.6 in the dining room
+  kind: video
+  file: media/maison-du-lac/mdl-five-sd26.mp4
+  thumb: media/maison-du-lac/mdl-five-sd26-poster.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/sd26.mp4
+  width: 720
+  height: 1280
+  duration: 5
+  date: 2026-12-24
+  tools:
+    - higgsfield
+  caption: This is the smallest move. Watch the detail in the vase and fabric, then the slight darkening at the
+    end. The opening settles briefly before the gentle glide. This is the take to hold for five seconds.
+  model: Seedance 2.6
+
+- id: mdl-five-sd26-first
+  title: Seedance 2.6, opening frame
+  kind: image
+  file: media/maison-du-lac/mdl-five-sd26-first.jpg
+  thumb: media/maison-du-lac/mdl-five-sd26-first-thumb.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/sd26-first.jpg
+  width: 540
+  height: 960
+  date: 2026-12-24
+  tools:
+    - higgsfield
+  caption: The S08 still was supplied as the first frame. Use the pendant and column as landmarks.
+  model: Seedance 2.6
+
+- id: mdl-five-sd26-last
+  title: Seedance 2.6, final frame
+  kind: image
+  file: media/maison-du-lac/mdl-five-sd26-last.jpg
+  thumb: media/maison-du-lac/mdl-five-sd26-last-thumb.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/sd26-last.jpg
+  width: 540
+  height: 960
+  date: 2026-12-24
+  tools:
+    - higgsfield
+  caption: The chairs moved about 8% of the frame width to the left. The column moved about 7% to the left.
+  model: Seedance 2.6
+
+- id: mdl-five-muse
+  title: Muse Video 2.0 in the dining room
+  kind: video
+  file: media/maison-du-lac/mdl-five-muse.mp4
+  thumb: media/maison-du-lac/mdl-five-muse-poster.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/muse.mp4
+  width: 720
+  height: 1280
+  duration: 5
+  date: 2026-12-24
+  tools:
+    - higgsfield
+    - muse
+  caption: The upholstery, vase leaves and reflected chair legs stay distinct. The camera accelerates and a
+    point on the far shore slides right. The first three seconds give the quieter cut.
+  model: Muse Video 2.0
+
+- id: mdl-five-muse-first
+  title: Muse Video 2.0, opening frame
+  kind: image
+  file: media/maison-du-lac/mdl-five-muse-first.jpg
+  thumb: media/maison-du-lac/mdl-five-muse-first-thumb.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/muse-first.jpg
+  width: 540
+  height: 960
+  date: 2026-12-24
+  tools:
+    - higgsfield
+    - muse
+  caption: Muse used the still as a reference. Check how closely it recreated the first frame.
+  model: Muse Video 2.0
+
+- id: mdl-five-muse-last
+  title: Muse Video 2.0, final frame
+  kind: image
+  file: media/maison-du-lac/mdl-five-muse-last.jpg
+  thumb: media/maison-du-lac/mdl-five-muse-last-thumb.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/muse-last.jpg
+  width: 540
+  height: 960
+  date: 2026-12-24
+  tools:
+    - higgsfield
+    - muse
+  caption: The chairs moved about 13% of the frame width to the left. The column moved about 6% to the left.
+  model: Muse Video 2.0
+
+- id: mdl-five-sd25
+  title: Seedance 2.5 in the dining room
+  kind: video
+  file: media/maison-du-lac/mdl-five-sd25.mp4
+  thumb: media/maison-du-lac/mdl-five-sd25-poster.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/sd25.mp4
+  width: 480
+  height: 854
+  duration: 5
+  date: 2026-12-24
+  tools:
+    - higgsfield
+  caption: The pendant cable stays straight and the shore barely shifts. The first lamp leaves the frame as the
+    chairs travel nearly a third of its width. Try cutting at two seconds.
+  model: Seedance 2.5
+
+- id: mdl-five-sd25-first
+  title: Seedance 2.5, opening frame
+  kind: image
+  file: media/maison-du-lac/mdl-five-sd25-first.jpg
+  thumb: media/maison-du-lac/mdl-five-sd25-first-thumb.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/sd25-first.jpg
+  width: 540
+  height: 960
+  date: 2026-12-24
+  tools:
+    - higgsfield
+  caption: The S08 still was supplied as the first frame. Use the pendant and column as landmarks.
+  model: Seedance 2.5
+
+- id: mdl-five-sd25-last
+  title: Seedance 2.5, final frame
+  kind: image
+  file: media/maison-du-lac/mdl-five-sd25-last.jpg
+  thumb: media/maison-du-lac/mdl-five-sd25-last-thumb.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/sd25-last.jpg
+  width: 540
+  height: 960
+  date: 2026-12-24
+  tools:
+    - higgsfield
+  caption: The chairs moved about 31% of the frame width to the left. The column moved about 26% to the left.
+  model: Seedance 2.5
+
+- id: mdl-five-wan
+  title: Happy Wan in the dining room
+  kind: video
+  file: media/maison-du-lac/mdl-five-wan.mp4
+  thumb: media/maison-du-lac/mdl-five-wan-poster.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/wan.mp4
+  width: 478
+  height: 854
+  duration: 5
+  date: 2026-12-24
+  tools:
+    - higgsfield
+  caption: Follow the column behind the light. The move reveals a new table end and a chair beyond the source
+    image. They look plausible, but the reference cannot confirm them.
+  model: Happy Wan
+
+- id: mdl-five-wan-first
+  title: Happy Wan, opening frame
+  kind: image
+  file: media/maison-du-lac/mdl-five-wan-first.jpg
+  thumb: media/maison-du-lac/mdl-five-wan-first-thumb.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/wan-first.jpg
+  width: 540
+  height: 960
+  date: 2026-12-24
+  tools:
+    - higgsfield
+  caption: The S08 still was supplied as the first frame. Use the pendant and column as landmarks.
+  model: Happy Wan
+
+- id: mdl-five-wan-last
+  title: Happy Wan, final frame
+  kind: image
+  file: media/maison-du-lac/mdl-five-wan-last.jpg
+  thumb: media/maison-du-lac/mdl-five-wan-last-thumb.jpg
+  original: ~/Downloads/maison-du-lac/16_Video_Comparison/public/wan-last.jpg
+  width: 540
+  height: 960
+  date: 2026-12-24
+  tools:
+    - higgsfield
+  caption: The chairs moved about 56% of the frame width to the left. The column moved about 40% to the left.
+  model: Happy Wan

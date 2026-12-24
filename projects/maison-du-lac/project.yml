@@ -8,13 +8,13 @@ summary: >-
 kind: concept-house
 status: live
 started: 2026-03-11
-updated: 2026-12-23
+updated: 2026-12-24
 order: 1
 live_url: https://maison.ngnc.net
 source:
   - ~/Downloads/maison-du-lac
 repo: ciscosurplus/maison-du-lac
-tools: [google-flow, claude, claude-code, codex, notebooklm, blender, higgsfield, nano-banana, kling, elevenlabs, hyperframes, ffmpeg, rife, real-esrgan, playwright, threejs, coolify]
+tools: [google-flow, muse, claude, claude-code, codex, notebooklm, blender, higgsfield, nano-banana, kling, elevenlabs, hyperframes, ffmpeg, rife, real-esrgan, playwright, threejs, coolify]
 cover: mdl-s01-test-v1
 approval: none
 approval_reason: ""

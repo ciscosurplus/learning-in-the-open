@@ -414,3 +414,44 @@
   ref: 15_Flow_Plan/out/videos/v4/
   approval: needed
   approval_reason: Working study from the next batch, outside the version 19 inventory.
+
+# Five seconds, five AI video models
+- date: 2026-12-24
+  title: Asked five video models for the same slow track
+  tools:
+    - higgsfield
+    - kling
+    - muse
+  model: Kling 4.5 Preview, Seedance 2.6, Muse Video 2.0, Seedance 2.5, Happy Wan
+  detail: We sent one portrait crop of dining room S08 to five models through Higgsfield. Each got one
+    five-second take at its lowest listed resolution. We asked for a level 20 cm glide to the right. The chair
+    backs should drift left while the far shore holds still.
+  prompt: five-dining-track
+  media:
+    - mdl-five-reference
+    - mdl-five-all
+  ref: 16_Video_Comparison/public/index.html
+
+- date: 2026-12-24
+  title: Measured movement against the same landmarks
+  tools:
+    - ffmpeg
+  detail: We tracked features on the chairs and the steel column on a common 540-pixel-wide view. Taking the
+    first 120 frames at 24 fps gave every model the same five seconds. The movement of the chairs ranged from
+    8% to 56% of the frame width.
+  media:
+    - mdl-five-sd26-last
+    - mdl-five-wan-last
+  ref: 16_Video_Comparison/public/index.html
+
+- date: 2026-12-24
+  title: Scored picture quality and the price of the take
+  tools:
+    - higgsfield
+  detail: We scored the pictures before adding price. Seedance 2.6 led on picture quality at 9.2 out of 10. With
+    price weighted at 15%, Kling 4.5 Preview led overall at 8.6. The five estimates totalled $2.61 rounded.
+    The API did not confirm the final bill.
+  media:
+    - mdl-five-scores
+    - mdl-five-cover
+  ref: 16_Video_Comparison/public/index.html

@@ -943,3 +943,37 @@
   ref: 15_Flow_Plan/asset_data.py, V4-04
   approval: needed
   approval_reason: Working study from the next batch, outside the version 19 inventory.
+
+# Five seconds, five AI video models
+- id: five-dining-track
+  title: Five video models, one slow track across the dining room
+  date: 2026-12-24
+  tools:
+    - higgsfield
+    - kling
+    - muse
+  model: Kling 4.5 Preview, Seedance 2.6, Muse Video 2.0, Seedance 2.5, Happy Wan
+  prompt: >
+    Use the exact supplied vertical picture as the opening frame. One continuous five-second architectural
+    shot. Glide the camera slowly to the right by about 20 cm at constant speed, on a level sideways track.
+    The near dining chairs and table drift slightly left against the almost fixed distant lake and hills.
+    Preserve the original composition, warm sunset light, glass, steel column, straight lines, pendant,
+    chairs, bowls and vase. The room is still. Only a faint natural shimmer on the lake. No zoom, no cuts, no
+    people, no new objects, no lettering, no music, no speech.
+  notes: Each model got the same vertical S08 dining room image. Muse took it as a reference with an added
+    @Image1 tag. The other four took it as the first frame. The 20 cm is a direction for the camera. We
+    measured the resulting movement as a share of the picture width.
+  media:
+    - mdl-five-reference
+    - mdl-five-all
+    - mdl-five-kling
+    - mdl-five-sd26
+    - mdl-five-muse
+    - mdl-five-sd25
+    - mdl-five-wan
+    - mdl-five-kling-last
+    - mdl-five-sd26-last
+    - mdl-five-muse-last
+    - mdl-five-sd25-last
+    - mdl-five-wan-last
+  ref: 16_Video_Comparison/public/index.html

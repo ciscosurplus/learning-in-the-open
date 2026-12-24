@@ -46,7 +46,7 @@ button:active,.ink-button:active {transform: scale(.97)}
 @media(max-width:360px){.library-actions button,.library-actions button:first-child,.nav .nav__toggle{width:32px}}
 
 /* The library has a variable number of results. Let the content set the page height. */
-html[data-page=home] main > section {min-height:0;height:auto;padding:0;display:block}
+html[data-page=home] main > section:is(.shelf,.hero) {min-height:0;height:auto;padding:0;display:block}
 html[data-page=home] main > section > .wrap {height:auto;min-height:0;display:block}
 html[data-page=home] main > .feature > .wrap, html[data-page=home] main > .shelf > .test {
   display:grid;grid-template-columns: minmax(0,40fr) minmax(0,58fr); gap:5%;align-items:center;
@@ -354,4 +354,15 @@ html[data-page=content] main>.tool-head+#all {padding-top:40px}
 @media(max-width:767px){
   .episode-clips {grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
   .episode-clips a:not(.thumb) {font-size:20px}
+}
+
+.recent-pairs.one-test {grid-template-columns:minmax(0, 540px)}
+.pair-preview.five-preview {display:block;background:#132624}
+.five-preview img {object-fit:contain}
+.five-callout {display:grid;gap:12px;font-size:17px;line-height:1.3}
+.five-callout img {border-radius:10px}
+.five-callout:hover strong {color:var(--rust)}
+.feature-links.has-five {flex-wrap:wrap;gap:8px 22px}
+@media(max-width:1023px) {
+  .five-callout {grid-column:1/-1;max-width:520px}
 }

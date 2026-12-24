@@ -76,3 +76,56 @@
   what: Google Flow batches 1 to 16 together, including retries and enlargements. Version 19 records 3,456 left
     from 10,028.
   ref: 15_Flow_Plan/MDL_FLOW_Asset_Plan_v19.html
+
+# Five seconds, five AI video models
+- date: 2026-12-24
+  tools:
+    - higgsfield
+    - kling
+  amount: 0.245
+  unit: USD
+  what: Five-second dining room test, Kling 4.5 Preview at 480p. API estimate.
+  media:
+    - mdl-five-kling
+  ref: 16_Video_Comparison/public/index.html
+
+- date: 2026-12-24
+  tools:
+    - higgsfield
+  amount: 1.3235
+  unit: USD
+  what: Five-second dining room test, Seedance 2.6 at 720p. API estimate at the base rate before discounts.
+  media:
+    - mdl-five-sd26
+  ref: 16_Video_Comparison/public/index.html
+
+- date: 2026-12-24
+  tools:
+    - higgsfield
+    - muse
+  amount: 0.2
+  unit: USD
+  what: Five-second dining room test, Muse Video 2.0 at 720p. API estimate with a 50% discount.
+  media:
+    - mdl-five-muse
+  ref: 16_Video_Comparison/public/index.html
+
+- date: 2026-12-24
+  tools:
+    - higgsfield
+  amount: 0.5885
+  unit: USD
+  what: Five-second dining room test, Seedance 2.5 at 480p. API estimate.
+  media:
+    - mdl-five-sd25
+  ref: 16_Video_Comparison/public/index.html
+
+- date: 2026-12-24
+  tools:
+    - higgsfield
+  amount: 0.25
+  unit: USD
+  what: Five-second dining room test, Happy Wan at 480p. API estimate.
+  media:
+    - mdl-five-wan
+  ref: 16_Video_Comparison/public/index.html

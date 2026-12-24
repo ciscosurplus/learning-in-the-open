@@ -104,6 +104,7 @@ export interface Lesson {
 }
 
 export interface Cost {
+  media: string[];
   project: string;
   date: string;
   tools: string[];
@@ -493,7 +494,7 @@ function readProject(slug: string, P: Problems): Project | null {
   // costs.yml (optional)
   project.costs = stable(asList(readYaml(f('costs.yml'), P, false), f('costs.yml'), P).map((d, i) => {
     const e = new Entry(d, `${where('costs.yml')} entry ${i + 1}`, P);
-    return { project: slug, date: e.date('date'), tools: e.list('tools'), amount: e.num('amount') ?? 0, unit: e.oneOf('unit', COST_UNITS), what: e.str('what'), approval: e.oneOf('approval', TEXT_APPROVALS, 'none'), ref: e.opt('ref') };
+    return { project: slug, date: e.date('date'), tools: e.list('tools'), media: e.list('media'), amount: e.num('amount') ?? 0, unit: e.oneOf('unit', COST_UNITS), what: e.str('what'), approval: e.oneOf('approval', TEXT_APPROVALS, 'none'), ref: e.opt('ref') };
   }), byDateAsc);
 
   // comparisons.yml (optional)
@@ -584,6 +585,7 @@ function build(): Site {
     if (p.cover && allMedia.get(p.cover)?.kind === 'video') P.warn(`projects/${p.slug}/project.yml`, `cover "${p.cover}" is a video; its poster frame is shown`);
     p.steps.forEach(s => s.media.forEach(id => mustExist(id, `projects/${p.slug}/steps.yml step ${s.index} ("${s.title.slice(0, 48)}")`, 'media')));
     p.prompts.forEach(pr => pr.media.forEach(id => mustExist(id, `projects/${p.slug}/prompts.yml (${pr.id})`, 'media')));
+    p.costs.forEach(cost => cost.media.forEach(id => mustExist(id, `projects/${p.slug}/costs.yml (${cost.what})`, 'media')));
     p.comparisons.forEach(c => {
       const where = `projects/${p.slug}/comparisons.yml (${c.id})`;
       for (const id of [c.before, c.after]) {
@@ -632,7 +634,7 @@ function build(): Site {
       p.media = p.media.filter(m => !gone.has(m.id));
       p.steps = p.steps.filter(s => s.approval !== 'needed' && keeps(s.media));
       p.lessons = p.lessons.filter(l => l.approval !== 'needed');
-      p.costs = p.costs.filter(c => c.approval !== 'needed');
+      p.costs = p.costs.filter(c => c.approval !== 'needed' && keeps(c.media));
       p.prompts = p.prompts.filter(x => x.approval !== 'needed' && keeps(x.media));
       p.comparisons = p.comparisons.filter(c => c.approval !== 'needed' && keeps([c.before, c.after]));
       const promptsLeft = new Set(p.prompts.map(x => x.id));

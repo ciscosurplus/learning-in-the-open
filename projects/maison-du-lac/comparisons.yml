@@ -220,3 +220,94 @@
   after_label: Honed
   note: Look at the transition from the bright window shape to the surrounding stone. The edge softens even
     though the angle of light is similar.
+
+# Five seconds, five AI video models
+- id: mdl-five-compare-hold
+  title: Which take would you hold for five seconds?
+  kind: model-vs-model
+  before: mdl-five-kling-last
+  after: mdl-five-sd26-last
+  before_label: Kling 4.5 Preview
+  after_label: Seedance 2.6
+  note: The foreground chairs travel 18% of the frame width in Kling and 8% in Seedance 2.6. Both keep the shore
+    steady. Kling makes a good short insert. Seedance 2.6 gives the quieter hold.
+
+- id: mdl-five-compare-versions
+  title: Two Seedance versions, one instruction
+  kind: model-vs-model
+  before: mdl-five-sd25-last
+  after: mdl-five-sd26-last
+  before_label: Seedance 2.5
+  after_label: Seedance 2.6
+  note: Compare the lamp and the table edge. The 2.5 take carries the chairs 31% of the way across the frame. In
+    2.6 they move 8%. The two runs also used different resolutions.
+
+- id: mdl-five-compare-value
+  title: What changes for 4.5 extra cents?
+  kind: model-vs-model
+  before: mdl-five-muse-last
+  after: mdl-five-kling-last
+  before_label: Muse Video 2.0
+  after_label: Kling 4.5 Preview
+  note: Muse kept more texture in the fabric. Kling held the shore steadier. Check the vase leaves in the
+    stills, then play the two clips to judge the acceleration.
+
+- id: mdl-five-compare-travel
+  title: How much room did the model invent?
+  kind: model-vs-model
+  before: mdl-five-sd26-last
+  after: mdl-five-wan-last
+  before_label: Seedance 2.6
+  after_label: Happy Wan
+  note: Happy Wan moved the chairs 56% of the frame width, compared with 8% for Seedance 2.6. Inspect the new
+    chair and table end on the right. A convincing extension can still conflict with an approved design.
+
+- id: mdl-five-move-kling
+  title: Kling 4.5 Preview, how far did the camera move?
+  kind: other
+  before: mdl-five-kling-first
+  after: mdl-five-kling-last
+  before_label: Opening frame
+  after_label: Final frame
+  note: The near chairs slide left faster than the column. The shore holds and the pendant cable stays straight.
+    The camera travels a little far and the leaves soften, but the first two seconds make a steady insert.
+
+- id: mdl-five-move-sd26
+  title: Seedance 2.6, how far did the camera move?
+  kind: other
+  before: mdl-five-sd26-first
+  after: mdl-five-sd26-last
+  before_label: Opening frame
+  after_label: Final frame
+  note: This is the smallest move. Watch the detail in the vase and fabric, then the slight darkening at the
+    end. The opening settles briefly before the gentle glide. This is the take to hold for five seconds.
+
+- id: mdl-five-move-muse
+  title: Muse Video 2.0, how far did the camera move?
+  kind: other
+  before: mdl-five-muse-first
+  after: mdl-five-muse-last
+  before_label: Opening frame
+  after_label: Final frame
+  note: The upholstery, vase leaves and reflected chair legs stay distinct. The camera accelerates and a point
+    on the far shore slides right. The first three seconds give the quieter cut.
+
+- id: mdl-five-move-sd25
+  title: Seedance 2.5, how far did the camera move?
+  kind: other
+  before: mdl-five-sd25-first
+  after: mdl-five-sd25-last
+  before_label: Opening frame
+  after_label: Final frame
+  note: The pendant cable stays straight and the shore barely shifts. The first lamp leaves the frame as the
+    chairs travel nearly a third of its width. Try cutting at two seconds.
+
+- id: mdl-five-move-wan
+  title: Happy Wan, how far did the camera move?
+  kind: other
+  before: mdl-five-wan-first
+  after: mdl-five-wan-last
+  before_label: Opening frame
+  after_label: Final frame
+  note: Follow the column behind the light. The move reveals a new table end and a chair beyond the source
+    image. They look plausible, but the reference cannot confirm them.

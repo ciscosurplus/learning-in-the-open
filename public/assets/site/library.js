@@ -116,7 +116,10 @@ all('a[data-play], a.thumb--video').forEach(a => a.addEventListener('click', e =
 }));
 cinema.onclose = () => { video.pause(); video.removeAttribute('src'); video.load(); };
 all('video').forEach(v => v.addEventListener('play', () => {
-  all('video').forEach(other => { if (v !== other) other.pause(); });
+  const group = v.closest('[data-sync-player]');
+  all('video').forEach(other => {
+    if (v !== other && !group?.contains(other)) other.pause();
+  });
 }));
 
 if (select('.library')) {

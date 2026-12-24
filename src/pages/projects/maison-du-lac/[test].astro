@@ -1,0 +1,150 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Save from '../../../components/Save.astro';
+import { getSite } from '../../../lib/content';
+import { fivePath, fiveTest, fiveSource, fiveTitle } from '../../../lib/five';
+import { money, day } from '../../../lib/format';
+import '../../../styles/five.css';
+
+export function getStaticPaths() {
+  return fiveTest(getSite()) ? [{ params: { test: 'five' } }] : [];
+}
+const { house, prompt, reference, film, graphic, cover, results, total } = fiveTest(getSite())!;
+const ranked = [...results].sort((a,b) => b.overall - a.overall);
+const score = (n: number) => (Math.round(n * 10) / 10).toFixed(1);
+const project = `/projects/${house.slug}/`;
+---
+<Base current="compare" title={`${fiveTitle} | Maison du Lac`}
+  description="Compare five synchronised camera moves from the same dining room. Inspect the prompt, weigh cost against picture quality and choose a take.">
+  <div class="five">
+    <div class="wrap">
+      <header class="five-head">
+        <div class="five-line">
+          <p class="kicker"><a href={project}>← {house.title}</a> <span> / </span> Model test · {day(prompt.date)}</p>
+          <Save href={fivePath} title={fiveTitle} label/>
+        </div>
+        <h1>Five seconds, <em>five AI video models</em></h1>
+        <p>We asked for a 20 cm glide to the right. Which take keeps the shore still as the chairs move left?</p>
+      </header>
+
+      <section class="five-player" data-sync-player aria-label="Compare five video models">
+        <div class="five-line" data-modes hidden>
+          <div class="five-mode" role="group" aria-label="Comparison layout">
+            <button type="button" data-mode="all" aria-pressed="true">All five</button>
+            <button type="button" data-mode="pair" aria-pressed="false">Pick two</button>
+          </div>
+          <a class="five-text" href="#scores">See the scores ↓</a>
+        </div>
+        <div class="five-pickers" hidden>
+          {['Left', 'Right'].map((side, index) => (
+            <select aria-label={`${side} model`}>
+              {results.map((t,i) => <option value={t.id} selected={i===index}>{t.name}</option>)}
+            </select>
+          ))}
+        </div>
+        <div class="five-grid">
+          {results.map(t => (
+            <figure data-take={t.id}>
+              <video src={t.clip.file} poster={t.first.file} preload="none" muted playsinline controls
+                width={t.clip.width} height={t.clip.height} aria-label={t.name}/>
+              <figcaption>
+                <strong>{t.name}</strong>
+                <span>{t.resolution} · {money(t.usd,'USD')}</span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+        <div class="five-controls" hidden>
+          <button class="ink-button" type="button" data-toggle>Play</button>
+          <button type="button" data-reset>Reset</button>
+          <input type="range" min="0" max="120" step="1" value="0" aria-label="Seek all selected clips" />
+          <output>0.00 s</output>
+        </div>
+        <p role="status" class="five-message"></p>
+        <div class="five-links">
+          <a href={film.file} data-play>Watch all five in one film ↗</a>
+          <a href={reference.file}>View the source image ↗</a>
+          <a href="#prompt">Copy the prompt ↓</a>
+          <a href={fiveSource}>Open five.ngnc.net ↗</a>
+        </div>
+      </section>
+      <section class="five-block" id="scores" aria-labelledby="scores-h">
+        <p class="kicker">Scorecard · US${total.toFixed(2)} estimated in total</p>
+        <h2 id="scores-h">Which take would you pay for?</h2>
+        <p>For a two-second insert, we picked <strong>Kling 4.5 Preview</strong>. It held the horizon steady at about a fifth of the Seedance 2.6 quote. For a quiet five-second hold, <strong>Seedance 2.6</strong> came closest to the requested movement. Muse had the lowest estimate.</p>
+        <div class="five-weight" hidden>
+          <label for="price-weight">Price weight <output for="price-weight">15%</output></label>
+          <input id="price-weight" type="range" min="0" max="100" step="1" value="15"/>
+          <button type="button" class="five-text">Restore original</button>
+          <p role="status"></p>
+        </div>
+        <table class="five-table">
+          <caption class="sr-only">Scores out of ten and estimated US dollars per take</caption>
+          <thead><tr><th scope="col">Model</th>{['Fidelity','Realism','Motion','Detail','Visual','Est. USD','Price','Overall'].map(label=><th scope="col">{label}</th>)}</tr></thead>
+          <tbody>
+            {ranked.map(t => <tr data-visual={t.visual} data-price={t.price}>
+              <th scope="row"><a href={`#${t.id}`}>{t.name}</a></th>
+              <td data-label="Fidelity">{t.fidelity}</td>
+              <td data-label="Realism">{t.realism}</td>
+              <td data-label="Motion">{t.motion}</td>
+              <td data-label="Detail">{t.detail}</td>
+              <td data-label="Visual">{score(t.visual)}</td>
+              <td data-label="Est. USD">{money(t.usd,'USD')}</td>
+              <td data-label="Price">{score(t.price)}</td>
+              <td data-label="Overall">{score(t.overall)}</td>
+            </tr>)}
+          </tbody>
+        </table>
+        <p class="five-note">Each score is out of ten. Visual quality combines fidelity to the reference (30%), realism (25%), motion (25%) and detail (20%). The price score is ten times the cheapest estimate divided by the estimate for that take. The original ranking uses 85% visual quality and 15% price, calculated before rounding.</p>
+        <p class="five-note">These are Higgsfield API estimates at submission on {day(prompt.date)}. Muse included a 50% discount and Seedance 2.6 returned a base rate before discounts. The completion responses did not confirm final charges.</p>
+        <div class="five-links">
+          <a href={graphic.file} download>Download the original scorecard ↓</a>
+          <a href={cover.file}>View the five frames ↗</a>
+        </div>
+      </section>
+      <section class="five-block" aria-labelledby="watch-h">
+        <p class="kicker">Frame by frame</p>
+        <h2 id="watch-h">Follow the chairs and the column</h2>
+        <p>We tracked features on a common 540-pixel-wide view. The percentages below describe the approximate leftward movement across the frame. They cannot tell us how many centimetres the camera travelled.</p>
+        <div class="five-notes">
+          {ranked.map(t => (
+            <article id={t.id}>
+              <a class="five-still" href={t.clip.file} data-play aria-label={`Play ${t.name}`}>
+                <img src={t.last.thumb} width={t.last.width} height={t.last.height} alt={t.last.title} loading="lazy"/>
+                <span class="play" aria-hidden="true">▶</span>
+              </a>
+              <div>
+                <h3>{t.name}</h3>
+                <p class="five-stats">Chairs {t.chairs}% left · Column {t.column}% left</p>
+                <p>{t.clip.caption}</p>
+                <div class="five-links">
+                  <a href={`/compare/#${t.comparison.id}`}>Compare frames →</a>
+                  <a href={t.first.file}>First frame</a><a href={t.last.file}>Last frame</a>
+                  <a href={fiveSource + t.id.slice('mdl-five-'.length) + '.mp4'}>Original clip ↗</a>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+      <section class="five-block" id="prompt" aria-labelledby="prompt-h">
+        <p class="kicker">Repeat the test</p>
+        <h2 id="prompt-h">One prompt for all five takes</h2>
+        <p>Each model ran once at its lowest listed resolution. We supplied the 2160 × 3845 portrait version of dining room S08 as the first frame for four models. Muse took it as a reference with an extra <code>@Image1</code> tag.</p>
+        <pre class="promptcard__text">{prompt.prompt}</pre>
+        <button type="button" class="ink-button" data-copy hidden>Copy prompt</button>
+        <p class="five-note">Each take ran at 24 fps. The player compares the first 120 frames. Muse returned 120 frames and the others returned 121. Kling and Muse supplied audio. The player is silent and sound did not affect the scores. We scored the original pictures without retakes, grading, sharpening or upscaling. One interior shot cannot predict how a model will handle faces, dialogue or action.</p>
+        <details>
+          <summary>Model endpoints</summary>
+          {results.map(t => <p>{t.name} · <code>{t.endpoint}</code></p>)}
+        </details>
+        <div class="five-links">
+          <a href={fiveSource}>Original comparison ↗</a>
+          <a href={project}>Maison du Lac lessons →</a>
+          <a href={house.liveUrl}>Explore the house concept ↗</a>
+        </div>
+      </section>
+    </div>
+  </div>
+  <script is:inline type="module" src="/assets/site/five.js"></script>
+</Base>

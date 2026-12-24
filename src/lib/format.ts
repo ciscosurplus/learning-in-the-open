@@ -114,7 +114,7 @@ export const TOOL_KIND_LABEL: Record<string, string> = {
 export function money(amount: number, unit: string): string {
   const n = amount.toLocaleString('en-GB', { maximumFractionDigits: 2 });
   if (unit === 'GBP') return `£${n}`;
-  if (unit === 'USD') return `$${n}`;
+  if (unit === 'USD') return amount.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 4 });
   if (unit === 'EUR') return `€${n}`;
   return `${n} ${amount === 1 ? 'credit' : 'credits'}`;
 }

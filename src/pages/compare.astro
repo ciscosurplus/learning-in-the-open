@@ -2,10 +2,12 @@
 /* Every comparison from every project, newest first, each a before and after slider. */
 import Base from '../layouts/Base.astro';
 import Compare from '../components/Compare.astro';
+import { fivePath, fiveTest, fiveTitle } from '../lib/five';
 import { getSite } from '../lib/content';
 import { count, numberWord } from '../lib/format';
 
 const site = getSite();
+const five = fiveTest(site);
 const list = site.comparisons;
 const projects = new Set(list.map(c => c.project));
 ---
@@ -13,11 +15,15 @@ const projects = new Set(list.map(c => c.project));
   <section class="hero page-head compare-head" data-enter aria-labelledby="compare-h">
     <div class="wrap">
       <div class="grid page-head__grid">
-        <div class="page-head__text span-8">
+        <div class:list={['page-head__text',five ? 'span-6' : 'span-8']}>
           <p class="kicker">{count(list.length, 'comparison')} from {numberWord(projects.size)} {projects.size === 1 ? 'project' : 'projects'}</p>
           <h1 id="compare-h">Before and after</h1>
           <p class="hero__lead">Drag the line to see what changed between two takes, from a first sketch to a finished room, or when two models got the same prompt.</p>
         </div>
+        {five && <a class="five-callout span-5 start-8" href={fivePath}>
+          <img src={five.film.thumb} alt="" width={five.film.width} height={five.film.height}/>
+          <strong>{fiveTitle} →</strong>
+        </a>}
       </div>
     </div>
   </section>

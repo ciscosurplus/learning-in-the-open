@@ -3,6 +3,8 @@
 #
 #   scripts/add-media.sh <slug> <source-file> <name> [start-seconds] [duration-seconds] [--mute]
 #
+#   scripts/add-media.sh <slug> <source-file> <name> --keep-frames
+# Use --keep-frames for short web-ready H.264 tests. Keeps the encoded picture, drops audio.
 # Images: JPEG, at most 1600 px on the long edge, plus a 640 px thumb.
 # Videos: H.264 + AAC, at most 1280 px on the long edge, faststart, plus a poster JPEG.
 #         Optional start and duration trim the clip (default: whole clip, capped at 30 s).
@@ -47,11 +49,24 @@ case $ext in
     if [ "$mute" = 1 ] || ! ffprobe -v error -select_streams a -show_entries stream=index -of csv=p=0 "$src" | grep -q .; then
       audio="-an"
     fi
-    # shellcheck disable=SC2086
-    ffmpeg -nostdin -loglevel error -y -ss "$start" -t "$dur" -i "$src" \
-      -vf "scale=w=1280:h=1280:force_original_aspect_ratio=decrease:force_divisible_by=2" \
-      -c:v libx264 -preset slow -crf 28 -pix_fmt yuv420p $audio \
-      -map_metadata -1 -movflags +faststart "$file"
+    if [ "$start" = "--keep-frames" ]; then
+      if [ "$#" -ne 4 ] || ! ffprobe -v error -select_streams v:0 \
+        -show_entries stream=codec_name,pix_fmt,width,height:format=duration,size -of default=nw=1 "$src" |
+        awk -F= '{info[$1]=$2} END {exit !(info["codec_name"]=="h264" && info["pix_fmt"]=="yuv420p" &&
+          info["width"]<=1280 && info["height"]<=1280 && info["duration"]+0>0 && info["duration"]+0<=30 &&
+          info["size"]+0<=8388608)}'; then
+        echo "--keep-frames needs an untrimmed H.264 yuv420p clip within the web limits." >&2
+        exit 65
+      fi
+      ffmpeg -nostdin -loglevel error -y -i "$src" -map 0:v:0 -c:v copy -an \
+        -map_metadata -1 -map_chapters -1 -movflags +faststart "$file"
+    else
+      # shellcheck disable=SC2086
+      ffmpeg -nostdin -loglevel error -y -ss "$start" -t "$dur" -i "$src" \
+        -vf "scale=w=1280:h=1280:force_original_aspect_ratio=decrease:force_divisible_by=2" \
+        -c:v libx264 -preset slow -crf 28 -pix_fmt yuv420p $audio \
+        -map_metadata -1 -movflags +faststart "$file"
+    fi
     length=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$file")
     at=$(awk -v d="$length" 'BEGIN { t = d / 3; if (t > 2) t = 2; printf "%.2f", t }')
     ffmpeg -nostdin -loglevel error -y -ss "$at" -i "$file" -frames:v 1 -q:v 4 -map_metadata -1 "$poster"
