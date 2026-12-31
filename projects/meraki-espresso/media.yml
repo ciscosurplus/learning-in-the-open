@@ -74,3 +74,75 @@
   featured: true
   approval: needed
   approval_reason: Generated view of the manufacturer's product.
+
+# Captured on 31 December from a temporary copy of www/app. A browser fixture
+# supplied the recipe, values and state events. No physical machine was used.
+- id: me-read-only
+  title: The connected dashboard with sample readings
+  kind: image
+  file: media/meraki-espresso/me-read-only.jpg
+  thumb: media/meraki-espresso/me-read-only-thumb.jpg
+  original: ~/Downloads/meraki-espresso-ha/www/app/index.html, offline test with synthetic readings
+  date: 2026-12-31
+  tools: [playwright]
+  caption: In the test, the group reads 88.5 °C. The recipe sets the brew temperature to 95 °C. The two numbers describe different things.
+  width: 1600
+  height: 1268
+  approval: needed
+  approval_reason: Private app preview using synthetic data and a generated product image.
+
+- id: me-connecting
+  title: The machine is on but readings have stopped
+  kind: image
+  file: media/meraki-espresso/me-connecting.jpg
+  thumb: media/meraki-espresso/me-connecting-thumb.jpg
+  original: ~/Downloads/meraki-espresso-ha/www/app/index.html, offline test while reconnecting
+  date: 2026-12-31
+  tools: [playwright]
+  caption: The power indicator still says “Machine on”. The temperature, dose and steam readings have cleared, while the last known grind setting remains.
+  width: 1600
+  height: 1268
+  approval: needed
+  approval_reason: Private app preview using synthetic data and a generated product image.
+
+- id: me-powered-off
+  title: The machine is switched off
+  kind: image
+  file: media/meraki-espresso/me-powered-off.jpg
+  thumb: media/meraki-espresso/me-powered-off-thumb.jpg
+  original: ~/Downloads/meraki-espresso-ha/www/app/index.html, offline test with simulated power off
+  date: 2026-12-31
+  tools: [playwright]
+  caption: Once the simulated power signal changes, both the badge and the headline say the machine is off. The recipe stays visible.
+  width: 1600
+  height: 1268
+  approval: needed
+  approval_reason: Private app preview using synthetic data and a generated product image.
+
+- id: me-read-only-recipe
+  title: A 36 g target and a 40 g setting
+  kind: image
+  file: media/meraki-espresso/me-read-only-recipe.jpg
+  thumb: media/meraki-espresso/me-read-only-recipe-thumb.jpg
+  original: ~/Downloads/meraki-espresso-ha/www/app/machine.js, recipe panel with synthetic readings
+  date: 2026-12-31
+  tools: [playwright]
+  caption: In read-only mode the recipe highlights the difference and tells the person where to change it.
+  width: 888
+  height: 909
+  approval: needed
+  approval_reason: Private app preview with a synthetic recipe.
+
+- id: me-connecting-recipe
+  title: A missing setting mistaken for a match
+  kind: image
+  file: media/meraki-espresso/me-connecting-recipe.jpg
+  thumb: media/meraki-espresso/me-connecting-recipe-thumb.jpg
+  original: ~/Downloads/meraki-espresso-ha/www/app/machine.js, recipe panel during the offline reconnection test
+  date: 2026-12-31
+  tools: [playwright]
+  caption: No value is available for the current yield. The disabled button still says “Machine already matches”.
+  width: 888
+  height: 909
+  approval: needed
+  approval_reason: Private app preview with a synthetic recipe.

@@ -177,3 +177,16 @@
   notes: Sent while both reviewers were still working. Point 2 is the envelope check. The fix was in before the
     playtest report, which described the older version.
   media: [par-phone-envelope]
+
+- id: par-cloche-brief
+  title: Show the missing pudding in a single illustration
+  date: 2026-12-31
+  tools: [google-flow, nano-banana]
+  model: Nano Banana 3 via Google Flow
+  prompt: |-
+    Lush mid-century British storybook gouache illustration on textured warm cotton paper, rich painterly visible brushwork in deep claret red, bottle green, antique brass gold, and snowy midnight Prussian blue. Inside the candlelit Victorian dining parlour of a snowed-in English country manor house on Christmas Eve, a polished mahogany sideboard sits in the foreground: a gleaming silver domed serving cloche has been lifted and set hurriedly askew beside an empty blue-and-white willow porcelain platter where the Christmas pudding vanished, leaving behind only a single fresh sprig of red-berried holly, three tiny dark pudding crumbs, a gleaming vintage brass magnifying glass, and a crimson wax seal lying by a spilled drop of brandy sauce. Tall bottle-green panelled walls are draped with handmade gold-and-claret paper chains, warm beeswax tapers flicker in antique brass candlesticks, and through tall mullioned bow windows heavy white snow drifts silently past dark pine trees under a glowing winter moon. Cosy, witty golden-age murder-mystery atmosphere, crisp hand-painted gouache texture, warm dramatic chiaroscuro candlelight, zero text, zero letters, zero titles, zero watermarks, zero logos, no people.
+  notes: >-
+    The brief asks for clues a reader could recognise without seeing an earlier frame. This painting was
+    made for a separate illustration study. The live game uses a matched pair of pictures.
+  media: [par-cloche-study]
+  ref: ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31/p05_parlour_pudding_heist/result.json

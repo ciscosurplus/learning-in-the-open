@@ -779,3 +779,89 @@
   height: 854
   approval: needed
   approval_reason: Episode 16 production study for private review.
+
+- id: mv-ep18-mast
+  title: Episode 18, only the mast shows
+  kind: image
+  file: media/mara-veyre/mv-ep18-mast.jpg
+  thumb: media/mara-veyre/mv-ep18-mast-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep18/final/MDL_CR_Ep18_Reel_v01.mp4, frame at 21.32s
+  width: 720
+  height: 1280
+  date: 2026-12-27
+  tools:
+    - blender
+    - ffmpeg
+  caption: Look just above the roof trim. The hull is still hidden from the neighbour.
+  approval: needed
+  approval_reason: Episode 18 production material for private review.
+
+- id: mv-ep18-boat
+  title: Episode 18, the hull comes into view
+  kind: image
+  file: media/mara-veyre/mv-ep18-boat.jpg
+  thumb: media/mara-veyre/mv-ep18-boat-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep18/final/MDL_CR_Ep18_Reel_v01.mp4, frame at 24.92s
+  width: 720
+  height: 1280
+  date: 2026-12-27
+  tools:
+    - blender
+    - ffmpeg
+  caption: The camera stays at the same window. The lower roof brings the boat and the end of the jetty
+    into view.
+  approval: needed
+  approval_reason: Episode 18 production material for private review.
+
+- id: mv-ep18-aerial
+  title: Episode 18, the house before the move
+  kind: image
+  file: media/mara-veyre/mv-ep18-aerial.jpg
+  thumb: media/mara-veyre/mv-ep18-aerial-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep18/final/MDL_CR_Ep18_Reel_v01.mp4, frame at 12.32s
+  width: 720
+  height: 1280
+  date: 2026-12-27
+  tools:
+    - blender
+    - ffmpeg
+  caption: Use the vineyard rows and the line of trees as fixed points.
+  approval: needed
+  approval_reason: Episode 18 production material for private review.
+
+- id: mv-ep18-slid
+  title: Episode 18, the old roof in outline
+  kind: image
+  file: media/mara-veyre/mv-ep18-slid.jpg
+  thumb: media/mara-veyre/mv-ep18-slid-thumb.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep18/final/MDL_CR_Ep18_Reel_v01.mp4, frame at 16.36s
+  width: 720
+  height: 1280
+  date: 2026-12-27
+  tools:
+    - blender
+    - ffmpeg
+  caption: The rose outline marks where the roof started. Check the narrow strip of ground left behind the
+    house.
+  approval: needed
+  approval_reason: Episode 18 production material for private review.
+
+- id: mv-ep18-move
+  title: Episode 18, move the whole house
+  kind: video
+  file: media/mara-veyre/mv-ep18-move.mp4
+  thumb: media/mara-veyre/mv-ep18-move-poster.jpg
+  original: ~/Downloads/maison-du-lac/10_Creator/episodes/ep18/final/MDL_CR_Ep18_Reel_v01.mp4, excerpt from 12.2s
+  width: 720
+  height: 1280
+  duration: 13
+  captions: media/mara-veyre/mv-ep18-move.vtt
+  date: 2026-12-27
+  tools:
+    - blender
+    - ffmpeg
+    - elevenlabs
+  caption: A 13-second excerpt from the approved Reel. Watch the house slide down the hill, then look
+    through the neighbour’s window.
+  approval: needed
+  approval_reason: Episode 18 production material for private review.

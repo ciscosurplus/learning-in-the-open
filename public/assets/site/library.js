@@ -256,3 +256,25 @@ if (promptFilters) {
   promptFilters.hidden = false;
   showPrompts();
 }
+
+const studyPicker = select('.study-picker');
+if (studyPicker) {
+  const buttons = [...studyPicker.querySelectorAll('[data-study]')];
+  function chooseStudy(active) {
+    for (const button of buttons) {
+      button.setAttribute('aria-pressed', String(button === active));
+      document.getElementById(button.getAttribute('aria-controls')).hidden = button !== active;
+    }
+  }
+  const restoreStudy = () => {
+    const active = buttons.find(b => '#' + b.getAttribute('aria-controls') === location.hash);
+    chooseStudy(active || buttons[0]);
+  };
+  for (const button of buttons) button.onclick = () => {
+    chooseStudy(button);
+    history.replaceState(null, '', '#' + button.getAttribute('aria-controls'));
+  };
+  restoreStudy();
+  studyPicker.hidden = false;
+  window.addEventListener('hashchange', restoreStudy);
+}

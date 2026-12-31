@@ -1,0 +1,57 @@
+- id: mea-tonight-study
+  title: Place the pavilion inside hand-blown glass
+  date: 2026-12-31
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Intimate editorial macro photograph of a museum-grade handmade architect's snow globe resting
+    centrally on a dark oiled walnut coffee table inside a quiet, softly candlelit Swiss minimalist
+    living room on Christmas Eve night. Inside the thick hand-blown clear glass sphere sits a
+    meticulous 1:700 scale model-maker's diorama of this exact white cantilevered modernist glass
+    pavilion house from the reference image: cast matte warm-white plaster flat roof and lower plinth,
+    miniature oak joinery, tiny warm amber interior windows glowing softly through minimal glass
+    walls, straight resin-water infinity pool, delicate snow dusting on every roof ledge and flocked
+    winter vineyard slope descending to a tiny dark-blue resin lake, with miniature snow flakes
+    suspended inside the glass dome. The snow globe sits on a turned dark walnut base with a slim
+    brushed brass collar ring, casting a soft glass caustic refraction onto the grain of the walnut
+    coffee table; faint authentic glass reflections, tiny micro-dust and subtle edge refraction read
+    as real crystal. Beyond the coffee table in soft shallow-depth-of-field bokeh, a warm minimalist
+    living room with a softly glowing Christmas tree by the hearth and tall windows looking out to
+    deep blue winter snow night. Handmade physical model photography, natural path-traced bounce
+    light, subtle film grain, zero neon, zero lens flare, zero text, zero UI, zero logos, no people.
+  notes: The image brief is for a later concept still, using the original summer aerial as a reference.
+    Compare the roof in the glass with the source.
+  media:
+    - mea-tonight-concept
+    - mea-summer
+  ref: 15_Flow_Plan/daily_2k_2026-12-31/p02_abyme_world0_tonight/result.json
+
+- id: mea-crema-study
+  title: Rebuild the vineyard in walnut and espresso
+  date: 2026-12-31
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Museum-grade handmade architectural scale-model diorama photograph reimagining this exact white
+    cantilevered modernist glass pavilion house from the reference image inside a rich artisanal
+    coffee world ('Crema'). The house keeps its exact architectural silhouette: matte warm-white cast
+    plaster cantilevered flat roof, minimal glass gallery with warm amber lighting inside, white lower
+    plinth, and straight rectangular infinity pool filled with rich swirling dark espresso topped with
+    velvety golden tiger-striped crema that pours gently over the infinity weir like a freshly pulled
+    shot. Surrounding the house, the terraced vineyard slopes are transformed into hand-carved contour
+    layers of warm dark oiled walnut wood and fine cocoa-dusted terraces, descending toward a distant
+    dark glossy espresso lake swirled with luminous golden crema bands. Soft translucent curls of warm
+    morning steam drift gently through the valley below a low hammered-copper morning sun in a warm
+    ivory-amber mist sky. Miniature tilt-shift macro photography with subtle shallow depth of field,
+    tactile wood grain, cast plaster, brushed brass and liquid crema realism, warm path-traced bounce
+    light, subtle film grain, zero text, zero brand logos, zero UI, no people.
+  notes: The prompt names the features to keep before describing the materials that can change. The
+    image is a separate aerial study made after the website went live.
+  media:
+    - mea-crema-concept
+    - mea-summer
+  ref: 15_Flow_Plan/daily_2k_2026-12-31/p03_abyme_world2_crema/result.json

@@ -425,3 +425,70 @@
   ref: 15_Flow_Plan/out/photos/a2/a2-02_result.json
   approval: needed
   approval_reason: Episode 13 fabric test for private review.
+
+- id: mv-ep18-shore
+  title: Episode 18, put a boat behind the roof
+  date: 2026-12-27
+  tools:
+    - codex
+  model: Codex built-in image generation
+  prompt: >
+    A photograph taken with a very long telephoto lens from a hillside about 100 metres above a large
+    calm lake and almost a kilometre away, looking slightly down at the near shore, on a clear summer
+    morning with light haze. The strong telephoto compression makes everything look flat and stacked.
+    The upper three quarters of the frame is only calm blue-grey lake water with fine soft ripples, no
+    far shore and no sky. Along the bottom quarter runs a narrow pale gravel beach with low reeds and
+    short grass, nothing taller than a person, no trees and no buildings. A short weathered timber jetty
+    reaches out from the beach. One small white wooden sailing boat, about seven metres long, is moored
+    beside the jetty, seen side-on, its sail taken down and a tall bare mast standing upright. The boat
+    is a little left of centre, its hull sits just above the beach in the frame, and the whole mast
+    stands against plain water. The boat and its mast together are about a third of the frame height.
+    Natural muted colour, gentle contrast.
+  notes: The shore brief left the house out. The edit placed this background behind the roof rendered from
+    the neighbour’s window. The two frames show the composite.
+  media:
+    - mv-ep18-mast
+    - mv-ep18-boat
+    - mv-ep18-move
+  ref: 10_Creator/episodes/ep18/review/MDL_CR_Ep18_plates_brief_v01.md
+  approval: needed
+  approval_reason: Episode 18 production material for private review.
+
+- id: mv-ep18-ripples
+  title: Episode 18, a boat draft that bent the rigging
+  date: 2026-12-27
+  tools:
+    - higgsfield
+  model: Seedance 2.5 Draft
+  prompt: >
+    Locked-off camera through a very long telephoto lens, no camera movement at all. A calm summer
+    morning on a large lake. Fine ripples move slowly across the water. The small white wooden sailing
+    boat rocks very gently at its mooring, its bare mast swaying by a tiny amount. The jetty, the gravel
+    beach, the reeds and the grass stay perfectly still. Nothing enters the frame. No other boats, no
+    birds, no people, no waves breaking, no text, no music.
+  notes: This draft looked convincing at 480p. At delivery size the stays bent as the water moved. The
+    finished excerpt uses the original still’s ripples instead of this take.
+  media:
+    - mv-ep18-move
+  ref: 10_Creator/episodes/ep18/review/MDL_CR_Ep18_drafts_brief_Astra_v01.md
+  approval: needed
+  approval_reason: Episode 18 production material for private review.
+
+- id: mv-ep18-pool
+  title: Episode 18, try to animate only the water
+  date: 2026-12-27
+  tools:
+    - higgsfield
+  model: Seedance 2.5 Draft
+  prompt: >
+    Locked-off camera, no camera movement at all. Summer midday. The turquoise water of the pool in the
+    foreground shimmers softly and light plays slowly across it. Fine ripples move on the blue lake
+    beyond. The straight pale stone edge between them, the far shore, the hazy hills and the sky stay
+    perfectly rigid and unchanged in size, shape, position and colour. No people, no boats, no birds, no
+    splashing, no text, no music.
+  notes: This was the second discarded motion test. The editor ultimately moved the pool and lake ripples
+    separately within the source picture.
+  media: []
+  ref: 10_Creator/episodes/ep18/review/MDL_CR_Ep18_drafts_brief_Astra_v01.md
+  approval: needed
+  approval_reason: Episode 18 production material for private review.

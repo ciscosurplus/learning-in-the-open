@@ -1,0 +1,230 @@
+- id: cc-hero
+  title: Keep space above the star
+  date: 2026-12-24
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3
+  prompt: >
+    Full-frame vertical 9:16 live-action winter night photograph filling the entire frame edge to edge with
+    no bars and no border. The first reference fixes the exact dog, plain red felt hat, and royal-blue
+    fleece toggle coat; the second fixes the curly chocolate-and-cream merle body and paws; the third fixes
+    the exact face, warm amber eyes, and brown nose. In a quiet, empty snow-covered woodland clearing at
+    night, the small curly-coated chocolate-and-cream merle dog sits calmly in the lower-centre foreground
+    on fresh powdery snow, facing the camera with a gentle closed-mouth expression and natural four-legged
+    sitting posture. The dog wears only the plain crimson-red wool felt bucket hat with an unstructured brim
+    above its long wavy caramel ears and the plain royal-blue fleece toggle coat with light wooden barrel
+    toggles, cream cord loops, and warm brown leather tabs, with no collar tracker, no harness, no scarf,
+    and no extra pieces. Several metres behind in soft shallow-focus bokeh stands a tall evergreen Christmas
+    tree richly dressed in warm candle-gold fairy lights, brushed brass and glass baubles, crimson velvet
+    ribbon, and a glowing golden star, flanked by dark snow-laden firs. The upper third of the vertical
+    frame is serene deep evergreen-black night sky with gently falling snowflakes and clean dark negative
+    space above the tree for a closing title. Warm 2500K candle-gold light from the tree and a soft warm low
+    key light catch the dog's amber eyes and curled fur against deep green-black shadows. Natural optical
+    photography, crisp fur and snow texture, zero people, zero text, zero envelopes or extra props, no
+    border, no vignette, no CGI look.
+  notes: The two look studies show how much room the greeting needs. The second leaves more sky above the star.
+  media:
+    - cc-look-1
+    - cc-look-2
+  ref: film/flow/prompts.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-lane-start
+  title: Give the dog a sealed envelope
+  date: 2026-12-24
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3
+  prompt: >
+    Full-frame vertical 9:16 live-action winter night photograph filling the entire frame edge to edge with
+    no bars and no border. Match the exact dog, plain red felt hat, royal-blue fleece toggle coat, warm
+    candle-gold night lighting, deep green-black shadows, and snow texture of the first reference, using the
+    second and third references for the exact curly chocolate-and-cream merle coat, hat, wooden toggle coat,
+    and small-dog proportions. On a completely empty snowy English village lane at night lined with
+    honey-stone cottages, snow-dusted hedges, and glowing traditional black-iron street lamp posts receding
+    softly into the distance, the small curly merle dog is captured mid-trot in the lower-middle foreground
+    walking directly toward the camera on all four legs. Held gently by its top edge in the dog's mouth is a
+    crisp, completely blank heavy cream cotton-paper envelope sealed on the front with a single plain round
+    deep berry-red wax seal, with zero writing or text anywhere. The dog wears only the plain crimson-red
+    wool felt bucket hat and plain royal-blue fleece toggle coat with wooden barrel toggles, cream cord
+    loops, and brown leather tabs, with no harness, no collar tag, and no scarf. Warm candle-gold light
+    glows from small-paned cottage windows and street lamps across powdery snow as soft snowflakes drift
+    down in shallow depth of field. Low eye-level camera just above the snow, zero people, zero silhouettes
+    in windows, zero cars, zero signs or text, no border, no vignette, no CGI look.
+  notes: The opening image establishes the scale of the envelope before the dog moves.
+  media:
+    - cc-lane
+  ref: film/flow/prompts.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-lane-move
+  title: Follow a dog along a snowy lane
+  date: 2026-12-24
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  prompt: >
+    Full-frame vertical 9:16 live-action winter night footage filling the entire frame edge to edge with no
+    bars and no border. Starting from this exact frame, the small curly chocolate-and-cream merle dog trots
+    steadily forward along the snowy English village lane toward the camera on all four legs in a natural
+    real-dog gait, paws kicking up tiny puffs of powdery snow as its wavy caramel ears bounce gently. The
+    dog holds the blank heavy cream envelope with its plain deep berry-red wax seal gently and steadily in
+    its mouth throughout, never dropping it and never speaking; the envelope keeps its exact rectangular
+    shape and plain wax seal with zero text or distortion. The plain red felt hat and royal-blue fleece
+    toggle coat remain unchanged throughout. A very slow, smooth low-angle backward camera glide tracks just
+    ahead of the trotting dog, keeping it cleanly framed in the lower half. Soft snowflakes drift lazily
+    down through steady warm candle-gold light from cottage windows and black-iron lamp posts against deep
+    evergreen-black night shadows with shallow depth of field. Zero people, zero silhouettes, zero text,
+    natural four-legged dog movement, no morphing, no jumps, no border, no letterbox bars.
+  notes: This is the written motion brief. In the cut, the first half-second is left out so the dog is already
+    moving.
+  media:
+    - cc-lane
+    - cc-grade-2
+  ref: film/flow/prompts.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-flake
+  title: Make a snowflake land on a nose
+  date: 2026-12-24
+  tools:
+    - higgsfield
+  model: Seedance 2.6
+  prompt: >
+    Live-action winter night film shot, vertical, filling the frame with no bars. Image 1 fixes the exact
+    dog, costume, light and snow; image 2 fixes the face, plain red felt hat and blue toggle coat; image 3
+    fixes the curly chocolate-and-cream coat. One continuous close-up of the small dog's face at its own eye
+    level, standing still in a snowy fir wood at night. One large soft snowflake drifts down slowly and
+    settles on the tip of its brown nose. The dog goes still, its amber eyes turn down and inward to look at
+    the snowflake, then it blinks once and gives a tiny twitch of the nose. Mouth closed throughout. Long
+    wavy caramel ears hang naturally and stir a little. Warm candle-gold light on one side of the face, deep
+    green-black fir shadows behind, golden bokeh far away, fine falling snow, very shallow focus on the eyes
+    and nose. The camera eases in very slowly. The hat and coat stay exactly the same. Real fur, real
+    optics. No people, no text, no collar, no tag, no scarf, no other animals, no cuts.
+  notes: Two takes at 720p. The written brief specified 1080p. The production used the lower resolution and
+    enlarged the chosen take.
+  media:
+    - cc-flake-1
+    - cc-flake-2
+  ref: film/higgsfield/prompts.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-wood-start
+  title: Point the camera down the woodland path
+  date: 2026-12-24
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3
+  prompt: >
+    Full-frame vertical 9:16 live-action winter night photograph filling the entire frame edge to edge with
+    no bars and no border. Match the exact small curly chocolate-and-cream merle dog, plain red felt bucket
+    hat, royal-blue fleece toggle coat, deep evergreen-black night shadows, snow texture, and warm
+    candle-gold glow of the first reference, using the second and third references for the red hat, blue
+    fleece coat back, curly merle hind legs, and fluffy tail. Shot from very low to the snow directly behind
+    the dog: the small dog stands mid-trot facing away in the lower-centre foreground on a narrow winding
+    snow-covered woodland path bordered by tall dark snow-laden fir trees. From behind we see the plain
+    crimson-red wool felt bucket hat with wavy caramel ears peeking at the sides, the back of the plain
+    royal-blue fleece coat with hood, curly chocolate-and-cream merle hind legs leaving tiny pawprints in
+    fresh snow, and a fluffy curly merle tail held happily behind. Ahead along the curving snowy path
+    between dark overhanging fir boughs, a warm candle-gold glow shines softly from a woodland clearing in
+    the distance, casting golden rim light on the dog and drifting snowflakes. Shallow focus on the dog,
+    completely empty of people, zero houses or streetlights, zero text, no extra accessories, no border, no
+    vignette, no CGI look.
+  notes: The rear view keeps the next destination in view. Check the path and the tail before animating.
+  media:
+    - cc-path
+  ref: film/flow/prompts.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-wood-move
+  title: Keep a continuous path through the trees
+  date: 2026-12-24
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  prompt: >
+    Full-frame vertical 9:16 live-action winter night footage filling the entire frame edge to edge with no
+    bars and no border. Starting from this exact frame, the small curly chocolate-and-cream merle dog trots
+    steadily forward away from the camera along the narrow snowy footpath through snow-laden fir trees
+    toward the warm candle-gold clearing glow ahead. Seen from behind and low to the snow, the dog moves in
+    a natural four-legged small-dog trot, curly hind legs alternating cleanly, paws pressing fresh prints
+    and tiny snow puffs, fluffy curly tail swaying happily, while the plain crimson-red felt bucket hat and
+    royal-blue fleece coat hold their exact shape and colour throughout. The dog keeps facing forward toward
+    the glow and never turns around. The camera glides slowly and smoothly forward just above the snow,
+    following gently behind at a steady low perspective as dark snow-dusted fir boughs pass softly at the
+    edges. Soft snowflakes drift through the steady warm golden backlit haze from the clearing ahead against
+    deep evergreen-black shadows with shallow focus. Zero people, zero extra limbs, zero morphing trees or
+    garments, zero text, no jumps, no border, no letterbox bars.
+  notes: The planned movement took three attempts. The first turned the glow into a lamp. The second changed
+    forest mid-shot. The third went into the film.
+  media:
+    - cc-wood-1
+    - cc-wood-2
+    - cc-wood-3
+  ref: film/flow/prompts.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-envelope
+  title: Keep the envelope still after the dog lets go
+  date: 2026-12-24
+  tools:
+    - higgsfield
+  model: Seedance 2.6
+  prompt: >
+    Live-action winter night film shot, vertical, filling the frame with no bars. Image 1 fixes the exact
+    dog, costume, clearing, tall Christmas tree, light and snow; image 2 fixes the plain red felt hat and
+    blue toggle coat; image 3 fixes the curly chocolate-and-cream coat, legs and paws. One continuous shot
+    from low behind and to one side of the small dog, which stands on four legs on fresh snow in the lower
+    part of the frame, facing the tall richly lit Christmas tree across the clearing. At the start the star
+    on top of the tree is dark. The dog holds a blank cream envelope with a plain round red wax seal gently
+    in its mouth, lowers its head, lays the envelope flat on the snow in front of its paws and lets go. It
+    lifts its head and looks up at the tree. Then the star at the top slowly comes alight in warm gold and
+    the glow spreads softly over the snow and the dog's fur. The dog stays standing, tail moving gently.
+    Slow gentle camera rise. Deep green-black firs, candle-gold light, fine falling snow, shallow focus. The
+    envelope keeps its shape and stays where it was laid. Real fur, natural four-legged movement, mouth
+    never moves as if speaking. No people, no text, no collar, no tag, no scarf, no other animals, no cuts.
+  notes: The card stays upright in the snow. The final edit shortens this shot by 1.6 seconds.
+  media:
+    - cc-delivery
+  ref: film/higgsfield/prompts.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-hold
+  title: Hold the last shot for the greeting
+  date: 2026-12-24
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  prompt: >
+    Full-frame vertical 9:16 live-action winter night footage filling the entire frame edge to edge with no
+    bars and no border. Starting from this exact frame, the small curly chocolate-and-cream merle dog
+    remains calmly seated on the fresh snow in the lower-centre foreground before the tall richly lit
+    Christmas tree, facing the camera throughout without standing up or walking away. In gentle real-dog
+    motion, the dog blinks softly, gives one slow curious head tilt slightly to the side as its wavy caramel
+    ears shift naturally, and wags its fluffy curly tail softly behind it, brushing lightly against the
+    snow. The dog's mouth stays gently closed and relaxed throughout, never barking and never talking. The
+    plain crimson-red wool felt bucket hat rests naturally as the head tilts and the royal-blue fleece
+    toggle coat with wooden toggles stays unchanged. Behind in soft shallow-focus bokeh, the tall Christmas
+    tree holds its exact size and position while its warm candle-gold lights and golden star glow steadily
+    with gentle winter shimmer. Soft snowflakes drift slowly down across the foreground and dark
+    evergreen-black sky, keeping the upper third serene, dark, and clear for a closing title. Nearly still
+    eye-level camera with an almost imperceptible slow push-in, steady warm light, zero people, zero text,
+    zero extra props, no morphing, no jumps, no border, no letterbox bars.
+  notes: Start with the approved look. A small movement of the head keeps the portrait alive under the title.
+  media:
+    - cc-look-2
+    - cc-poster
+    - cc-delivery
+  ref: film/flow/prompts.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.

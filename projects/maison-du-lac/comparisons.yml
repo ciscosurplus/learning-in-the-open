@@ -311,3 +311,65 @@
   after_label: Final frame
   note: Follow the column behind the light. The move reveals a new table end and a chair beyond the source
     image. They look plausible, but the reference cannot confirm them.
+
+- id: mdl-flow-charcoal-compare
+  title: Why did the dark curtain come out pale?
+  kind: first-vs-final
+  before: mdl-flow-cloth-first
+  after: mdl-flow-cloth-charcoal
+  before_label: Pale voile
+  after_label: Charcoal wool
+  note: The earlier brief actually asked for pale stone-grey voile. By Episode 13 the third choice was
+    lined charcoal wool. The replacement starts from bare glass and specifies weight, colour and how
+    much of the view to leave open.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-open-compare
+  title: What should stay put as the curtains close?
+  kind: other
+  before: mdl-flow-cloth-open
+  after: mdl-flow-cloth-charcoal
+  before_label: Bare glass
+  after_label: Curtains drawn
+  note: Look at the bowl and the edge of the sofa. Then follow the strip of blue between the curtains.
+    Naming the amount of glass to leave visible makes the change easier to judge.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-pool-lip-compare
+  title: Where does the pool start to spill?
+  kind: other
+  before: mdl-flow-pool-crooked
+  after: mdl-flow-pool-level
+  before_label: Right edge only
+  after_label: Full width
+  note: Follow the pale line of stone below the vines. The two frames were aligned along the lip before
+    animating the water. Watch the eight-second clip to see the dry strip disappear from right to left.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-ghost-compare
+  title: Can the pavilion appear without moving the track?
+  kind: other
+  before: mdl-flow-poles-dusk
+  after: mdl-flow-house-dusk
+  before_label: Four poles
+  after_label: Finished pavilion
+  note: Slide across the joint in the concrete track, then the lights on the far shore. Keeping those
+    features aligned makes the change legible. The pole positions in this concept picture are not survey
+    points.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-shade-compare
+  title: Where does the last strip of sunlight go?
+  kind: other
+  before: mdl-flow-living-fix
+  after: mdl-flow-summer-shade
+  before_label: Low sunlight
+  after_label: Summer shade
+  note: Look at the patch in front of the sofa. The summer edit moves the light outside the glass. For a
+    measurement, see the June and December views from the walkthrough model.
+  approval: needed
+  approval_reason: Flow production study for private review.

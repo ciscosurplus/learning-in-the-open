@@ -1,0 +1,299 @@
+- id: mea-journey
+  title: Seven worlds in one shot
+  kind: video
+  file: media/maison-en-abyme/mea-journey.mp4
+  thumb: media/maison-en-abyme/mea-journey-poster.jpg
+  original: Local preview rendered from ~/Downloads/maison-en-abyme/film/maison-en-abyme.json, landscape
+    at 1280 x 720, 30 fps
+  width: 1280
+  height: 720
+  duration: 48
+  caption: A fresh web preview rendered from the film script. The first crossing comes at 5.60 seconds.
+    Listen for the next change of instrument as the camera finds another globe.
+  date: 2026-12-31
+  tools:
+    - threejs
+    - blender
+    - playwright
+    - ffmpeg
+  featured: true
+
+- id: mea-opening
+  title: The globe in the browser
+  kind: image
+  file: media/maison-en-abyme/mea-opening.jpg
+  thumb: media/maison-en-abyme/mea-opening-thumb.jpg
+  original: ~/Downloads/maison-en-abyme/work/tab0.png
+  width: 1600
+  height: 1118
+  caption: The live tablet view puts the globe between the tree and the fire. Hold to enter it.
+  date: 2026-12-25
+  tools:
+    - threejs
+    - blender
+    - playwright
+
+- id: mea-lake
+  title: Inside the first globe
+  kind: image
+  file: media/maison-en-abyme/mea-lake.jpg
+  thumb: media/maison-en-abyme/mea-lake-thumb.jpg
+  original: ~/Downloads/maison-en-abyme/work/tab1.png
+  width: 1600
+  height: 1118
+  caption: A second tablet capture follows the same house across the snowy vineyard.
+  date: 2026-12-25
+  tools:
+    - threejs
+    - blender
+    - playwright
+  featured: true
+
+- id: mea-return
+  title: A fairway in the next globe
+  kind: image
+  file: media/maison-en-abyme/mea-return.jpg
+  thumb: media/maison-en-abyme/mea-return-thumb.jpg
+  original: ~/Downloads/maison-en-abyme/work/tab2.png
+  width: 1600
+  height: 1118
+  caption: The camera has reached another coffee table. This time the glass holds a sunlit First Tee.
+  date: 2026-12-25
+  tools:
+    - threejs
+    - blender
+    - playwright
+
+- id: mea-night
+  title: Tonight, exterior study
+  kind: image
+  file: media/maison-en-abyme/mea-night.jpg
+  thumb: media/maison-en-abyme/mea-night-thumb.jpg
+  original: ~/Downloads/maison-en-abyme/art/key/w0_approach.webp
+  width: 1408
+  height: 792
+  caption: Start at the long white roof and trace the row of openings beneath it.
+  date: 2026-12-24
+  tools: []
+
+- id: mea-coffee
+  title: Crema, exterior study
+  kind: image
+  file: media/maison-en-abyme/mea-coffee.jpg
+  thumb: media/maison-en-abyme/mea-coffee-thumb.jpg
+  original: ~/Downloads/maison-en-abyme/art/key/w2_approach.webp
+  width: 1408
+  height: 792
+  caption: Follow the pool edge back to the house. The vines have become walnut layers and an espresso
+    machine breaks the skyline.
+  date: 2026-12-24
+  tools: []
+  featured: true
+
+- id: mea-room-night
+  title: Tonight, room study
+  kind: image
+  file: media/maison-en-abyme/mea-room-night.jpg
+  thumb: media/maison-en-abyme/mea-room-night-thumb.jpg
+  original: ~/Downloads/maison-en-abyme/art/key/w0_room.webp
+  width: 1408
+  height: 792
+  caption: Compare the left window, the pendant lights and the fire opening with Crema.
+  date: 2026-12-24
+  tools: []
+
+- id: mea-room-coffee
+  title: Crema, room study
+  kind: image
+  file: media/maison-en-abyme/mea-room-coffee.jpg
+  thumb: media/maison-en-abyme/mea-room-coffee-thumb.jpg
+  original: ~/Downloads/maison-en-abyme/art/key/w2_room.webp
+  width: 1408
+  height: 792
+  caption: The window opens on a copper sky. Warm brown replaces pale plaster behind the fire.
+  date: 2026-12-24
+  tools: []
+
+- id: mea-parlour
+  title: The Parlour in gouache
+  kind: image
+  file: media/maison-en-abyme/mea-parlour.jpg
+  thumb: media/maison-en-abyme/mea-parlour-thumb.jpg
+  original: ~/Downloads/maison-en-abyme/art/key/w3_approach.webp
+  width: 1408
+  height: 792
+  caption: Look at the thin bands of warm light along the upper storey.
+  date: 2026-12-24
+  tools: []
+
+- id: mea-linocut
+  title: The Parlour as a linocut
+  kind: image
+  file: media/maison-en-abyme/mea-linocut.jpg
+  thumb: media/maison-en-abyme/mea-linocut-thumb.jpg
+  original: ~/Downloads/maison-en-abyme/art/key/w3b_approach.webp
+  width: 1408
+  height: 792
+  caption: A narrow band of red keeps the distant room readable against the black ink.
+  date: 2026-12-24
+  tools: []
+  featured: true
+
+- id: mea-blue
+  title: Drawing No. 5 in blue
+  kind: image
+  file: media/maison-en-abyme/mea-blue.jpg
+  thumb: media/maison-en-abyme/mea-blue-thumb.jpg
+  original: ~/Downloads/maison-en-abyme/art/key/w5_approach.webp
+  width: 1408
+  height: 792
+  caption: The white outline of the roof separates the pavilion from the hill.
+  date: 2026-12-24
+  tools: []
+
+- id: mea-pencil
+  title: Drawing No. 5 in pencil
+  kind: image
+  file: media/maison-en-abyme/mea-pencil.jpg
+  thumb: media/maison-en-abyme/mea-pencil-thumb.jpg
+  original: ~/Downloads/maison-en-abyme/art/key/w5b_approach.webp
+  width: 1408
+  height: 792
+  caption: The edges turn dark against warm paper while the glass takes a wash of gold.
+  date: 2026-12-24
+  tools: []
+
+- id: mea-parlour-room
+  title: Inside the painted Parlour
+  kind: image
+  file: media/maison-en-abyme/mea-parlour-room.jpg
+  thumb: media/maison-en-abyme/mea-parlour-room-thumb.jpg
+  original: ~/Downloads/maison-en-abyme/work/f0_4.png
+  width: 390
+  height: 844
+  caption: Use the frame above the fireplace to locate the same spot in the second edition.
+  date: 2026-12-25
+  tools:
+    - threejs
+    - playwright
+
+- id: mea-print-room
+  title: Inside the printed Parlour
+  kind: image
+  file: media/maison-en-abyme/mea-print-room.jpg
+  thumb: media/maison-en-abyme/mea-print-room-thumb.jpg
+  original: ~/Downloads/maison-en-abyme/work/ed_3.png
+  width: 390
+  height: 844
+  caption: This phone view shows what happens to the mantelpiece and the globe when the room loses most
+    of its colours.
+  date: 2026-12-25
+  tools:
+    - threejs
+    - playwright
+
+- id: mea-dailies
+  title: The six-second loop on the film set
+  kind: video
+  file: media/maison-en-abyme/mea-dailies.mp4
+  thumb: media/maison-en-abyme/mea-dailies-poster.jpg
+  original: ~/Downloads/maison-en-abyme/public/assets/plates/w4_dailies.mp4
+  width: 640
+  height: 360
+  duration: 6.25
+  caption: A silent monitor clip. Watch the snow at the cut as the camera returns to the opening picture.
+  date: 2026-12-24
+  tools:
+    - google-flow
+    - veo
+    - ffmpeg
+  model: Veo 3.1 Lite
+
+- id: mea-deep
+  title: The Deep
+  kind: image
+  file: media/maison-en-abyme/mea-deep.jpg
+  thumb: media/maison-en-abyme/mea-deep-thumb.jpg
+  original: ~/Downloads/maison-en-abyme/work/d1_0.png
+  width: 1194
+  height: 834
+  caption: An eighth, underwater world opens after all seven secrets. Look above the roof for the whale.
+  date: 2026-12-24
+  tools:
+    - threejs
+    - playwright
+  featured: true
+
+- id: mea-glass-before
+  title: The first crossing, just before the glass
+  kind: image
+  file: media/maison-en-abyme/mea-glass-before.jpg
+  thumb: media/maison-en-abyme/mea-glass-before-thumb.jpg
+  original: Local run of ~/Downloads/maison-en-abyme/tools/seam.mjs at 960x540, 0-before.png
+  width: 960
+  height: 540
+  caption: A 960 x 540 frame taken before the camera switched worlds. Look at the roof against the sky.
+  date: 2026-12-31
+  tools:
+    - threejs
+    - playwright
+
+- id: mea-glass-after
+  title: The first crossing, just after the glass
+  kind: image
+  file: media/maison-en-abyme/mea-glass-after.jpg
+  thumb: media/maison-en-abyme/mea-glass-after-thumb.jpg
+  original: Local run of ~/Downloads/maison-en-abyme/tools/seam.mjs at 960x540, 0-after.png
+  width: 960
+  height: 540
+  caption: A 960 x 540 frame taken after the camera switched worlds. Look at the roof against the sky.
+  date: 2026-12-31
+  tools:
+    - threejs
+    - playwright
+
+- id: mea-summer
+  title: The S03 aerial reference
+  kind: image
+  file: media/maison-en-abyme/mea-summer.jpg
+  thumb: media/maison-en-abyme/mea-summer-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/work_inputs/S03_Summer_crop_2720x1530.jpg
+  width: 1600
+  height: 900
+  caption: The two December concept studies started from this same 2K crop of Maison du Lac above the
+    vineyard.
+  date: 2026-12-31
+  tools: []
+
+- id: mea-tonight-concept
+  title: Tonight, a later concept photograph
+  kind: image
+  file: media/maison-en-abyme/mea-tonight-concept.jpg
+  thumb: media/maison-en-abyme/mea-tonight-concept-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31/finals/P02_Abyme_World0_Tonight_SnowGlobe_2K.jpg
+  width: 1600
+  height: 900
+  caption: The 31 December Flow study imagines a photograph of a physical globe. The house is seen from
+    higher up than in the browser.
+  date: 2026-12-31
+  tools:
+    - google-flow
+    - nano-banana
+  featured: true
+  model: Nano Banana 3 via Google Flow
+
+- id: mea-crema-concept
+  title: Crema, a later concept photograph
+  kind: image
+  file: media/maison-en-abyme/mea-crema-concept.jpg
+  thumb: media/maison-en-abyme/mea-crema-concept-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31/finals/P03_Abyme_World2_Crema_Walnut_Diorama_2K.jpg
+  width: 1600
+  height: 900
+  caption: The same aerial reference in walnut and espresso. Look at the pool lip and the carved
+    contours below the house.
+  date: 2026-12-31
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow

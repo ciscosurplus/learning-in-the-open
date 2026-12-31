@@ -8,3 +8,31 @@
   note: Watch the centre of the tray as the cup appears. Then check the rim of the bean hopper on the left. A small shift there gives away the two separate generations.
   approval: needed
   approval_reason: Generated views of the manufacturer's product.
+
+- id: me-reading-signal
+  title: Can a machine be on while the dashboard has no readings?
+  kind: other
+  before: me-read-only
+  after: me-connecting
+  before_label: Receiving readings
+  after_label: Reconnecting
+  note: >-
+    Keep an eye on the green power badge as you slide across the machine. The badge stays on. The temperatures
+    and dose disappear. This offline test separates two questions a dashboard has to answer. Is the machine on?
+    Are these readings current?
+  approval: needed
+  approval_reason: Private app preview with synthetic data.
+
+- id: me-unverified-match
+  title: What happens to a 4 g mismatch when the signal drops?
+  kind: other
+  before: me-read-only-recipe
+  after: me-connecting-recipe
+  before_label: Yield differs
+  after_label: Reading missing
+  note: >-
+    Read the yield row, then the message at the bottom. The target stays at 36 g. When the 40 g reading
+    disappears, the message changes to “Machine already matches”. No setting changed during the test. The
+    app lost the evidence it needed to make that claim.
+  approval: needed
+  approval_reason: Private app preview with a synthetic recipe.

@@ -27,3 +27,11 @@
   unit: credits
   what: Looking for a free Seedance draft. No clip was made, and the Higgsfield balance was the same before and after.
   ref: credits/film.md
+
+- date: 2026-12-31
+  tools: [google-flow]
+  amount: 0
+  unit: credits
+  what: The cover study used the daily Flow allowance for 2K stills. The batch used no video credits.
+  media: [par-cloche-study]
+  ref: ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31/MDL_CrossProject_2K_Gallery_v01.html

@@ -10,9 +10,9 @@ For each piece of work it keeps:
 
 It also builds a website, deployed on Coolify at https://lab.ngnc.net behind a login, that shows the examples and the learning behind them.
 
-Sources it draws on (each stays in its own project, untouched): Maison du Lac, Film Studio and the Chippy and Tinker film, Tools Home (Toolbox), Meraki Espresso, the Golf Coach app with synthetic test profiles, Kuća Adria and its Living Version, the Mara Veyre series, the Muse DJ sets and the Parlour party game.
+Sources it draws on (each stays in its own project, untouched): Maison du Lac, Film Studio and the Chippy and Tinker film, Tools Home (Toolbox), Meraki Espresso, the Golf Coach app with synthetic test profiles, Kuća Adria and its Living Version, the Mara Veyre series, the Muse DJ sets the Parlour party game, Maison en Abyme and the Special Delivery Christmas card.
 
-Private repository. Nothing here goes public until Gray approves it.
+The GitHub repository is public. The site login and approval filters protect the hosted site and its public build only. Files committed to Git are accessible separately on GitHub.
 
 ## Explore the library
 
@@ -23,6 +23,10 @@ The full 2:06 Chippy and Tinker edition and the 44-second final cut include the 
 ### Five seconds, five AI video models
 
 [The Maison du Lac test](https://lab.ngnc.net/projects/maison-du-lac/five/) uses the five compressed H.264 picture streams from [the original experiment](https://five.ngnc.net/). The player compares the first 120 frames of each. The stills retain the original endpoints. Price and visual scores are derived from the API estimates in `costs.yml` and the marks in `projects/maison-du-lac/five.json`. Changing the price weight only affects the current view.
+
+### 31 December studies
+
+The [six image studies](https://lab.ngnc.net/#studies) on the site pair each 2K concept with its image prompt and a comparison. Only approved studies appear in the public build. The Christmas card uses its review build with painted stand-ins for family photos. Its private URL is deliberately omitted. The globe film is a landscape preview rendered locally from the original camera script.
 
 ## Add something
 

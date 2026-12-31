@@ -41,6 +41,8 @@ const five = p.slug === 'maison-du-lac' ? fiveTest(site) : null;
 const editions = p.slug === 'chippy-and-tinker' ? films(site) : [];
 const sets = p.slug === 'muse' ? p.media.filter(m => m.kind === 'video').sort((a,b) => b.date.localeCompare(a.date)) : [];
 const [leadSet, ...otherSets] = sets;
+const screening = p.slug === 'clarke-christmas' ? site.media.get('cc-delivery')
+  : p.slug === 'maison-en-abyme' ? site.media.get('mea-journey') : undefined;
 // Each excerpt links back to the production step it illustrates. The public
 // build has already removed withheld steps and media at this point.
 const episodes = p.slug === 'mara-veyre' ? p.steps.flatMap(step => {
@@ -99,7 +101,19 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
           </details>
           {p.liveUrl && <a class="plain-link" href={p.liveUrl} rel="noopener">Open {host(p.liveUrl)}{p.slug === 'tools-homepage' ? ' (login required)' : ''} ↗</a>}
         </div>
-        {leadSet ? (
+        {screening ? (
+          <div class="span-6 start-7 film-editions">
+            <a class="screen" data-play href={screening.file} data-captions={screening.captions}>
+              <img src={screening.id === 'cc-delivery' ? site.media.get('cc-poster')!.file : screening.thumb}
+                alt="" width={screening.width} height={screening.height} fetchpriority="high"/>
+              <div class="screen-info">
+                <span class="play" aria-hidden="true">▶</span>
+                <strong>{screening.title}</strong><time>{duration(screening.duration)}</time>
+              </div>
+            </a>
+            <p class="muted">{screening.caption}</p>
+          </div>
+        ) : leadSet ? (
           <div class="span-6 start-7 film-editions">
             <a class="screen" data-play href={leadSet.file}>
               <img src={leadSet.thumb} alt="" width={leadSet.width} height={leadSet.height} fetchpriority="high" />
@@ -139,20 +153,20 @@ const description = `${p.title}: ${p.summary}`.slice(0, 300);
       <div>
         <p class="kicker">Try it · {practice.topic}</p>
         <h2 id="practice-h">{practice.question}</h2>
-        <p>{sets.length ? 'Play the three sets. Pause the two beach scenes at 18.5 seconds and look at the space between the crowd and the decks.' : example ? 'Move the slider to inspect both versions. Make your guess, then check what we found.' : 'Study the frame and make your guess, then check what we found.'}</p>
+        <p>{sets.length ? 'Pause Zanzibar and New Year’s Eve at seven seconds. Check the two performers, then see what changes in the final seconds.' : example ? 'Move the slider to inspect both versions. Make your guess, then check what we found.' : 'Study the frame and make your guess, then check what we found.'}</p>
         <details class="answer">
           <summary>Reveal the lesson</summary>
           <p>{practice.answer}</p>
           <h3>Try it on your own work</h3>
           <p>{practice.tryIt}</p>
-          {sets.length > 0 && <a class="plain-link" href="#muse-crowd-scale">Compare the beach sets ↓</a>}
+          {sets.length > 0 && <a class="plain-link" href="#muse-night-and-day">Compare the two frames ↓</a>}
           <a class="plain-link" href="#steps">Follow the steps ↓</a>
           {p.slug === 'tools-homepage' && <a class="plain-link" href="/tools/?q=voiceover">Try the tool finder →</a>}
           {prompt && <a class="plain-link" href={`#prompt-${prompt.id}`}>See the prompt ↓</a>}
         </details>
       </div>
       {sets.length ? (
-        <div class="set-pair">
+        <div class:list={['set-pair', { 'set-four': sets.length === 4 }]}>
           {[...sets].reverse().map(m => (
             <a data-play href={m.file} aria-label={`Play ${m.title}, ${duration(m.duration)}`}>
               <span class="set-poster">

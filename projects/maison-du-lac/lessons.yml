@@ -320,3 +320,38 @@
     - kling
     - muse
   ref: 16_Video_Comparison/public/index.html
+
+- date: 2026-12-25
+  kind: worked
+  title: Line up the stone before animating water
+  body: A moving edge can make a change of water level look like a dissolve. Line up the fixed lip in the
+    two pictures, then watch the middle of the clip where the water begins to spill.
+  tools:
+    - google-flow
+  ref: 15_Flow_Plan/build_plan_v23.py
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- date: 2026-12-25
+  kind: cost
+  title: Test enlargement on a difficult frame before ordering a series
+  body: The 10-second aerial trials cost 30 credits each at 720p. Eight seconds worked for the dense vine
+    rows all the way to 4K. A 15-second interior also worked, so the subject mattered as well as the
+    duration.
+  tools:
+    - google-flow
+  ref: 15_Flow_Plan/build_plan_v24.py
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- date: 2026-12-31
+  kind: failed
+  title: Read the old prompt before blaming the image model
+  body: Option C was pale because the original prompt specified pale voile. When the choices changed, the
+    letter stayed the same. Put the name of the fabric beside the letter in every brief.
+  tools:
+    - google-flow
+    - nano-banana
+  ref: 15_Flow_Plan/daily_2k_2026-12-31/build_gallery_v01.py
+  approval: needed
+  approval_reason: Flow production study for private review.

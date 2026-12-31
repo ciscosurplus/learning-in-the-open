@@ -6,12 +6,12 @@ summary: >-
 kind: website
 status: live
 started: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-31
 order: 11
 live_url: https://parlour.ngnc.net/tv
 source:
-  - ciscosurplus/parlour, a private GitHub repository. The other prompts are in its prompts/ folder.
+  - ciscosurplus/parlour on GitHub. The other prompts are in its prompts/ folder.
 repo: ciscosurplus/parlour
-tools: [codex, antigravity, nano-banana, claude, kokoro, whisper, ffmpeg, playwright, coolify]
+tools: [codex, antigravity, google-flow, nano-banana, claude, kokoro, whisper, ffmpeg, playwright, coolify]
 cover: par-tv-doors
 approval: none

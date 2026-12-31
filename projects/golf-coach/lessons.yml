@@ -23,3 +23,15 @@
     and one way to check the next attempt.
   tools: []
   ref: turns.js
+
+- date: 2026-12-31
+  title: Check the crop with the real heading
+  kind: failed
+  body: The new ball and tee looked clear at full width. On a phone the app keeps the right side of the
+    picture, leaving mostly trees and grass. Move the ball towards the centre or supply a separate phone
+    image.
+  tools:
+    - playwright
+  ref: web/style.css
+  approval: needed
+  approval_reason: Private app design study. No player data was used.

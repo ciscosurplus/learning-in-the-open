@@ -977,3 +977,167 @@
     - mdl-five-sd25-last
     - mdl-five-wan-last
   ref: 16_Video_Comparison/public/index.html
+
+- id: flow-poles
+  title: Replace the poles with a house at dusk
+  date: 2026-12-24
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Exact pixel-locked architectural photograph from the identical uphill camera position, lens focal
+    length, and framing of Reference 1 (A2-08_Ep17_Poles_blue_hour.jpg). Keep the foreground green grass
+    slope, diagonal pale concrete farm track with its exact slab joint, left-foreground green vine row,
+    lower green vineyard canopy, wide blue-hour Lac Leman, distant illuminated lakeside shore lights,
+    low dark hills, and deep cobalt-violet twilight sky with identical clouds in the exact same pixel
+    locations as Reference 1. Remove all four silver metal profile poles and guy wires, and replace that
+    exact rectangular grassy footprint and exact top roof elevation with the finished single-storey
+    modern Swiss pavilion of Reference 2 (Maison du Lac): a crisp ultra-thin 300 mm flat warm-white RAL
+    9010 overhanging roof slab with a flush dark matte solar PV array set neatly back from the white
+    roof fascia, calm warm-white mineral-plaster north privacy wall and low entrance court, and soft
+    warm 2700K golden interior light glowing gently through minimal-frame glass toward the lake at blue
+    hour. The flat roof edge stays strictly below the distant lake horizon exactly where the horizontal
+    crossbars of the four profile poles sat in Reference 1, keeping the entire view of Lac Leman
+    unobstructed. Zero pitched roof, zero timber cladding, zero heavy black mullions, zero cars, no
+    people, no text, no logos.
+  notes: The first reference sets the camera and the second supplies the pavilion. Look for the same cloud
+    shapes on either side of the cut.
+  media:
+    - mdl-flow-poles-dusk
+    - mdl-flow-house-dusk
+    - mdl-flow-ghost-film
+  ref: 15_Flow_Plan/out/photos/a2/a2-08_villa/result_i2i.json
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: flow-pool-start
+  title: Start with a pool that spills at one end
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Photorealistic documentary architectural photograph, vertical 9:16, standing low and square behind
+    the straight 12 m honed pale Jura limestone infinity pool edge from the reference render in crisp
+    October light. The freshly filled pool is undergoing its level test: across the left two-thirds of
+    the straight horizontal limestone weir edge the stone top stays visibly dry and pale a few
+    millimetres above the water; only along the far right third does clear pool water brim and spill
+    over the sharp stone lip in a narrow glossy sheet. Beyond the pool edge sit autumn-gold vineyard
+    rows dropping toward calm pale-blue Lac Leman and the very low hazy Chablais ridge (strictly keeping
+    distant hills as low as the reference render, no tall Alps). Strict straight horizontal weir line,
+    level camera, full-frame 9:16 edge to edge. No curved pool, no railings, no people, no text.
+  notes: The first two thirds of the edge were meant to stay dry. This gives the later movement a clear
+    starting state.
+  media:
+    - mdl-flow-pool-crooked
+  ref: 15_Flow_Plan/out/photos/a3/a3-08_result.json
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: flow-pool-end
+  title: Spread the overflow along the whole lip
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit this exact photograph and keep the camera position, honed pale Jura limestone terrace, autumn
+    vineyards, Lac Leman horizon, low far hills and October light 100 percent unchanged. Correct the
+    water level along the straight 12 m infinity pool weir so that crystal-clear water now glides
+    smoothly and evenly over the entire length of the honed stone edge from left frame border to right
+    frame border in one unbroken, glass-flat knife edge of falling water, mirroring the pale sky and
+    merging cleanly with the lake beyond. Full-frame 9:16 image edge to edge. No people, no text.
+  notes: The resulting picture needed one more edit. The stone lip in the end frame shown here was aligned
+    to the first picture before motion was added.
+  media:
+    - mdl-flow-pool-level
+    - mdl-flow-pool-film
+  ref: 15_Flow_Plan/out/photos/a3/a3-09_result.json
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: flow-summer-noon
+  title: Move the sunlight out of the living room
+  date: 2026-12-25
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Exact pixel-locked architectural photograph from the identical camera position, lens focal length,
+    and framing of the reference image (Maison du Lac S06 living pavilion). Keep EVERY architectural
+    element and piece of furniture in its exact pixel position: matte white plaster ceiling soffit, all
+    slender 140 mm brushed stainless steel round columns, frameless floor-to-ceiling south and east
+    glass panels, flush recessed floor track, honed pale beige Jura limestone floor tile grid, taupe
+    modular sofa with throw and cushion, limestone coffee table with ceramic bowl, stacked books and
+    olive-branch vase, monolithic Jura limestone kitchen island, oak dining table and chairs, exterior
+    limestone terrace, glass balustrade, Lac Leman shoreline, and distant Alpine ridge. Change ONLY the
+    solar angle and season from low winter sun to high 67-degree midsummer solar noon: because the 3.0 m
+    overhanging flat roof now blocks the high overhead summer sun completely, remove ALL diagonal direct
+    sun patches and long column shadows from the interior limestone floor, sofa, coffee table, kitchen
+    island, and dining table. Place the entire interior pavilion floor and furniture in cool, serene,
+    evenly diffused summer shade, while crisp bright midsummer noon sunlight falls ONLY on the outer
+    sunlit rim of the exterior limestone terrace outside the glass line and illuminates lush green
+    summer foliage along the terrace edge and vibrant deep-blue Lac Leman under a bright clear summer
+    noon sky. Zero people, zero new objects, no text, no logos.
+  notes: The wide view and the phone crop use the same change of light. Check whether the window track
+    stays put in both.
+  media:
+    - mdl-flow-summer-shade
+    - mdl-flow-shade-film
+    - mdl-flow-shade-portrait
+  ref: 15_Flow_Plan/out/photos/a1/a1-05_summer/result_i2i.json
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: flow-voile
+  title: The first dusk curtain brief
+  date: 2026-12-19
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Edit image 1 and keep the exact room geometry, ceiling, honed limestone floor, stainless column,
+    sofa edge, coffee table and warm dusk lighting identical. Replace only the drawn curtain across the
+    glass with the pale cool stone-grey architectural acoustic voile from image 2, falling in crisp wave
+    pleats from the hidden ceiling slot and softening the night reflections with a calm matte
+    silver-grey veil. Full-frame 9:16 image edge to edge. No visible rail, no people, no text.
+  notes: This request produced pale cloth as written. The production brief for option C subsequently changed.
+  media:
+    - mdl-flow-cloth-first
+  ref: 15_Flow_Plan/out/photos/a2/a2-06_result.json
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: flow-charcoal
+  title: Draw the charcoal curtain across two thirds of the glass
+  date: 2026-12-31
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  prompt: >
+    Architectural interior photograph of this exact Swiss minimalist living pavilion at blue hour dusk,
+    keeping the exact camera framing, floor-to-ceiling 3.0 metre minimal-frame glass wall, slender
+    brushed stainless steel round column, matte warm-white plaster soffit, honed pale beige Jura
+    limestone floor slabs, foreground linen sofa back, travertine coffee table with ceramic bowl, and
+    dusk Lake Geneva horizon completely identical to the reference image. Replace the bare open glass
+    expanse with full-height tailored ripple-fold curtains in heavy matte deep charcoal-slate merino
+    wool fabric hanging neatly from a concealed recessed ceiling slot track, drawn softly two-thirds
+    across the glass bays so warm indirect evening light grazes the vertical wool weave while preserving
+    a calm vertical ribbon of twilight blue lake view between the dark charcoal panels. Rich tactile
+    woven charcoal wool texture (definitely dark charcoal grey-black wool, never pale cream or beige
+    cloth), realistic soft drapery folds pooling cleanly 5 mm above the pale limestone floor, zero
+    visible curtain rod or hardware, zero text, zero logos, no people.
+  notes: The replacement starts with the uncovered window. A strip of open glass lets us see the lake
+    without making heavy wool look transparent.
+  media:
+    - mdl-flow-cloth-open
+    - mdl-flow-cloth-charcoal
+  ref: 15_Flow_Plan/daily_2k_2026-12-31/p01_mdl_ep30_charcoal_wool/result.json
+  approval: needed
+  approval_reason: Flow production study for private review.

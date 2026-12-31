@@ -22,3 +22,19 @@
   media:
     - muse-zanzibar
   ref: Muse chat, 22 December 2026, 20:28 to 20:33 UK
+
+- id: muse-nye-pickup
+  title: Correct the person behind the decks
+  date: 2026-12-30
+  tools:
+    - muse
+  prompt: |
+    Oh great but it's not me
+  notes: This is the exact correction sent with a reference photo, not the opening brief. Muse reported
+    cropping the reference to the intended person before making the second take. The photo stays private.
+  media:
+    - muse-nye-7
+    - muse-nye
+  ref: Muse chat, 30 December 2026, 21:45 to 21:49 UK
+  approval: needed
+  approval_reason: The set shows a real person at the decks.

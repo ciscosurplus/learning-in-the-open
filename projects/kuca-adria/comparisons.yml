@@ -107,3 +107,16 @@
     before_label: The entrance court and the front door
     after_label: A new proposal for the entrance court
     note: "From the gate, the oak door is in plain view. A bench sits behind the slatted screen, with space to set down shopping or wait in the shade."
+
+- id: ka-konoba-study-compare
+  title: What changed when the table became a block?
+  kind: other
+  before: kalv-konoba-d08
+  after: ka-konoba-study
+  before_label: Original wine store
+  after_label: New material study
+  note: Compare the timber table with the solid limestone block, then look at the shelves and door. The second
+    picture also changes the camera and storage. Use it to discuss the finish, and return to the measured
+    drawing to check the layout.
+  approval: needed
+  approval_reason: New concept study for client work. This image and pairing have no public clearance.

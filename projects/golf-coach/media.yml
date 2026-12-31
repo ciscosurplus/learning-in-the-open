@@ -44,3 +44,84 @@
     camera was used for this demonstration.
   approval: needed
   approval_reason: Private app, shown only with the synthetic test fixture.
+
+- id: golf-dawn
+  title: First tee at dawn
+  kind: image
+  file: media/golf-coach/golf-dawn.jpg
+  thumb: media/golf-coach/golf-dawn-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31/finals/P06_GolfCoach_Dawn_FirstTee_Hero_2K.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-31
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3
+  caption: The ball and brass alignment rod sit low on the left. The bright patch between the trees is on the right.
+  approval: needed
+  approval_reason: Private app design study. No player data was used.
+
+- id: golf-wide-course
+  title: Desktop with the course illustration
+  kind: image
+  file: media/golf-coach/golf-wide-course.jpg
+  thumb: media/golf-coach/golf-wide-course-thumb.jpg
+  original: Offline rendering of ~/Downloads/golf-coach/web/app.js and web/style.css, 1100 px viewport,
+    original web/course.svg
+  width: 858
+  height: 450
+  date: 2026-12-31
+  tools:
+    - playwright
+  caption: The sign-in heading over the original vector illustration, captured at the same size as the trial.
+  approval: needed
+  approval_reason: Private app design study. No player data was used.
+
+- id: golf-wide-dawn
+  title: Desktop with the dawn study
+  kind: image
+  file: media/golf-coach/golf-wide-dawn.jpg
+  thumb: media/golf-coach/golf-wide-dawn-thumb.jpg
+  original: Offline rendering of ~/Downloads/golf-coach/web/app.js and web/style.css, 1100 px viewport, P06
+    substituted in the preview only
+  width: 858
+  height: 450
+  date: 2026-12-31
+  tools:
+    - playwright
+  caption: Local layout test. The new image sits behind the existing heading and gradient.
+  approval: needed
+  approval_reason: Private app design study. No player data was used.
+
+- id: golf-phone-course
+  title: Phone with the course illustration
+  kind: image
+  file: media/golf-coach/golf-phone-course.jpg
+  thumb: media/golf-coach/golf-phone-course-thumb.jpg
+  original: Offline rendering of ~/Downloads/golf-coach/web/app.js and web/style.css, 390 px viewport,
+    original web/course.svg
+  width: 549
+  height: 398
+  date: 2026-12-31
+  tools:
+    - playwright
+  caption: The sign-in heading over the original vector illustration, captured at the same size as the trial.
+  approval: needed
+  approval_reason: Private app design study. No player data was used.
+
+- id: golf-phone-dawn
+  title: Phone with the dawn study
+  kind: image
+  file: media/golf-coach/golf-phone-dawn.jpg
+  thumb: media/golf-coach/golf-phone-dawn-thumb.jpg
+  original: Offline rendering of ~/Downloads/golf-coach/web/app.js and web/style.css, 390 px viewport, P06
+    substituted in the preview only
+  width: 549
+  height: 398
+  date: 2026-12-31
+  tools:
+    - playwright
+  caption: Local layout test. The new image sits behind the existing heading and gradient.
+  approval: needed
+  approval_reason: Private app design study. No player data was used.

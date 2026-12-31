@@ -265,3 +265,49 @@
   ref: 10_Creator/MDL_CR_Production_lessons_v01.md
   approval: needed
   approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-27
+  kind: failed
+  title: Check straight lines beside moving water
+  body: The small draft hid the wobble in the rigging. Play two seconds at the final size and watch the
+    stays beside the mast. If they bend, isolate the ripples in the original still.
+  tools:
+    - higgsfield
+    - ffmpeg
+  ref: 10_Creator/episodes/ep18/final/MDL_CR_Ep18_production_notes_v01.md
+  approval: needed
+  approval_reason: Episode 18 production material for private review.
+
+- date: 2026-12-27
+  kind: worked
+  title: Fill only the strip a moving object leaves behind
+  body: Widening the mask in every direction dragged a wall across the gravel. Filling the uphill strip
+    alone kept the foreground intact. Inspect the drive separately wherever the verge changes width.
+  tools:
+    - blender
+    - ffmpeg
+  ref: 10_Creator/episodes/ep18/final/MDL_CR_Ep18_production_notes_v01.md
+  approval: needed
+  approval_reason: Episode 18 production material for private review.
+
+- date: 2026-12-27
+  kind: worked
+  title: Make time for a label without adding dialogue
+  body: Reviewers missed two labels shown for 0.7 and 0.9 seconds. Extending two pauses by a third of a
+    second made space to read them without stretching the voice. Check lip-sync again after the edit.
+  tools:
+    - ffmpeg
+  ref: 10_Creator/episodes/ep18/final/MDL_CR_Ep18_production_notes_v01.md
+  approval: needed
+  approval_reason: Episode 18 production material for private review.
+
+- date: 2026-12-27
+  kind: cost
+  title: Check the line breaks before sending a voice script
+  body: The same read was quoted at 236.5 credits with blank lines and 231 with single line breaks. The
+    cheaper version was recorded once. The editor rebuilt pauses between 15 phrases.
+  tools:
+    - elevenlabs
+  ref: 10_Creator/episodes/ep18/final/MDL_CR_Ep18_production_notes_v01.md
+  approval: needed
+  approval_reason: Episode 18 production material for private review.

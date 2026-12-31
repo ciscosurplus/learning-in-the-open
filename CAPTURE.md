@@ -37,6 +37,10 @@ For a short H.264 model test that already fits the web limits, run
 `scripts/add-media.sh <slug> <file> <id> --keep-frames`. This keeps the compressed video stream intact,
 drops audio and writes a poster. Use it for comparisons where re-encoding could change the result.
 
+For a longer film, try `LITO_CRF=34 scripts/add-media.sh <slug> <file> <id> 0 48` to keep all 48 seconds
+with sound. Increasing the H.264 constant rate factor above its default of 28 usually makes the file smaller
+and loses some detail. Check the picture and the 8 MB limit. This setting does not affect `--keep-frames`.
+
 ## Before you push
 
 ```sh

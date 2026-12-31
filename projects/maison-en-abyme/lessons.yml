@@ -1,0 +1,75 @@
+- date: 2026-12-24
+  title: Put the camera path through the door before dressing the room
+  kind: worked
+  body: >-
+    The house, props and camera could be built separately because the team shared the centre of the
+    globe, the door opening and a clear route. Test the route with plain blocks before adding furniture.
+  tools: [threejs, blender]
+  ref: docs/CONTRACTS.md
+
+- date: 2026-12-24
+  title: Give each light source its own channel
+  kind: worked
+  body: >-
+    Store the lamps in red, the sky in green and the sun in blue. The browser can then change the
+    colour and strength of each source separately. The direction of the baked sun stays fixed.
+  tools: [blender, threejs]
+  ref: blender/house/README.md
+
+- date: 2026-12-24
+  title: Start a loop after the effect has settled
+  kind: failed
+  body: >-
+    The first second of the monitor clip had too little snow. Cutting back to the first frame would
+    have restarted the weather. Dissolving into an earlier stretch of established snow let the
+    flakes carry on across the join.
+  tools: [google-flow, veo, ffmpeg]
+  ref: art/dailies/make.sh
+
+- date: 2026-12-24
+  title: Schedule the music just ahead of the picture
+  kind: failed
+  body: >-
+    On a busy page the arrangements could start a few hundredths of a second apart. Scheduling the
+    sources 90 milliseconds ahead gave them a shared starting point before the listener crossed worlds.
+  tools: [playwright]
+  ref: sound-test/REPORT.md
+
+- date: 2026-12-25
+  title: Count frames for a smooth title fade
+  kind: worked
+  body: >-
+    The intermediate film rounded frame times to milliseconds and the final title stuttered.
+    Counting the frames on a 30 fps clock before compositing the title made the fade even.
+  tools: [ffmpeg]
+  ref: film/finish.mjs
+
+- date: 2026-12-31
+  title: Test the crossing in reverse too
+  kind: worked
+  body: >-
+    At the first crossing only 96 of 518,400 pixels changed by more than eight levels in any colour
+    channel. The reverse check gave the same count. The measurement used the original browser frames
+    before JPEG compression.
+  tools: [playwright, threejs]
+  ref: tools/seam.mjs
+
+- date: 2026-12-31
+  title: Use the roof to judge a material change
+  kind: next
+  body: >-
+    Mark the corners of the solar array, a lower window and the pool lip before you generate a
+    second version. In the coffee study the roof is recognisable, but the pool edge has changed.
+    Decide which edges must stay fixed before asking for motion.
+  tools: [google-flow, nano-banana]
+  ref: 15_Flow_Plan/daily_2k_2026-12-31/build_gallery_v01.py
+
+- date: 2026-12-31
+  title: Count image and video allowances separately
+  kind: cost
+  body: >-
+    The six-image Flow batch, including the two globe studies, used the daily 2K image allowance.
+    The batch record shows zero video credits spent. It does not establish a price for the earlier
+    Veo monitor clip.
+  tools: [google-flow, nano-banana]
+  ref: 15_Flow_Plan/daily_2k_2026-12-31/build_gallery_v01.py

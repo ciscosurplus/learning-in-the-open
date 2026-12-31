@@ -1,0 +1,109 @@
+- date: 2026-12-24
+  title: Gave the card and the 3D scene a shared set of controls
+  tools:
+    - codex
+    - claude
+    - threejs
+  detail: One part of the code handles the envelope, viewer and film. The other draws the tree. The card asks
+    the scene to enter, focus on a bauble or settle for the final greeting.
+  media:
+    - cc-wide-start
+    - cc-wide-tree
+  ref: src/scene-contract.ts
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- date: 2026-12-24
+  title: Chose the closing portrait before making the walk
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3
+  detail: The first job was to match the curly coat, red hat and blue toggles, with space above the star for
+    type. The same approved picture set the look for two video tools.
+  prompt: cc-hero
+  media:
+    - cc-look-1
+    - cc-look-2
+  ref: film/flow/prompts.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- date: 2026-12-24
+  title: Started in a village and cut to a close-up
+  tools:
+    - google-flow
+    - higgsfield
+  model: Seedance 2.6
+  detail: The first shot follows the dog with the envelope. The next lingers on a snowflake. Check whether the
+    dog could still be carrying the envelope at that cut.
+  prompt: cc-flake
+  media:
+    - cc-lane
+    - cc-flake-1
+    - cc-flake-2
+  ref: film/report.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- date: 2026-12-24
+  title: Checked all three woodland takes at six seconds
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  detail: The second attempt looks plausible at the start. A dissolve after 5.5 seconds doubles the trees. The
+    third attempt holds the same path and gives the editor a clean middle section.
+  prompt: cc-wood-move
+  media:
+    - cc-wood-1
+    - cc-wood-2
+    - cc-wood-3
+  ref: film/flow/credits.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- date: 2026-12-24
+  title: Shortened the delivery and rebuilt the sound loop
+  tools:
+    - ffmpeg
+    - elevenlabs
+  detail: The second edit trimmed 1.6 seconds, retimed all seven captions and corrected the colour conversion.
+    A two-second overlap brought the level change at the join in the 90-second music loop down from 5.7 dB
+    to 0.6 dB.
+  prompt: cc-envelope
+  media:
+    - cc-grade-1
+    - cc-grade-2
+    - cc-delivery
+  ref: film/report.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- date: 2026-12-24
+  title: Let the card open even if the music fails
+  tools:
+    - threejs
+    - playwright
+  detail: The code guards sound calls separately from the opening sequence. The browser checks simulate
+    missing audio and a failed request so the reader can still reach the greeting.
+  media:
+    - cc-phone-start
+    - cc-phone-tree
+  ref: scripts/check.mjs
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- date: 2026-12-31
+  title: Replayed the card with painted substitutes
+  tools:
+    - threejs
+    - playwright
+  detail: A local review build filled all twelve photo slots with numbered illustrations. We opened it on a
+    desktop and a phone-sized screen and checked that the still version also led to the viewer.
+  media:
+    - cc-phone-tree
+    - cc-phone-viewer
+    - cc-still-tree
+  ref: scripts/review.mjs
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.

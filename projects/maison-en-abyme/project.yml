@@ -1,0 +1,19 @@
+slug: maison-en-abyme
+title: Maison en Abyme
+summary: >-
+  Hold down on a snow globe and travel through its miniature house. On the coffee table, another globe
+  leads to the same house in a different world. The browser experience reuses one camera path across
+  seven worlds, with an eighth hidden under water.
+kind: website
+status: live
+started: 2026-12-24
+updated: 2026-12-31
+order: 12
+live_url: https://globe.ngnc.net
+source:
+  - ~/Downloads/maison-en-abyme
+  - ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31
+repo: ciscosurplus/maison-en-abyme
+tools: [threejs, blender, ffmpeg, playwright, google-flow, veo, nano-banana]
+cover: mea-opening
+approval: none

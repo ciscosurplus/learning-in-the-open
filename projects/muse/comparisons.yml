@@ -10,3 +10,27 @@
     location and music changed too, so this shows two different briefs rather than a controlled test.
   approval: needed
   approval_reason: Features a real person.
+
+- id: muse-night-and-day
+  title: Two beach sets at seven seconds
+  kind: other
+  before: muse-zanzibar-7
+  after: muse-nye-7
+  before_label: Zanzibar
+  after_label: New Year’s Eve
+  note: The daytime shot gives the beach and boat room. The night shot brings the two performers forward
+    against coloured beams. Both frames are seven seconds in, although the cuts have different lengths.
+  approval: needed
+  approval_reason: The set shows a real person at the decks.
+
+- id: muse-nye-finale
+  title: Where does the year fit in fifteen seconds?
+  kind: other
+  before: muse-nye-1
+  after: muse-nye-13
+  before_label: One second
+  after_label: Thirteen seconds
+  note: The crowd introduces the party. Moving into the sky gives the date an uncluttered background. Play the
+    full take to judge how long the four digits remain readable.
+  approval: needed
+  approval_reason: The set shows a real person at the decks.

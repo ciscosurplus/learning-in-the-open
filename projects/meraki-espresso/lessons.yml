@@ -50,3 +50,31 @@
   tools:
     - coolify
   ref: docs/plan.md
+
+- date: 2026-12-25
+  title: Give the journal examples it should ignore
+  kind: worked
+  body: >-
+    A test with a full pour tells you whether the journal can save a shot. Add a rinse and an interrupted pour.
+    Neither should produce a new entry. Check the number of saved shots as well as the numbers on the chart.
+  tools: [claude-code]
+  ref: relay/tests/test_display.py
+
+- date: 2026-12-31
+  title: A power light cannot tell you whether the readings are fresh
+  kind: worked
+  body: >-
+    We interrupted the simulated readings while the machine still reported that it was on. The headline changed
+    to “Connecting to the machine” and the temperature cleared. Test a lost feed separately from a power cut.
+  tools: [playwright]
+  ref: www/app/app.js
+
+- date: 2026-12-31
+  title: A missing reading can look like a perfect match
+  kind: failed
+  body: >-
+    With a 36 g target and a simulated 40 g setting, the recipe flagged a difference. When the reading
+    disappeared, the button said “Machine already matches”. The comparison skips missing values. A better
+    message would be “Waiting for readings” until the app can verify the settings.
+  tools: [playwright]
+  ref: www/app/machine.js, diffs and renderRecipe

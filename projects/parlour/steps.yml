@@ -96,6 +96,18 @@
     The game went onto Coolify as one new app. The playtest report arrived during that first release, so a second
     one followed with clearer scores, private retries and a television that can rejoin its room. Anyone with the
     link can play. Search engines are asked to stay away.
-    The code repository is private and keeps the other job briefs and picture prompts in its prompts folder.
+    The code repository keeps the other job briefs and picture prompts in its prompts folder.
   media: [par-tv-number, par-tv-accusation, par-tv-podium]
   ref: prompts/jobs/fix3.md
+
+- date: 2026-12-31
+  title: Tried telling the whole theft in one painting
+  tools: [google-flow, nano-banana]
+  model: Nano Banana 3 via Google Flow
+  detail: >-
+    A text-only brief asked for a picture that could stand on its own, without the earlier shot of the
+    pudding. Flow returned a 2720 × 1530 illustration. We compared it with the empty dish in the game.
+    The published opening stayed unchanged.
+  prompt: par-cloche-brief
+  media: [par-film-empty, par-cloche-study]
+  ref: ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31/build_gallery_v01.py, P05

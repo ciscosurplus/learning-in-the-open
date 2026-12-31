@@ -33,8 +33,8 @@
   kind: failed
   body: >-
     The first version opened a red card for the thief and a green one for everybody else, so one glance ended the
-    mystery. We asked for a check while the reviews were still running and Astra matched the two. The
-    playtester, working on the older version, then reported the same fault independently.
+    mystery. The screen review raised this first. Astra matched the two while the Antigravity playtest was
+    still running. The playtester found the same fault independently in the earlier build.
   tools: [codex, antigravity]
   ref: prompts/jobs/fix1.md
 
@@ -77,3 +77,13 @@
     checked by transcript.
   tools: [playwright]
   ref: README.md
+
+- date: 2026-12-31
+  title: Test the picture without the frame before it
+  kind: worked
+  body: >-
+    The game can make a pudding vanish with a cut. A cover gets one picture. In the study, the tipped lid
+    suggests someone left in a hurry and the magnifying glass suggests a mystery. Hide the title and ask
+    someone what they think has just happened.
+  tools: [google-flow, nano-banana]
+  ref: ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31/MDL_CrossProject_2K_Gallery_v01.html, P05

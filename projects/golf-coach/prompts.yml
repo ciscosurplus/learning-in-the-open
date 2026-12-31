@@ -25,3 +25,33 @@
     free of personal details.
   media: []
   ref: turns.js
+
+- id: golf-first-tee
+  title: Compose a first tee from turf level
+  date: 2026-12-31
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3
+  prompt: >
+    Quiet architectural editorial photograph at 6:00 am on a misty British heathland golf course first tee
+    box, shot low from near turf level with a 50mm prime lens and crisp natural dawn light. In the
+    lower-left foreground rests a single completely blank, unbranded dimpled white golf ball perched cleanly
+    on a plain natural wooden tee in dewy freshly mown emerald turf, with a slender brushed matte-brass
+    alignment rod lying straight and parallel beside it on the damp grass pointing down the fairway. Low
+    golden morning sun breaks obliquely through tall dark Scots pines and silver birches along the right
+    edge, casting long clean diagonal shadows across fine striped green fairway grass where pearlescent
+    silver morning mist drifts quietly in the valley ahead toward a distant solitary white flagstick on a
+    quiet green. Tactile morning dew droplets sparkling gently on fine blades of grass, calm focused
+    practice-session stillness, natural Kodak Portra editorial colour grading. Strictly zero text, zero
+    brand logos or markings on the golf ball, zero clubhead logos, zero scorecards, zero golf carts, zero
+    people, zero UI.
+  notes: The brief placed the ball low on the left. In a phone-sized preview the background crop and dark
+    gradient obscure it. The live app still uses its illustration.
+  media:
+    - golf-dawn
+    - golf-wide-dawn
+    - golf-phone-dawn
+  ref: ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31/p06_golf_coach_first_tee/result.json
+  approval: needed
+  approval_reason: Private app design study. No player data was used.

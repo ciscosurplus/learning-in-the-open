@@ -352,3 +352,51 @@
   ref: 10_Creator/MDL_CR_Posting_Log.md
   approval: needed
   approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-27
+  title: Episode 18, moved the whole house for one boat
+  tools:
+    - blender
+    - ffmpeg
+    - codex
+    - elevenlabs
+    - heygen
+  detail: A neighbour could see a mast but not the boat. We showed one move three ways, from the air,
+    through a section and from his upstairs window. Each frame of the final reveal used the same model
+    camera.
+  prompt: mv-ep18-shore
+  media:
+    - mv-ep18-move
+    - mv-ep18-mast
+    - mv-ep18-boat
+    - mv-ep18-aerial
+    - mv-ep18-slid
+  ref: 10_Creator/episodes/ep18/build/README.md
+  approval: needed
+  approval_reason: Episode 18 production material for private review.
+
+- date: 2026-12-27
+  title: Replaced two moving drafts with the still’s own ripples
+  tools:
+    - higgsfield
+    - ffmpeg
+  model: Seedance 2.5 Draft
+  detail: Both 480p drafts changed the water pattern. At full size the lines supporting the mast bent. We
+    protected the boat, shore and jetty, then blended two copies of the ripples half a cycle apart.
+  prompt: mv-ep18-ripples
+  media:
+    - mv-ep18-boat
+  ref: 10_Creator/episodes/ep18/final/MDL_CR_Ep18_production_notes_v01.md
+  approval: needed
+  approval_reason: Episode 18 production material for private review.
+
+- date: 2026-12-27
+  title: Checked the release slot for Move the whole house
+  tools:
+    - instagram
+  detail: The 34.88-second Reel moved the series from a daily release to one every three or four days. The
+    Instagram calendar confirmed a slot for 30 December at 18:15 UK. This records the booking only.
+  media: []
+  ref: 10_Creator/episodes/ep18/release/README.md
+  approval: needed
+  approval_reason: Episode 18 production material for private review.

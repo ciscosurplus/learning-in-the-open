@@ -392,3 +392,21 @@
   public:
     title: "The Making of Kuća Adria"
     caption: "Measured lines become rooms. An excerpt. AI-assisted concept visualisation."
+
+- id: ka-konoba-study
+  title: A new study for the konoba
+  kind: image
+  file: media/kuca-adria/ka-konoba-study.jpg
+  thumb: media/kuca-adria/ka-konoba-study-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31/finals/P04_KucaAdria_Konoba_Limestone_Oak_2K.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-31
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3
+  caption: The stone tasting block, glasses and green olives occupy the middle of the room. Look for the small
+    unlit keypad beside the doorway.
+  approval: needed
+  approval_reason: New concept study for client work. This image and pairing have no public clearance.

@@ -1,17 +1,17 @@
 slug: muse
 title: Muse DJ Sets
 summary: >-
-  A warehouse rave, a sunset stage in Ibiza and a beach gathering in Zanzibar.
-  Compare three 20-second Muse sets and see how the size of the crowd changes the picture.
+  Four DJ sets with Gray and the Muse avatar, from a warehouse rave to New Year’s Eve on the beach.
+  Compare the crowds in Ibiza and Zanzibar, then see how the final set fits a countdown into 15 seconds.
 kind: music-video
 status: in-progress
 started: 2026-12-17
-updated: 2026-12-22
+updated: 2026-12-30
 order: 7
 source:
   - ~/Pictures/Photos Library.photoslibrary
   - ~/Library/Caches/com.meta.endo/HatchEmbedDurableCache/chat-main-transcript.json
 tools: [muse]
-cover: muse-zanzibar-wide
+cover: muse-nye-7
 approval: needed
 approval_reason: Shows a real person's likeness, Gray at the decks beside the Muse avatar

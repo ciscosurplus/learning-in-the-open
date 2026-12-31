@@ -455,3 +455,115 @@
     - mdl-five-scores
     - mdl-five-cover
   ref: 16_Video_Comparison/public/index.html
+
+- date: 2026-12-24
+  title: Completed the six silent cast reactions
+  tools:
+    - google-flow
+  detail: Two short cuts each gave Lucie, Elise and Marc a reaction without a line of dialogue. A first
+    pass through Marc’s clips stopped at 720p. We checked the recovered 4K versions for closed mouths
+    every half second.
+  media: []
+  ref: 15_Flow_Plan/build_plan_v22.py
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- date: 2026-12-24
+  title: Built a second version of the ghost house
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  detail: We gave Flow a view of the poles and a second reference for the pavilion. We aligned the ends of
+    the ten-second transition on the farm track and distant lights. The Episode 17 edit used its own
+    projected roof corners.
+  prompt: flow-poles
+  media:
+    - mdl-flow-poles-dusk
+    - mdl-flow-house-dusk
+    - mdl-flow-ghost-film
+  ref: 15_Flow_Plan/build_plan_v22.py
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- date: 2026-12-25
+  title: Aligned the pool edge before raising the water
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  detail: The starting picture showed water spilling over one end. The second picture needed the stone
+    edge in exactly the same place. An aligned composite gave the animation one continuous lip to fill.
+  prompt: flow-pool-end
+  media:
+    - mdl-flow-pool-crooked
+    - mdl-flow-pool-level
+    - mdl-flow-pool-film
+  ref: 15_Flow_Plan/build_plan_v23.py
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- date: 2026-12-25
+  title: Made the same lighting change for a phone and a wide screen
+  tools:
+    - google-flow
+    - nano-banana
+  model: Omni 1.2 Flash
+  detail: The summer reference keeps the furniture and the glass in place while direct light retreats to
+    the terrace. Two ten-second clips show how much of the change survives the narrower crop. These
+    completed part of the original 96-film 4K catalogue.
+  prompt: flow-summer-noon
+  media:
+    - mdl-flow-summer-shade
+    - mdl-flow-shade-film
+    - mdl-flow-shade-portrait
+  ref: 15_Flow_Plan/build_plan_v23.py
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- date: 2026-12-25
+  title: Turned four seasons into one loop
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  detail: Two ten-second trials reached 720p. Four eight-second transitions made it through enlargement to
+    4K. The sequence runs from spring back to spring in 32 seconds. The sample here is autumn to winter.
+  media:
+    - mdl-flow-autumn
+    - mdl-flow-winter
+    - mdl-flow-frost-film
+  ref: 15_Flow_Plan/build_plan_v25.py
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- date: 2026-12-25
+  title: Held the cutaway still as the house lit up
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  detail: We tested two 15-second dusk shots. The living room camera moves towards the view, while the
+    section holds the building still and changes the light. The version 25 inventory reached 102 films
+    and 63 stills.
+  media:
+    - mdl-flow-twilight-film
+    - mdl-flow-section-film
+  ref: 15_Flow_Plan/build_plan_v25.py
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- date: 2026-12-31
+  title: Reconciled the curtain prompt with the choice on screen
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  detail: The old option C specified pale voile. Episode 13 offered charcoal wool instead. We went back to
+    the uncovered glass and made a new 2K alternative with a narrow opening onto the lake. The file
+    records a fabric option, not the outcome of the vote.
+  prompt: flow-charcoal
+  media:
+    - mdl-flow-cloth-first
+    - mdl-flow-cloth-open
+    - mdl-flow-cloth-charcoal
+  ref: 15_Flow_Plan/daily_2k_2026-12-31/build_gallery_v01.py
+  approval: needed
+  approval_reason: Flow production study for private review.

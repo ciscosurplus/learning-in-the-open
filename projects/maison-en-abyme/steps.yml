@@ -1,0 +1,112 @@
+- date: 2026-12-24
+  title: Put the house inside itself
+  tools: [threejs, blender]
+  detail: >-
+    We lined up the open doors, coffee table and globe in the Maison du Lac model. A world 70 metres
+    in radius fits inside a globe 10 centimetres in radius. The camera follows the same path at each
+    scale, shrinking its distance by a factor of 700 on each trip.
+  media: [mea-night, mea-room-night]
+  ref: docs/CONTRACTS.md
+
+- date: 2026-12-24
+  title: Baked the lighting in three parts
+  tools: [blender, threejs]
+  model: Blender 5.3, Cycles
+  detail: >-
+    Lamps, sky and sun each got one colour channel of a lightmap. The browser can adjust their
+    contributions independently. The same surfaces can pick up a blue night sky or a copper sun
+    without another lighting bake.
+  media: [mea-room-night, mea-room-coffee]
+  ref: blender/house/README.md
+
+- date: 2026-12-24
+  title: Turned the house into a coffee landscape
+  tools: [threejs, blender]
+  detail: >-
+    A golf app inspired First Tee and a coffee dashboard inspired Crema. In the exterior studies we
+    kept the roof and lower windows recognisable while the landscape changed to carved walnut and
+    the machine grew taller than the house.
+  media: [mea-night, mea-coffee]
+  ref: docs/DESIGN.md
+
+- date: 2026-12-24
+  title: Made a monitor play its own miniature film
+  tools: [google-flow, veo, ffmpeg]
+  model: Veo 3.1 Lite
+  detail: >-
+    The monitor in The Set plays a loop generated from the Tonight exterior study. The camera starts
+    at frame 42. The last 18 frames dissolve into frames 24 to 41, then playback returns to frame 42.
+    The finished loop lasts 150 frames at 24 fps.
+  media: [mea-night, mea-dailies]
+  ref: art/dailies/make.sh
+
+- date: 2026-12-24
+  title: Gave the room an answer to a tap
+  tools: [threejs]
+  detail: >-
+    A tap makes the little globe ring. The room answers with a much larger knock 0.95 seconds later.
+    The delay hints that the visitor is inside a globe too. Finding all seven secrets opens The Deep.
+  media: [mea-deep]
+  ref: src/sound/README.md
+
+- date: 2026-12-25
+  title: Compared two ways to print the same room
+  tools: [threejs, playwright]
+  detail: >-
+    We checked how a red and black linocut would read beside the original painted Parlour. A second
+    test gave the blue architectural drawing a pencil edition on warm paper. The house and the
+    camera path stay in place through each change.
+  media: [mea-parlour, mea-linocut, mea-blue, mea-pencil]
+  ref: src/look/editions.ts
+
+- date: 2026-12-25
+  title: Checked the journey on a tablet-sized screen
+  tools: [playwright, threejs]
+  detail: >-
+    The browser test saved the opening and three views six seconds apart while holding down.
+    The snow globe reappears after the first crossing with a different landscape inside.
+  media: [mea-opening, mea-lake, mea-return]
+  ref: work/tablet-live.mjs
+
+- date: 2026-12-31
+  title: Checked both sides of the glass
+  tools: [playwright, threejs]
+  detail: >-
+    We reran the project's crossing test on a local copy at 960 x 540. It passed all nine boundaries
+    in both directions, including the return from The Deep. Nine matching points in the repeated grey
+    model gave identical pixels.
+  media: [mea-glass-before, mea-glass-after]
+  ref: tools/seam.mjs
+
+- date: 2026-12-31
+  title: Rendered a 48-second preview from the original camera script
+  tools: [threejs, playwright, ffmpeg]
+  detail: >-
+    We rendered the landscape version of the 25 December film script at 1280 x 720 and 30 fps.
+    The camera crosses the first globe at 5.60 seconds and reaches Morning at 32.24 seconds. Each
+    crossing lands on a bar or half bar of the score.
+  media: [mea-journey]
+  ref: film/maison-en-abyme.json
+
+- date: 2026-12-31
+  title: Put the summer aerial inside a glass sphere
+  tools: [google-flow, nano-banana]
+  model: Nano Banana 3 via Google Flow
+  detail: >-
+    For a separate concept study after launch, we used the summer aerial from Maison du Lac.
+    The prompt specifies the glass, the brass collar and the light on the table. The result is a
+    still image of the proposed object. The browser continues to render the globe in 3D.
+  media: [mea-summer, mea-tonight-concept]
+  prompt: mea-tonight-study
+  ref: 15_Flow_Plan/daily_2k_2026-12-31/p02_abyme_world0_tonight/result.json
+
+- date: 2026-12-31
+  title: Reused the same aerial for a second Crema study
+  tools: [google-flow, nano-banana]
+  model: Nano Banana 3 via Google Flow
+  detail: >-
+    The second image brief keeps the white pavilion while changing the material of the land and
+    the liquid in the pool. Compare the solar panels first, then the near edge of the pool.
+  media: [mea-summer, mea-crema-concept]
+  prompt: mea-crema-study
+  ref: 15_Flow_Plan/daily_2k_2026-12-31/p03_abyme_world2_crema/result.json

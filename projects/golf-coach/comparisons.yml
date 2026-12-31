@@ -10,3 +10,27 @@
     line. All names and values in this demonstration come from synthetic test data.
   approval: needed
   approval_reason: Private app demonstration with synthetic data.
+
+- id: golf-hero-phone
+  title: Can you still see the ball?
+  kind: other
+  before: golf-phone-course
+  after: golf-phone-dawn
+  before_label: Existing illustration
+  after_label: Photo study
+  note: The original flag remains visible on the right. In the proposed picture the ball sits beyond the phone
+    crop. The heading is readable but the image has lost its subject.
+  approval: needed
+  approval_reason: Private app design study. No player data was used.
+
+- id: golf-hero-wide
+  title: Where does the heading land?
+  kind: other
+  before: golf-wide-course
+  after: golf-wide-dawn
+  before_label: Existing illustration
+  after_label: Photo study
+  note: The vector leaves a dark patch for the title. In the photo study the ball and rod sit close to the
+    second line of copy. Check the image with the actual words in place.
+  approval: needed
+  approval_reason: Private app design study. No player data was used.

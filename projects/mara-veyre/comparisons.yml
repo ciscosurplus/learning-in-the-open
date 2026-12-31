@@ -168,3 +168,29 @@
     the two clips from their prompts. The retry explicitly holds brightness and colour constant.
   approval: needed
   approval_reason: Episode 16 production study for private review.
+
+- id: mv-ep18-boat-compare
+  title: How much roof hides a boat?
+  kind: other
+  before: mv-ep18-mast
+  after: mv-ep18-boat
+  before_label: Before the move
+  after_label: Roof 40 cm lower
+  note: Follow the mast down to the roof. In this fictional design, moving the house 1.5 metres downhill
+    lowered its roof by 40 cm. The camera stayed in the same place, so the hull appeared without a
+    change of viewpoint.
+  approval: needed
+  approval_reason: Episode 18 production material for private review.
+
+- id: mv-ep18-aerial-compare
+  title: What fills the gap when the house moves?
+  kind: other
+  before: mv-ep18-aerial
+  after: mv-ep18-slid
+  before_label: Original position
+  after_label: 1.5 m downhill
+  note: Use the rose outline to find the strip exposed by the move. Copying the entire slope put grass on
+    the drive. The editor followed the edge of the tarmac and filled only the ground that the house
+    uncovered.
+  approval: needed
+  approval_reason: Episode 18 production material for private review.

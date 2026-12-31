@@ -1,0 +1,71 @@
+- date: 2026-12-24
+  title: Make the last frame first
+  kind: worked
+  body: A closing title needs blank space. Starting with a finished portrait let the team check the words
+    above the star before spending credits on the moving shot.
+  tools:
+    - google-flow
+    - nano-banana
+  ref: film/flow/prompts.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- date: 2026-12-24
+  title: Check the prop at each cut
+  kind: failed
+  body: The dog carries the envelope on the lane. In the snowflake close-up the mouth is empty. Compare the
+    last frame of one shot and the first of the next before approving either.
+  tools:
+    - google-flow
+    - higgsfield
+    - elevenlabs
+    - ffmpeg
+  ref: film/report.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- date: 2026-12-24
+  title: Check the output colour space before grading again
+  kind: failed
+  body: The cast in the snow came from the export settings. Match the conversion and the tag, then compare the
+    same frame from each file. That fixed the problem without another generation.
+  tools:
+    - ffmpeg
+  ref: film/report.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- date: 2026-12-24
+  title: Budget separately for the two generators
+  kind: cost
+  body: The three woodland attempts alone used 69 Flow credits. The two snowflake takes cost 70 Higgsfield
+    credits. The units belong to different services, so track the balances separately.
+  tools:
+    - google-flow
+    - higgsfield
+  ref: film/flow/credits.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- date: 2026-12-24
+  title: Test the sound failure as an opening action
+  kind: worked
+  body: Block the music request and tap the seal. The tree should still appear. A visitor who cannot hear
+    anything should have the same way to finish the card.
+  tools:
+    - threejs
+    - playwright
+  ref: scripts/check.mjs
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- date: 2026-12-31
+  title: Review a photo layout without sharing the photos
+  kind: worked
+  body: Keep each picture’s dimensions and replace the pixels with a numbered illustration. Reviewers can
+    check crops, order, focus and the route back to the tree using the same layout.
+  tools:
+    - playwright
+  ref: scripts/review.mjs
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.

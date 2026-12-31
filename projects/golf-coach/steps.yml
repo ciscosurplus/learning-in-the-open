@@ -30,3 +30,33 @@
     - golf-drill-2
     - golf-drill-rehearsal
   ref: tests/fixture.js
+
+- date: 2026-12-31
+  title: Made a new first-tee image
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3
+  detail: We asked for a low viewpoint, a brass alignment rod and a distant flag. The image is a proposal for
+    the app, with no marks, people or baked-in text.
+  prompt: golf-first-tee
+  media:
+    - golf-dawn
+  ref: ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31/p06_golf_coach_first_tee/result.json
+  approval: needed
+  approval_reason: Private app design study. No player data was used.
+
+- date: 2026-12-31
+  title: Tried the image behind the existing sign-in copy
+  tools:
+    - playwright
+  detail: We rendered the sign-in heading and its original styles locally at two viewport widths. We swapped
+    only the background asset in the preview. The phone crop takes the golf ball out of view.
+  media:
+    - golf-wide-course
+    - golf-wide-dawn
+    - golf-phone-course
+    - golf-phone-dawn
+  ref: web/style.css
+  approval: needed
+  approval_reason: Private app design study. No player data was used.

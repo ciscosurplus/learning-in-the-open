@@ -6,32 +6,35 @@ import Compare from '../components/Compare.astro';
 import { getSite } from '../lib/content';
 import { topic } from '../lib/home';
 import { fivePath, fiveTest, fiveTitle } from '../lib/five';
-import { films } from '../lib/films';
+import Studies from '../components/Studies.astro';
 import { duration } from '../lib/format';
 
 const site = getSite();
-const feature = site.project('chippy-and-tinker') ?? site.project('maison-du-lac')!;
-const elves = feature.slug === 'chippy-and-tinker';
-const film = films(site)[0];
-const clip = site.media.get(elves ? 'ct-teaser' : 'mdl-film-dusk')!;
-const poster = elves ? site.media.get('ct-goodbye-final')!.file : clip.thumb;
+const feature = site.project('maison-en-abyme')!;
+const clip = site.media.get('mea-journey')!;
 const href = `/projects/${feature.slug}/`;
 const topics = [...new Set(site.projects.map(topic))];
-const order = ['maison-du-lac', 'mara-veyre', 'muse', 'parlour', 'chippy-and-tinker', 'tools-homepage',
-  'golf-coach', 'meraki-espresso', 'film-studio', 'kuca-adria', 'kuca-adria-living-version'];
+const order = ['maison-en-abyme', 'clarke-christmas', 'muse', 'maison-du-lac', 'mara-veyre', 'parlour',
+  'meraki-espresso', 'golf-coach', 'chippy-and-tinker', 'film-studio', 'tools-homepage',
+  'kuca-adria', 'kuca-adria-living-version'];
 const rank = (slug: string) => order.includes(slug) ? order.indexOf(slug) : order.length;
 const projects = [...site.projects].sort((a,b) => rank(a.slug) - rank(b.slug));
 const five = fiveTest(site);
 const recent = [
-  ...(!five ? [['maison-du-lac', 'mdl-flow-kitchen-compare', 'Which way should the kitchen island run?']] : []),
-  ['mara-veyre', 'mv-ep17-corners-compare', 'Can four poles predict a roofline?'],
-  ['muse', 'muse-crowd-scale', 'A festival stage or a beach gathering?'],
-].flatMap(([slug, id, title]) => {
+  ['clarke-christmas', 'cc-wood-compare'],
+  ['mara-veyre', 'mv-ep18-boat-compare'],
+  ['parlour', 'par-cmp-cloche'],
+  ['maison-en-abyme', 'mea-parlour-print'],
+  ['maison-du-lac', 'mdl-flow-kitchen-compare'],
+].flatMap(([slug, id]) => {
   const project = site.project(slug);
   const pair = project?.comparisons.find(c => c.id === id);
   if (!project || !pair) return [];
-  return [{ project, pair, title, before: site.media.get(pair.before)!, after: site.media.get(pair.after)! }];
-});
+  return [{ project, pair, title: pair.title, before: site.media.get(pair.before)!, after: site.media.get(pair.after)! }];
+}).slice(0,3);
+// Prefer a different project per place in the short activity feed.
+const latest = [...new Map(site.steps.slice().reverse().map(step => [step.project, step])).values()]
+  .sort((a,b) => b.date.localeCompare(a.date)).slice(0,5);
 const example = site.comparisons.find(c => c.id === 'mdl-cmp-drone-kling-seedance');
 const drone = site.media.get('mdl-drone-four-way');
 ---
@@ -42,41 +45,32 @@ const drone = site.media.get('mdl-drone-four-way');
     <div class="wrap">
       <div class="feature-copy">
         <p class="kicker"><svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M10 0v20M0 10h20M3 3l14 14M3 17 17 3"/></svg> Featured lesson</p>
-        <h1 id="feature-title">{elves ? <>Keeping AI characters <em>consistent</em></> : <>From clay model to <em>sunlight</em></>}</h1>
-        <p class="intro">{elves ? 'One elf shrank. The other lost her skirt mid-spin. See how a single reference frame fixed the next shot in Chippy and Tinker.' : 'See how we took a house from a plain Blender model to a lakeside interior, and which lines moved along the way.'}</p>
+        <h1 id="feature-title">One house, <em>seven worlds</em></h1>
+        <p class="intro">Fly through a snow globe into Maison du Lac. On the coffee table sits another globe. See how the same house fits into a vineyard, a coffee world and a painting.</p>
         <div class="feature-links">
           <a class="ink-button" href={href+'#practice'}>Start lesson <span aria-hidden="true">→</span></a>
           <a class="plain-link" href={href}>View project <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <a class="screen" href={film?.src ?? clip.file} data-play data-captions={film?.captions} data-enter-media>
-        <img src={poster} alt="" width="1280" height="720" fetchpriority="high"/>
+      <a class="screen" href={clip.file} data-play data-captions={clip.captions} data-enter-media>
+        <img src={clip.thumb} alt="" width="1280" height="720" fetchpriority="high"/>
         <div class="screen-info">
           <span class="play"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.8Q6 3 8 4l13 7q2 1 0 2L8 20q-2 1-2-1z"/></svg></span>
-          <div><strong>{elves ? 'Chippy & Tinker' : 'Maison du Lac'}</strong>
-            <span>{film ? `Watch the ${film.title.toLowerCase()}` : elves ? 'Watch the teaser' : 'Watch the dusk excerpt'}</span></div>
-          <time>{film?.length ?? duration(clip.duration)}</time>
+          <div><strong>{feature.title}</strong>
+            <span>Watch the film</span></div>
+          <time>{duration(clip.duration)}</time>
         </div>
       </a>
     </div>
   </section>
 
-  {(five || recent.length > 1) && <section class="shelf" id="new" aria-labelledby="new-heading">
+  {recent.length > 0 && <section class="shelf" id="new" aria-labelledby="new-heading">
     <div class="wrap">
       <div class="shelf-head">
         <h2 id="new-heading">New comparisons</h2>
         <a class="plain-link" href="/prompts/">Browse all prompts →</a>
       </div>
-      <div class:list={['recent-pairs', { 'one-test': five && !recent.length }]}>
-        {five && (
-          <a href={fivePath}>
-            <div class="pair-preview five-preview">
-              <img src={five.film.thumb} alt="Five views across the same dining room" width={five.film.width} height={five.film.height}/>
-            </div>
-            <p class="kicker">Maison du Lac · Video test</p>
-            <h3>{fiveTitle}</h3>
-          </a>
-        )}
+      <div class="recent-pairs">
         {recent.map(({project, pair, title, before, after}) => (
           <a href={`/compare/#${pair.id}`}>
             <div class="pair-preview">
@@ -90,6 +84,8 @@ const drone = site.media.get('mdl-drone-four-way');
       </div>
     </div>
   </section>}
+  <Studies />
+
   <section id="projects" class="shelf" aria-labelledby="project-heading">
     <div class="wrap">
       <div class="shelf-head">
@@ -114,7 +110,10 @@ const drone = site.media.get('mdl-drone-four-way');
         <h2 id="test-title">Which drone shot would you pay for?</h2>
         <p>We asked four models for the same rising arc. Watch the roofline in the four takes, then compare the two frames here at 6.5 seconds.</p>
         {drone && <a class="ink-button" data-play href={drone.file}>Watch all four takes <span aria-hidden="true">↗</span></a>}
-        <a class="plain-link" href="/compare/">All comparisons →</a>
+        <div class="five-links-home">
+          {five && <a class="plain-link" href={fivePath}>{fiveTitle} →</a>}
+          <a class="plain-link" href="/compare/">All comparisons →</a>
+        </div>
       </div>
       <Compare comparison={example} />
     </div>
@@ -122,7 +121,7 @@ const drone = site.media.get('mdl-drone-four-way');
   <section class="shelf" id="latest" aria-labelledby="latest-h">
     <div class="wrap">
       <div class="shelf-head"><h2 id="latest-h">From the workbench</h2><a class="plain-link" href="/lessons/">Browse {site.lessons.length} lessons →</a></div>
-      <ol class="timeline">{site.steps.slice(0,4).map(step => <StepItem {step} compact level="h3"/>)}</ol>
+      <ol class="timeline">{latest.map(step => <StepItem {step} compact level="h3"/>)}</ol>
     </div>
   </section>
 </Base>

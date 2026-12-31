@@ -14,6 +14,20 @@ type Exercise = {
 };
 
 export const exercises: Record<string, Exercise> = {
+  'maison-en-abyme': {
+    topic: 'Web & apps', title: 'Keep the house in place as the world changes',
+    comparison: 'mea-vines-crema', prompt: 'mea-crema-study', image: 'mea-crema-concept',
+    question: 'Which edges still line up?',
+    answer: 'Watch the solar panels on the roof and the row of lower windows. Both stay recognisable as the vineyard becomes carved walnut. Now look at the near edge of the pool, where espresso spills over the lip.',
+    tryIt: 'Mark three fixed edges on your source picture. Describe the materials you want to change and check each mark against the new image before animating anything.',
+  },
+  'clarke-christmas': {
+    topic: 'Film', title: 'Carry a character through five winter shots',
+    comparison: 'cc-wood-compare', prompt: 'cc-wood-move', image: 'cc-poster',
+    question: 'Can you spot the forest changing?',
+    answer: 'In take two, branches from another forest appear just above the dog. The dissolve starts about five and a half seconds in. Take three keeps the dog on one path.',
+    tryIt: 'Pause two takes just before the cut. Follow one branch, one patch of snow and one edge of the coat. If the view breaks up halfway through a good take, try ending the shot there.',
+  },
   'chippy-and-tinker': {
     topic: 'Film', title: 'Keep characters consistent between shots',
     comparison: 'ct-goodbye-height', prompt: 'ct-s07-goodbye',
@@ -36,11 +50,11 @@ export const exercises: Record<string, Exercise> = {
     tryIt: 'Write a short list of fixed features. Reuse the exact wording in a different scene, then check each feature before you animate the still.',
   },
   'meraki-espresso': {
-    topic: 'Web & apps', title: 'Prototype an espresso dashboard with simulated data',
-    image: 'me-brewing', comparison: 'me-idle-to-brewing',
-    question: 'Can you tell when the shot is running?',
-    answer: 'The cup is the main clue. Look again at the left hopper. Its rim shifts too, because the two images were generated separately. Even a small movement can make a stationary machine look as if it jumps.',
-    tryIt: 'Draw idle, brewing and finished screens for one machine. Keep the controls still. Ask someone to point to the current state without reading a label.',
+    topic: 'Web & apps', title: 'Check a dashboard when the readings stop',
+    image: 'me-brewing', comparison: 'me-unverified-match',
+    question: 'Did the recipe suddenly match?',
+    answer: 'The recipe calls for 36 g and the machine reports 40 g. When that reading disappears the panel says “Machine already matches”. The offline test changed the connection alone. The panel can no longer tell whether the values agree.',
+    tryIt: 'Take a comparison screen and remove one reading. Keep the target in place. Check the action button as well as the values, and give missing data its own state.',
   },
   'tools-homepage': {
     topic: 'Web & apps', title: 'Find creative tools by the job they do',
@@ -85,11 +99,11 @@ export const exercises: Record<string, Exercise> = {
     tryIt: 'List the details your pictures must show. Open every size you publish, down to the smallest, and tick off each detail. Write down anything a small picture cannot hold.',
   },
   muse: {
-    prompt: 'zanzibar-dj-set', image: 'muse-zanzibar-wide',
-    topic: 'Film', title: 'Direct a DJ set with a one-line brief',
-    question: 'How close are the DJs to the crowd?',
-    answer: 'The portrait shot keeps you in the booth. Ibiza puts the DJs on a stage above a sea of hands. In Zanzibar a few guests stand beside the decks. Both beach sets are wide, yet they feel very different.',
-    tryIt: 'Name the venue, time of day, crowd, performers and frame shape in one sentence. Change only the venue for the second take and check the framing.',
+    prompt: 'muse-nye-pickup', image: 'muse-nye-7',
+    topic: 'Film', title: 'Direct four DJ sets in a chat',
+    question: 'When can you check who is at the decks?',
+    answer: 'The New Year’s Eve set opens among the dancers. At seven seconds there is a clear view of both performers. Gray flagged a casting mistake in the first attempt, then supplied a reference for the second take.',
+    tryIt: 'Pause on the first clear close-up. Check it against the intended person before you spend time judging the crowd, music or end titles.',
   },
 };
 

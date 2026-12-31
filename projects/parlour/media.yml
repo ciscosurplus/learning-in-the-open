@@ -488,3 +488,18 @@
   caption: The framing the game uses now, cut again from the full painting. The clue is back in the picture.
   width: 928
   height: 928
+
+- id: par-cloche-study
+  title: The missing pudding, a separate cover study
+  kind: image
+  file: media/parlour/par-cloche-study.jpg
+  thumb: media/parlour/par-cloche-study-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31/finals/P05_Parlour_PuddingHeist_Gouache_KeyArt_2K.jpg
+  date: 2026-12-31
+  tools: [google-flow, nano-banana]
+  model: Nano Banana 3 via Google Flow
+  caption: >-
+    The silver lid is askew, the platter is empty and someone has left a magnifying glass. This standalone
+    illustration came after the game shipped. The opening film still uses the original table.
+  width: 1600
+  height: 900

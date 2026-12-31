@@ -5,13 +5,15 @@ summary: A two-player practice app with a local rehearsal mode. Switch between t
 kind: website
 status: in-progress
 started: 2026-12-19
-updated: 2026-12-23
+updated: 2026-12-31
 order: 10
 source:
   - ~/Downloads/golf-coach
 repo: ciscosurplus/golf-coach
 tools:
   - playwright
+  - google-flow
+  - nano-banana
 cover: golf-drill-1
 approval: needed
 approval_reason: Private app. These examples use synthetic profiles and contain no personal coaching records.

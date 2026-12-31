@@ -214,3 +214,15 @@
     developed and published the same day.
   tools: [blender]
   ref: 11_Research/KA_RES_studio_log_v01.md
+
+- date: 2026-12-31
+  title: Specify the one control a visitor should see
+  kind: worked
+  body: The prompt ruled out displays, wiring and illuminated controls, then asked for a single brushed-steel
+    keypad by the door. Naming that exception gives the reviewer something precise to check.
+  tools:
+    - google-flow
+    - nano-banana
+  ref: ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31/p04_kuca_adria_konoba/result.json
+  approval: needed
+  approval_reason: New concept study for client work. This image and pairing have no public clearance.

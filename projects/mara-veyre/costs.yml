@@ -401,3 +401,34 @@
   ref: 10_Creator/episodes/ep17/build/usage17.json
   approval: needed
   approval_reason: Series production material. Instagram scheduling does not grant permission to publish here.
+
+- date: 2026-12-27
+  tools:
+    - elevenlabs
+  amount: 231
+  unit: credits
+  what: Episode 18, one 92-word voice take.
+  ref: 10_Creator/episodes/ep18/build/usage18.json
+  approval: needed
+  approval_reason: Episode 18 production material for private review.
+
+- date: 2026-12-27
+  tools:
+    - heygen
+  amount: 1
+  unit: credits
+  what: Episode 18, one Avatar 6 Turbo take, inferred from the balance change.
+  ref: 10_Creator/episodes/ep18/build/usage18.json
+  approval: needed
+  approval_reason: Episode 18 production material for private review.
+
+- date: 2026-12-27
+  tools:
+    - higgsfield
+  amount: 0
+  unit: credits
+  what: Episode 18, two 480p Seedance 2.5 drafts on the unlimited allowance. Both were left out of the
+    final edit.
+  ref: 10_Creator/episodes/ep18/build/usage18.json
+  approval: needed
+  approval_reason: Episode 18 production material for private review.

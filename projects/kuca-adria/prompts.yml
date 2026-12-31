@@ -123,3 +123,34 @@
     of the move as the last. The first draft passed and was clearly better than the stage A clip, whose
     patch of sun arrived half-way through. Draft $0.82, finish $4.56 at the published rates.
   media: [ka-film-living-clip]
+
+- id: ka-konoba-keypad
+  title: Put the technology in the room without showing a screen
+  date: 2026-12-31
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3
+  prompt: >
+    Quiet contemporary architectural interior photograph of a calm, cool lower-plinth Croatian konoba wine
+    and olive-oil store inside a minimalist Adriatic villa. Floor paved in large honed pale warm-beige
+    Croatian limestone slabs (900 x 600 mm) with tight hairline joints; smooth matte warm-white mineral
+    render walls (RAL 9010) and bare flat matte white plaster ceiling with concealed recessed architectural
+    warm grazing light slots along the perimeter. Along the left and rear walls, crisp floor-to-ceiling
+    natural oiled European oak timber joinery holds neat horizontal rows of unlabelled dark-green and amber
+    glass wine bottles alongside handmade pale stoneware olive-oil amphorae and a few woven linen-wrapped
+    glass carafes. In the centre stands a single low monolithic tasting plinth carved from matching honed
+    pale warm-beige Croatian limestone, topped only with two simple hand-blown clear crystal tasting glasses
+    and a small matte stone bowl of green olives. Mounted flush on the warm-white plaster return wall by the
+    oak doorway is a single tiny brushed-stainless steel square four-button architectural keypad with no
+    glowing lights. Calm museum-like natural stillness, ultra-clean minimalism, realistic architectural
+    photography shot on a 28mm tilt-shift lens with straight verticals. Strictly zero visible cables, cords,
+    flexes, plugs, sockets, wall tablets, screens, routers, sensors, indicator lights, text, bottle labels,
+    wine logos, rustic barrels, stone arches, terracotta, or people.
+  notes: The brief names the one control that can stay visible, its material and its position. The result is a
+    fresh interpretation of the room rather than a revision to the measured model.
+  media:
+    - ka-konoba-study
+  ref: ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31/p04_kuca_adria_konoba/result.json
+  approval: needed
+  approval_reason: New concept study for client work. This image and pairing have no public clearance.

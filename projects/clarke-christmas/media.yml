@@ -1,0 +1,335 @@
+- id: cc-delivery
+  title: Special Delivery, the finished film
+  kind: video
+  file: media/clarke-christmas/cc-delivery.mp4
+  thumb: media/clarke-christmas/cc-delivery-poster.jpg
+  original: ~/Downloads/clarke-christmas/film/final/film.mp4
+  width: 720
+  height: 1280
+  duration: 28.6
+  date: 2026-12-24
+  tools:
+    - google-flow
+    - higgsfield
+    - elevenlabs
+    - ffmpeg
+  model: Omni 1.2 Flash and Seedance 2.6
+  caption: The full second cut, with seven English captions. Watch the envelope pass from the village lane to
+    the foot of the tree.
+  captions: media/clarke-christmas/cc-delivery.vtt
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-poster
+  title: The dog beneath the tree
+  kind: image
+  file: media/clarke-christmas/cc-poster.jpg
+  thumb: media/clarke-christmas/cc-poster-thumb.jpg
+  original: ~/Downloads/clarke-christmas/film/final/film-poster.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-24
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  caption: Leaving space above the red hat made room for the closing title.
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-wide-start
+  title: The sealed envelope
+  kind: image
+  file: media/clarke-christmas/cc-wide-start.jpg
+  thumb: media/clarke-christmas/cc-wide-start-thumb.jpg
+  original: Local review build from ~/Downloads/clarke-christmas/scripts/review.mjs with painted stand-ins,
+    wide start
+  width: 1280
+  height: 800
+  date: 2026-12-31
+  tools:
+    - threejs
+    - playwright
+  caption: The wax seal is the first control. A visitor can open the card before the tree finishes loading.
+  featured: true
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-wide-tree
+  title: The interactive tree
+  kind: image
+  file: media/clarke-christmas/cc-wide-tree.jpg
+  thumb: media/clarke-christmas/cc-wide-tree-thumb.jpg
+  original: Local review build from ~/Downloads/clarke-christmas/scripts/review.mjs with painted stand-ins, wide tree
+  width: 1280
+  height: 800
+  date: 2026-12-31
+  tools:
+    - threejs
+    - playwright
+  caption: The numbered baubles in this review copy hold painted substitutes. The star, gifts and snow come
+    from the 3D scene.
+  featured: false
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-phone-start
+  title: The envelope on a phone
+  kind: image
+  file: media/clarke-christmas/cc-phone-start.jpg
+  thumb: media/clarke-christmas/cc-phone-start-thumb.jpg
+  original: Local review build from ~/Downloads/clarke-christmas/scripts/review.mjs with painted stand-ins,
+    phone start
+  width: 740
+  height: 1600
+  date: 2026-12-31
+  tools:
+    - threejs
+    - playwright
+  caption: The tip beneath the seal stays clear of the paper.
+  featured: false
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-phone-tree
+  title: The 3D tree on a phone
+  kind: image
+  file: media/clarke-christmas/cc-phone-tree.jpg
+  thumb: media/clarke-christmas/cc-phone-tree-thumb.jpg
+  original: Local review build from ~/Downloads/clarke-christmas/scripts/review.mjs with painted stand-ins,
+    phone tree
+  width: 740
+  height: 1600
+  date: 2026-12-31
+  tools:
+    - threejs
+    - playwright
+  caption: Look for the numbered decorations and the two routes at the bottom, into the viewer or straight to
+    the message.
+  featured: true
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-phone-viewer
+  title: The review viewer
+  kind: image
+  file: media/clarke-christmas/cc-phone-viewer.jpg
+  thumb: media/clarke-christmas/cc-phone-viewer-thumb.jpg
+  original: Local review build from ~/Downloads/clarke-christmas/scripts/review.mjs with painted stand-ins,
+    phone viewer
+  width: 740
+  height: 1600
+  date: 2026-12-31
+  tools:
+    - threejs
+    - playwright
+  caption: The first of twelve numbered substitutes. They keep the shape of each photograph so the viewer can
+    be tested privately.
+  featured: true
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-still-tree
+  title: The still tree on a phone
+  kind: image
+  file: media/clarke-christmas/cc-still-tree.jpg
+  thumb: media/clarke-christmas/cc-still-tree-thumb.jpg
+  original: Local review build from ~/Downloads/clarke-christmas/scripts/review.mjs with painted stand-ins,
+    still tree
+  width: 740
+  height: 1600
+  date: 2026-12-31
+  tools:
+    - threejs
+    - playwright
+  caption: The fallback keeps the viewer and message controls available without the moving 3D scene.
+  featured: false
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-look-1
+  title: First study for the dog and tree
+  kind: image
+  file: media/clarke-christmas/cc-look-1.jpg
+  thumb: media/clarke-christmas/cc-look-1-thumb.jpg
+  original: ~/Downloads/clarke-christmas/film/flow/look-take1.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-24
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3
+  caption: The star sits near the top of the portrait. Check how much blank space remains for the greeting.
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-look-2
+  title: Second study for the dog and tree
+  kind: image
+  file: media/clarke-christmas/cc-look-2.jpg
+  thumb: media/clarke-christmas/cc-look-2-thumb.jpg
+  original: ~/Downloads/clarke-christmas/film/flow/look-take2.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-24
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3
+  caption: A lower star leaves more sky for the title while the red hat and blue coat stay easy to recognise.
+  featured: true
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-lane
+  title: First frame on the village lane
+  kind: image
+  file: media/clarke-christmas/cc-lane.jpg
+  thumb: media/clarke-christmas/cc-lane-thumb.jpg
+  original: ~/Downloads/clarke-christmas/film/flow/start-1.png
+  width: 900
+  height: 1600
+  date: 2026-12-24
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3
+  caption: The red seal and coat toggles need to survive a moving shot. Check both against this opening still.
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-path
+  title: First frame in the woods
+  kind: image
+  file: media/clarke-christmas/cc-path.jpg
+  thumb: media/clarke-christmas/cc-path-thumb.jpg
+  original: ~/Downloads/clarke-christmas/film/flow/start-3.png
+  width: 900
+  height: 1600
+  date: 2026-12-24
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3
+  caption: The dog walks away from us. The camera angle hides the mouth and puts the distant light ahead of the dog.
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-wood-1
+  title: Woodland path, take one at 6 seconds
+  kind: image
+  file: media/clarke-christmas/cc-wood-1.jpg
+  thumb: media/clarke-christmas/cc-wood-1-thumb.jpg
+  original: ~/Downloads/clarke-christmas/film/flow/shot-3-take1.mp4, frame at 6 seconds
+  width: 720
+  height: 1280
+  date: 2026-12-24
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  caption: The warm glow turns into a lamp. Watch for an object where there should only be light.
+  featured: false
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-wood-2
+  title: Woodland path, take two at 6 seconds
+  kind: image
+  file: media/clarke-christmas/cc-wood-2.jpg
+  thumb: media/clarke-christmas/cc-wood-2-thumb.jpg
+  original: ~/Downloads/clarke-christmas/film/flow/shot-3-take2.mp4, frame at 6 seconds
+  width: 720
+  height: 1280
+  date: 2026-12-24
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  caption: The shot starts to dissolve into a different forest at about 5.5 seconds. Look for a second set of
+    tree trunks.
+  featured: false
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-wood-3
+  title: Woodland path, take three at 6 seconds
+  kind: image
+  file: media/clarke-christmas/cc-wood-3.jpg
+  thumb: media/clarke-christmas/cc-wood-3-thumb.jpg
+  original: ~/Downloads/clarke-christmas/film/flow/shot-3-take3.mp4, frame at 6 seconds
+  width: 720
+  height: 1280
+  date: 2026-12-24
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  caption: The fir trunks and snowy path remain in one location. This was the take selected for the film.
+  featured: true
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-flake-1
+  title: The snowflake, first take at 2 seconds
+  kind: image
+  file: media/clarke-christmas/cc-flake-1.jpg
+  thumb: media/clarke-christmas/cc-flake-1-thumb.jpg
+  original: ~/Downloads/clarke-christmas/film/higgsfield/shot-2-take1.mp4, frame at 2 seconds
+  width: 720
+  height: 1280
+  date: 2026-12-24
+  tools:
+    - higgsfield
+  model: Seedance 2.6
+  caption: Look at the scale of the white flake against the nose and the line of the hat.
+  featured: false
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-flake-2
+  title: The snowflake, second take at 2 seconds
+  kind: image
+  file: media/clarke-christmas/cc-flake-2.jpg
+  thumb: media/clarke-christmas/cc-flake-2-thumb.jpg
+  original: ~/Downloads/clarke-christmas/film/higgsfield/shot-2-take2.mp4, frame at 2 seconds
+  width: 720
+  height: 1280
+  date: 2026-12-24
+  tools:
+    - higgsfield
+  model: Seedance 2.6
+  caption: The smaller flake still has a regular star shape. Compare it with the curl of fur beside it.
+  featured: true
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-grade-1
+  title: The village lane in the first edit at 3 seconds
+  kind: image
+  file: media/clarke-christmas/cc-grade-1.jpg
+  thumb: media/clarke-christmas/cc-grade-1-thumb.jpg
+  original: ~/Downloads/clarke-christmas/film/edit/v1/film.mp4, frame at 3 seconds
+  width: 900
+  height: 1600
+  date: 2026-12-24
+  tools:
+    - ffmpeg
+  caption: Use the snow next to the paws as a colour reference. The first export had an olive cast.
+  featured: false
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-grade-2
+  title: The village lane in the final edit at 3 seconds
+  kind: image
+  file: media/clarke-christmas/cc-grade-2.jpg
+  thumb: media/clarke-christmas/cc-grade-2-thumb.jpg
+  original: ~/Downloads/clarke-christmas/film/final/film.mp4, frame at 3 seconds
+  width: 900
+  height: 1600
+  date: 2026-12-24
+  tools:
+    - ffmpeg
+  caption: The second export converted and labelled the picture in BT.709. Check the neutral snow and the
+    colour of the coat.
+  featured: false
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.

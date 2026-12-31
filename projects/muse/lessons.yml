@@ -33,3 +33,25 @@
   tools:
     - muse
   ref: Muse chat, 22 December 2026, 20:28 to 20:33 UK
+
+- date: 2026-12-30
+  title: Check the face before judging the finale
+  kind: failed
+  body: A good fireworks ending can distract from the casting. Pause on the closest view of the two performers
+    and check the person first. If the source photo contains several people, identify the one to use.
+  tools:
+    - muse
+  ref: Muse chat, 30 December 2026, 21:45 to 21:49 UK
+  approval: needed
+  approval_reason: The set shows a real person at the decks.
+
+- date: 2026-12-30
+  title: Give the final number its own shot
+  kind: worked
+  body: The new set is five seconds shorter than the others. At thirteen seconds the camera has left the decks
+    and the year is legible against the sky. Check all four digits while the clip is moving.
+  tools:
+    - muse
+  ref: Photos library asset 1EFAC080-994C-4AE0-94FA-E68B6BB07ABF (final-nye-beach-dj-duo-2027-graham.mp4)
+  approval: needed
+  approval_reason: The set shows a real person at the decks.

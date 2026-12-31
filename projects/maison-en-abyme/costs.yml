@@ -1,0 +1,9 @@
+- date: 2026-12-31
+  tools: [google-flow]
+  amount: 0
+  unit: credits
+  what: >-
+    Video credits used by the two stills from the six-image daily 2K batch. The original game and
+    its monitor video are outside this figure.
+  media: [mea-tonight-concept, mea-crema-concept]
+  ref: 15_Flow_Plan/daily_2k_2026-12-31/build_gallery_v01.py

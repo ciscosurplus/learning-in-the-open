@@ -7,7 +7,7 @@
 # Use --keep-frames for short web-ready H.264 tests. Keeps the encoded picture, drops audio.
 # Images: JPEG, at most 1600 px on the long edge, plus a 640 px thumb.
 # Videos: H.264 + AAC, at most 1280 px on the long edge, faststart, plus a poster JPEG.
-#         Optional start and duration trim the clip (default: whole clip, capped at 30 s).
+#         Optional start and duration trim the clip (default: whole clip, capped at 30 s). LITO_CRF defaults to 28.
 # Metadata, including GPS, is stripped. The original is never modified or copied.
 set -eu
 
@@ -38,7 +38,7 @@ fi
 ext=$(printf '%s' "${src##*.}" | tr '[:upper:]' '[:lower:]')
 fit() { echo "scale='if(gt(iw,ih),min($1,iw),-2)':'if(gt(iw,ih),-2,min($1,ih))'"; }
 probe() { ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=s=x:p=0 "$1"; }
-size_kb() { du -k "$1" | cut -f1; }
+size_kb() { wc -c < "$1" | awk '{ print int(($1+1023)/1024) }'; }
 
 case $ext in
   mp4|mov|m4v|webm|mkv)
@@ -61,10 +61,15 @@ case $ext in
       ffmpeg -nostdin -loglevel error -y -i "$src" -map 0:v:0 -c:v copy -an \
         -map_metadata -1 -map_chapters -1 -movflags +faststart "$file"
     else
+      crf=${LITO_CRF:-28}
+      case "$crf" in
+        [0-9]|[1-4][0-9]|5[01]) ;;
+        *) echo "LITO_CRF must be an integer between 0 and 51." >&2; exit 64 ;;
+      esac
       # shellcheck disable=SC2086
       ffmpeg -nostdin -loglevel error -y -ss "$start" -t "$dur" -i "$src" \
         -vf "scale=w=1280:h=1280:force_original_aspect_ratio=decrease:force_divisible_by=2" \
-        -c:v libx264 -preset slow -crf 28 -pix_fmt yuv420p $audio \
+        -c:v libx264 -preset slow -crf "$crf" -pix_fmt yuv420p $audio \
         -map_metadata -1 -movflags +faststart "$file"
     fi
     length=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$file")

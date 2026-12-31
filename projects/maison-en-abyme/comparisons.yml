@@ -1,0 +1,90 @@
+- id: mea-vines-crema
+  title: Can a house survive a change from vines to coffee?
+  kind: other
+  before: mea-summer
+  after: mea-crema-concept
+  before_label: Summer aerial
+  after_label: Crema study
+  note: >-
+    Trace the dark solar array and the lower windows. Now follow the carved walnut around the pool.
+    The spill over the edge and the missing tree line are easier to notice when the pictures share
+    a viewpoint. The 31 December image is a concept study made after launch.
+
+- id: mea-night-coffee
+  title: The same facade in two worlds
+  kind: other
+  before: mea-night
+  after: mea-coffee
+  before_label: Tonight
+  after_label: Crema
+  note: >-
+    Both exterior studies use the roof and lower openings as landmarks. The vineyard gives way to
+    walnut contours and an espresso machine rises above the roof.
+
+- id: mea-room-light
+  title: Which surfaces give away the change of light?
+  kind: other
+  before: mea-room-night
+  after: mea-room-coffee
+  before_label: Snow outside
+  after_label: Copper sky
+  note: >-
+    Follow the edge of the coffee table and the inside of the window recess. Warm light on those
+    surfaces carries the new landscape into the room.
+
+- id: mea-parlour-print
+  title: How much colour does the distant room need?
+  kind: other
+  before: mea-parlour
+  after: mea-linocut
+  before_label: Gouache
+  after_label: Linocut
+  note: >-
+    The first picture separates the room from the landscape with warm light. In the second, a narrow
+    strip of red does the job against the black ink. Check that the upper floor is still easy to find.
+
+- id: mea-paper
+  title: A blue drawing turns into a pencil study
+  kind: other
+  before: mea-blue
+  after: mea-pencil
+  before_label: Cyanotype
+  after_label: Pencil
+  note: >-
+    The line changes from pale to dark. Compare the outline of the pavilion with the vineyard rows,
+    then see how the wash of gold makes the windows easier to read.
+
+- id: mea-print-room-test
+  title: Does the globe still stand out on a phone?
+  kind: other
+  before: mea-parlour-room
+  after: mea-print-room
+  before_label: Painted room
+  after_label: Printed room
+  note: >-
+    Check the small globe against the fire and the picture on the wall. In these browser captures the
+    same room has two editions. The doorway and table give your eye a fixed reference.
+
+- id: mea-crossing
+  title: Can you find the instant the camera changes worlds?
+  kind: other
+  before: mea-glass-before
+  after: mea-glass-after
+  before_label: Outside
+  after_label: Inside
+  note: >-
+    These are deliberately near-identical. The test sampled a ten-millionth of a depth unit on each
+    side of the first crossing. If the distant roof jumped as the glass disappeared, the two camera
+    positions would need checking.
+
+- id: mea-globe-study
+  title: How much of the house fits inside the globe?
+  kind: other
+  before: mea-opening
+  after: mea-tonight-concept
+  before_label: Browser scene
+  after_label: Later still
+  note: >-
+    The browser starts at table height, with the house lit beyond the snow. The later study looks down
+    into the glass. You can now see the roof and terraces, but the camera has further to travel to reach
+    the door. These are two approaches to the opening, not successive releases.

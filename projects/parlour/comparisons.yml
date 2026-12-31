@@ -30,3 +30,15 @@
   note: >-
     Neon painted the house for the title. Codex took that painting as its reference, moved the time to midday and
     shut the gates. The gables, chimneys and windows carry across.
+
+- id: par-cmp-cloche
+  title: Could you spot the theft without seeing the pudding first?
+  kind: other
+  before: par-film-empty
+  after: par-cloche-study
+  before_label: Game opening
+  after_label: Cover study
+  note: >-
+    In the game you see the same table twice, so the empty dish is enough. The later painting has to tell the
+    story in one frame. Look for the displaced lid, magnifying glass and crimson wax seal. The new painting is
+    a study, separate from the live game.

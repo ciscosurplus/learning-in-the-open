@@ -33,3 +33,33 @@
     - muse-ibiza-sunset-wide
     - muse-zanzibar-wide
   ref: Muse chat, 22 December 2026, 20:28 to 20:33 UK
+
+- date: 2026-12-30
+  title: Replaced the first New Year’s Eve take
+  tools:
+    - muse
+  detail: The first clip came back with the wrong person behind the decks. Gray supplied a photo with a short
+    correction. Muse used the person on the right as its reference and returned the replacement just over
+    two minutes later.
+  prompt: muse-nye-pickup
+  media:
+    - muse-nye
+    - muse-nye-7
+  ref: Muse chat, 30 December 2026, 21:45 to 21:49 UK
+  approval: needed
+  approval_reason: The set shows a real person at the decks.
+
+- date: 2026-12-30
+  title: Checked where the fifteen seconds went
+  tools:
+    - muse
+  detail: At one second the crowd fills the frame. At seven the two performers are clear. By thirteen the
+    fireworks spell out 2027. Matching the middle shot to Zanzibar makes it easier to judge framing
+    separately from the celebration.
+  media:
+    - muse-nye-1
+    - muse-nye-7
+    - muse-nye-13
+  ref: Photos library, New Year’s Eve beach set, second take, 30 December 2026
+  approval: needed
+  approval_reason: The set shows a real person at the decks.

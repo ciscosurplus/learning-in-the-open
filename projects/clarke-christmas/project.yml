@@ -1,0 +1,26 @@
+slug: clarke-christmas
+title: Special Delivery
+summary: Break the wax seal to reveal a snowy tree. Tap a glass bauble to open a photograph, then follow the family dog
+  on a Christmas delivery. This review uses painted placeholders for all the family photos. The short film
+  is the finished cut.
+kind: website
+status: done
+started: 2026-12-24
+updated: 2026-12-31
+order: 13
+source:
+  - ~/Downloads/clarke-christmas
+repo: ciscosurplus/clarke-christmas
+tools:
+  - codex
+  - claude
+  - threejs
+  - playwright
+  - google-flow
+  - nano-banana
+  - higgsfield
+  - elevenlabs
+  - ffmpeg
+cover: cc-wide-tree
+approval: needed
+approval_reason: Private card production. The review screens use painted stand-ins.

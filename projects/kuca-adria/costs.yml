@@ -72,3 +72,13 @@
   unit: credits
   what: The narration of The Journey Home, as reported by the ElevenLabs connector.
   ref: 06_Film/KA_Cinema_v01/README.md
+
+- date: 2026-12-31
+  tools:
+    - google-flow
+  amount: 0
+  unit: credits
+  what: The konoba study used the daily 2K image allowance. No video credits were deducted.
+  ref: ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31/MDL_CrossProject_2K_Gallery_v01.html
+  approval: needed
+  approval_reason: New concept study for client work. This image and pairing have no public clearance.

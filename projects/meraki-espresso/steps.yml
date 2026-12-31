@@ -44,3 +44,33 @@
     The second stayed online for at least 56 minutes. A fixed countdown from switch-on would mislead the
     person watching the dashboard.
   ref: docs/protocol.md
+
+- date: 2026-12-25
+  title: Separated the sample journal from the read-only feed
+  tools: [claude-code]
+  model: Claude Opus 5.6
+  detail: >-
+    The new mode hides sample coffees and shots while keeping them in storage. It can show differences between
+    the recipe and the machine, but cannot send changes. The project records tests with a simulated display.
+    The first live check on the physical machine remains open.
+  ref: docs/plan.md, phase D
+
+- date: 2026-12-25
+  title: Replayed a complete pour, an interruption and a rinse
+  tools: [claude-code]
+  model: Claude Opus 5.6
+  detail: >-
+    Replaying the recorded pour through a simulated display gave the same 18.2 g dose and 37 g yield as
+    importing the recording. Separate tests checked that a mid-pour disconnection left no half-shot in the
+    journal and a rinse left no entry at all.
+  ref: relay/tests/test_display.py
+
+- date: 2026-12-31
+  title: Checked what the iPad would show between readings
+  tools: [playwright]
+  detail: >-
+    We ran the current interface in a browser with synthetic data. We supplied readings, interrupted them
+    while keeping the power signal on, then switched that signal off. The headline distinguished all three
+    states. The recipe panel still claimed a match while the readings were missing.
+  media: [me-read-only, me-connecting, me-powered-off, me-connecting-recipe]
+  ref: www/app/app.js and www/app/machine.js

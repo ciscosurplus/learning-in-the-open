@@ -1263,3 +1263,269 @@
     - higgsfield
   caption: The chairs moved about 56% of the frame width to the left. The column moved about 40% to the left.
   model: Happy Wan
+
+- id: mdl-flow-poles-dusk
+  title: Profile poles at blue hour
+  kind: image
+  file: media/maison-du-lac/mdl-flow-poles-dusk.jpg
+  thumb: media/maison-du-lac/mdl-flow-poles-dusk-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A2-08_Ep17_Poles_blue_hour.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-19
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: Pick a joint in the pale farm track. It should stay in place as the house appears.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-house-dusk
+  title: The finished pavilion at blue hour
+  kind: image
+  file: media/maison-du-lac/mdl-flow-house-dusk.jpg
+  thumb: media/maison-du-lac/mdl-flow-house-dusk-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A2-08_Ep17_GhostHouse_villa_blue_hour_locked.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-24
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: Trace the roof against the far shore, then check whether the foreground vines have shifted.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-ghost-film
+  title: From four poles to a lit pavilion
+  kind: video
+  file: media/maison-du-lac/mdl-flow-ghost-film.mp4
+  thumb: media/maison-du-lac/mdl-flow-ghost-film-poster.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V2-03_Ep17_GhostHouse_Poles_to_Villa_10s_4K.mp4
+  width: 720
+  height: 1280
+  duration: 10
+  date: 2026-12-24
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  caption: Watch the profile poles disappear as the walls rise. This is a Flow study made separately from
+    the Episode 17 edit. Silent study.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-pool-crooked
+  title: The first pool test
+  kind: image
+  file: media/maison-du-lac/mdl-flow-pool-crooked.jpg
+  thumb: media/maison-du-lac/mdl-flow-pool-crooked-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A3-08_Ep25_crooked_pool_test.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: Read the pale band along the edge. Water is meant to spill only on the right.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-pool-level
+  title: An aligned overflow edge
+  kind: image
+  file: media/maison-du-lac/mdl-flow-pool-level.jpg
+  thumb: media/maison-du-lac/mdl-flow-pool-level-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/work_inputs/A3-09_aligned_composite.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-25
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: The final composite lines up the stone with the first picture so the change in water level is
+    easier to follow.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-pool-film
+  title: The pool begins to overflow
+  kind: video
+  file: media/maison-du-lac/mdl-flow-pool-film.mp4
+  thumb: media/maison-du-lac/mdl-flow-pool-film-poster.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V2-08_Ep25_Crooked_to_Level_Pool_4K.mp4
+  width: 720
+  height: 1280
+  duration: 8
+  date: 2026-12-25
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  caption: Watch the water between four and six seconds. The edge spills across the full width while the
+    stone stays still. Silent study.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-summer-shade
+  title: The living room in summer shade
+  kind: image
+  file: media/maison-du-lac/mdl-flow-summer-shade.jpg
+  thumb: media/maison-du-lac/mdl-flow-summer-shade-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A1-05_S06_summer_noon_shade_locked.jpg
+  width: 1600
+  height: 900
+  date: 2026-12-25
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: The direct light retreats to the terrace. Check the glazing and the table against the original
+    picture.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-shade-film
+  title: Ten seconds from winter light to summer shade
+  kind: video
+  file: media/maison-du-lac/mdl-flow-shade-film.mp4
+  thumb: media/maison-du-lac/mdl-flow-shade-film-poster.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V2-02a_S06_Winter_to_Summer_16x9_10s_4K.mp4
+  width: 1280
+  height: 720
+  duration: 10
+  date: 2026-12-25
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  caption: The wide frame shows the full length of the shadows in the room. This illustrates a lighting
+    brief rather than measuring the sun. Silent study.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-shade-portrait
+  title: The same light change on a phone
+  kind: video
+  file: media/maison-du-lac/mdl-flow-shade-portrait.mp4
+  thumb: media/maison-du-lac/mdl-flow-shade-portrait-poster.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V2-02b_S06_Winter_to_Summer_9x16_10s_4K.mp4
+  width: 720
+  height: 1280
+  duration: 10
+  date: 2026-12-25
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  caption: Watch the shadows pass the bottom of the glass. The vertical crop gives less space to the
+    dining area. Silent study.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-frost-film
+  title: From autumn vines to winter frost
+  kind: video
+  file: media/maison-du-lac/mdl-flow-frost-film.mp4
+  thumb: media/maison-du-lac/mdl-flow-frost-film-poster.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V5-06c_S03_Autumn_to_Winter_8s_4K.mp4
+  width: 1280
+  height: 720
+  duration: 8
+  date: 2026-12-25
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  caption: Use the roof as a fixed point while the vine rows lose their colour. This eight-second clip is
+    the third of four seasonal transitions. Silent study.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-twilight-film
+  title: A slow approach to the lake at dusk
+  kind: video
+  file: media/maison-du-lac/mdl-flow-twilight-film.mp4
+  thumb: media/maison-du-lac/mdl-flow-twilight-film-poster.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V5-06e_S01_Pavilion_Twilight_Dusk_15s_4K.mp4
+  width: 1280
+  height: 720
+  duration: 15
+  date: 2026-12-25
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  caption: Follow the column and window edges for the full 15 seconds to check the camera move. Silent study.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-section-film
+  title: The cutaway at dusk
+  kind: video
+  file: media/maison-du-lac/mdl-flow-section-film.mp4
+  thumb: media/maison-du-lac/mdl-flow-section-film-poster.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/V5-06f_S13_Section_Cutaway_Dusk_Sweep_15s_4K.mp4
+  width: 1280
+  height: 720
+  duration: 15
+  date: 2026-12-25
+  tools:
+    - google-flow
+  model: Omni 1.2 Flash
+  caption: Watch the two storeys light up. The cut face of the hill should stay still for the whole 15
+    seconds. Silent study.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-cloth-open
+  title: The room with the glazing uncovered
+  kind: image
+  file: media/maison-du-lac/mdl-flow-cloth-open.jpg
+  thumb: media/maison-du-lac/mdl-flow-cloth-open-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A2-04_Ep30_Open_bare_glass_dusk.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-20
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: This is the starting image for the replacement charcoal curtain. Follow the right-hand column
+    and the bowl on the table.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-cloth-first
+  title: Option C in pale voile
+  kind: image
+  file: media/maison-du-lac/mdl-flow-cloth-first.jpg
+  thumb: media/maison-du-lac/mdl-flow-cloth-first-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/completed/A2-06_Ep30_DrawnC_dusk.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-19
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: An earlier version of the brief called for pale voile. It no longer matched the lined charcoal
+    wool offered in Episode 13.
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- id: mdl-flow-cloth-charcoal
+  title: Option C in charcoal wool
+  kind: image
+  file: media/maison-du-lac/mdl-flow-cloth-charcoal.jpg
+  thumb: media/maison-du-lac/mdl-flow-cloth-charcoal-thumb.jpg
+  original: ~/Downloads/maison-du-lac/15_Flow_Plan/daily_2k_2026-12-31/finals/P01_MDL_Ep30_OutcomeC_Charcoal_Wool_2K.jpg
+  width: 900
+  height: 1600
+  date: 2026-12-31
+  tools:
+    - google-flow
+    - nano-banana
+  model: Nano Banana 3 via Google Flow
+  caption: The heavier fabric blocks the view through the folds. A narrow gap still shows the lake. This
+    is an alternative for Episode 30, not a vote result.
+  approval: needed
+  approval_reason: Flow production study for private review.

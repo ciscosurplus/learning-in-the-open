@@ -1,0 +1,32 @@
+- date: 2026-12-24
+  tools:
+    - google-flow
+  amount: 117
+  unit: credits
+  what: Five Flow video takes at the recorded rates. Four stills, their revisions and three 1080p enlargements
+    added no video credits.
+  ref: film/flow/credits.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- date: 2026-12-24
+  tools:
+    - higgsfield
+  amount: 126
+  unit: credits
+  what: Two five-second close-ups at 35 credits each and an eight-second delivery shot at 56, confirmed by the
+    balance change.
+  ref: film/report.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- date: 2026-12-24
+  tools:
+    - elevenlabs
+  amount: 2020
+  unit: credits
+  what: Approximate production estimate for three voice takes, two sound effects and a music take. Two failed
+    music requests had no confirmed charge and are excluded.
+  ref: film/report.md
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.

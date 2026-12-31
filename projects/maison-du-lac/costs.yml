@@ -129,3 +129,76 @@
   media:
     - mdl-five-wan
   ref: 16_Video_Comparison/public/index.html
+
+- date: 2026-12-23
+  tools:
+    - google-flow
+  amount: 424
+  unit: credits
+  what: Flow batch 17. Includes the entrance retry, rooflight and landscape tests plus two Lucie takes.
+  ref: 15_Flow_Plan/build_plan_v20.py
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- date: 2026-12-24
+  tools:
+    - google-flow
+  amount: 178
+  unit: credits
+  what: Flow batch 18, reconciled in version 22. Includes a 720p Marc take and a rebate on an Elise
+    enlargement.
+  ref: 15_Flow_Plan/build_plan_v22.py
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- date: 2026-12-24
+  tools:
+    - google-flow
+  amount: 266
+  unit: credits
+  what: Flow batch 19. Includes the remaining cast work, the breakfast shot and the ghost house transition.
+  ref: 15_Flow_Plan/build_plan_v22.py
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- date: 2026-12-25
+  tools:
+    - google-flow
+  amount: 386
+  unit: credits
+  what: Flow batch 20. Includes 160 for the two lighting studies, 74 for the pool retry, 80 for the aerial
+    and a 72-credit reconciliation.
+  ref: 15_Flow_Plan/build_plan_v23.py
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- date: 2026-12-25
+  tools:
+    - google-flow
+  amount: 208
+  unit: credits
+  what: Flow batch 21. Two 10-second trials at 30 each and two 8-second 4K transitions at 74 each.
+  ref: 15_Flow_Plan/build_plan_v24.py
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- date: 2026-12-25
+  tools:
+    - google-flow
+  amount: 418
+  unit: credits
+  what: Flow batch 22. Two more seasonal transitions at 74 each and two 15-second dusk shots at 135 each.
+  ref: 15_Flow_Plan/build_plan_v25.py
+  approval: needed
+  approval_reason: Flow production study for private review.
+
+- date: 2026-12-31
+  tools:
+    - google-flow
+  amount: 0
+  unit: credits
+  what: Charcoal wool still, part of the six-picture daily 2K batch. The gallery records no Flow video
+    credits spent.
+  ref: 15_Flow_Plan/daily_2k_2026-12-31/build_gallery_v01.py
+  approval: needed
+  approval_reason: Flow production study for private review.

@@ -104,3 +104,81 @@
   caption: The DJs stand among a small semicircle of guests and the beach takes up much of the frame.
   approval: needed
   approval_reason: Shows Gray at the decks with Muse.
+
+- id: muse-nye
+  title: New Year’s Eve beach set
+  kind: video
+  file: media/muse/muse-nye.mp4
+  thumb: media/muse/muse-nye-poster.jpg
+  original: Photos library, New Year’s Eve beach set, second take, 30 December 2026
+  width: 1280
+  height: 720
+  duration: 15
+  date: 2026-12-30
+  tools:
+    - muse
+  caption: The second take. Watch the camera move from the crowd to the pair behind the decks and then up to
+    the fireworks.
+  approval: needed
+  approval_reason: The set shows a real person at the decks.
+
+- id: muse-nye-1
+  title: Start among the dancers
+  kind: image
+  file: media/muse/muse-nye-1.jpg
+  thumb: media/muse/muse-nye-1-thumb.jpg
+  original: Photos library, New Year’s Eve beach set, second take, 30 December 2026, frame at 1 second
+  width: 1280
+  height: 720
+  date: 2026-12-30
+  tools:
+    - muse
+  caption: Raised hands and confetti frame the decks in the first second.
+  approval: needed
+  approval_reason: The set shows a real person at the decks.
+
+- id: muse-nye-7
+  title: Two performers at the decks
+  kind: image
+  file: media/muse/muse-nye-7.jpg
+  thumb: media/muse/muse-nye-7-thumb.jpg
+  original: Photos library, New Year’s Eve beach set, second take, 30 December 2026, frame at 7 seconds
+  width: 1280
+  height: 720
+  date: 2026-12-30
+  tools:
+    - muse
+  caption: At seven seconds the shot is close enough to check who is playing.
+  approval: needed
+  approval_reason: The set shows a real person at the decks.
+
+- id: muse-nye-13
+  title: The year in fireworks
+  kind: image
+  file: media/muse/muse-nye-13.jpg
+  thumb: media/muse/muse-nye-13-thumb.jpg
+  original: Photos library, New Year’s Eve beach set, second take, 30 December 2026, frame at 13 seconds
+  width: 1280
+  height: 720
+  date: 2026-12-30
+  tools:
+    - muse
+  caption: The camera has moved clear of the decks so the four digits fill the sky.
+  approval: needed
+  approval_reason: The set shows a real person at the decks.
+
+- id: muse-zanzibar-7
+  title: Zanzibar at seven seconds
+  kind: image
+  file: media/muse/muse-zanzibar-7.jpg
+  thumb: media/muse/muse-zanzibar-7-thumb.jpg
+  original: ~/Downloads/zanzibar-funky-house-dj-mashup.mp4, frame at 7 seconds
+  width: 1280
+  height: 720
+  date: 2026-12-22
+  tools:
+    - muse
+  caption: Look at the headphones and the gap between the two performers. In daylight the palm trees and beach
+    stay visible.
+  approval: needed
+  approval_reason: The set shows a real person at the decks.

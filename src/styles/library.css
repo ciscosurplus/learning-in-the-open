@@ -51,7 +51,7 @@ html[data-page=home] main > section > .wrap {height:auto;min-height:0;display:bl
 html[data-page=home] main > .feature > .wrap, html[data-page=home] main > .shelf > .test {
   display:grid;grid-template-columns: minmax(0,40fr) minmax(0,58fr); gap:5%;align-items:center;
 }
-html[data-page=home] main > .feature {padding:calc(var(--nav) + clamp(34px,4vw,62px)) 0 clamp(40px,4vw,62px)}
+html[data-page=home] main > section.feature {padding:calc(var(--nav) + clamp(34px,4vw,62px)) 0 clamp(40px,4vw,62px)}
 .feature-copy {padding-block:4px}
 .kicker {font:500 12px/1.4 var(--font-mono);text-transform:uppercase;letter-spacing:.095em;gap:10px;color:var(--rust)}
 .feature h1 {font:400 clamp(54px,5.35vw,79px)/.99 var(--font-display); letter-spacing:-.049em; margin:25px 0 16px; text-wrap:balance}
@@ -121,7 +121,7 @@ html[data-page=home] main > .feature {padding:calc(var(--nav) + clamp(34px,4vw,6
 }
 @media(max-width:767px) {
   html[data-page=home] main > .feature > .wrap,html[data-page=home] main > .shelf > .test {display:flex;flex-direction:column;align-items:stretch;gap:26px}
-  html[data-page=home] main > .feature {padding:calc(var(--nav) + 30px) 0 32px}
+  html[data-page=home] main > section.feature {padding:calc(var(--nav) + 30px) 0 32px}
   .feature h1 {font-size:clamp(43px,11.8vw,66px);margin:18px 0 13px;max-width:15ch;line-height:1}
   .feature .intro {font-size:17px;max-width:50ch}
   .feature-links {margin-top:21px;gap:23px}
@@ -285,7 +285,7 @@ html[data-page=content] main>.tool-head+#all {padding-top:40px}
 @media(max-width:1023px){.tool-example img{display:none}.tool-example{margin-bottom:0}}
 
 
-/* The portrait set occupies one column alongside two landscape sets. */
+/* One portrait set and a stack of landscape sets. */
 .set-links {display:flex;flex-wrap:wrap;gap:0 20px}
 .set-pair {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:18px;align-items:start}
 .set-pair a {display:grid;gap:4px;min-width:0;font-size:15px}
@@ -356,13 +356,49 @@ html[data-page=content] main>.tool-head+#all {padding-top:40px}
   .episode-clips a:not(.thumb) {font-size:20px}
 }
 
-.recent-pairs.one-test {grid-template-columns:minmax(0, 540px)}
-.pair-preview.five-preview {display:block;background:#132624}
-.five-preview img {object-fit:contain}
 .five-callout {display:grid;gap:12px;font-size:17px;line-height:1.3}
 .five-callout img {border-radius:10px}
 .five-callout:hover strong {color:var(--rust)}
 .feature-links.has-five {flex-wrap:wrap;gap:8px 22px}
 @media(max-width:1023px) {
   .five-callout {grid-column:1/-1;max-width:520px}
+}
+
+/* Keep the bottom of both recipe panels visible while comparing connection states. */
+.cmp.is-live:has([id$="me-unverified-match-range"]) .cmp__label {top:10px;bottom:auto}
+
+.set-pair.set-four {grid-template-columns:minmax(0,1.24fr) minmax(0,1fr)}
+.set-four a:first-child {grid-row:span 3}
+.project[data-slug="clarke-christmas"] img {object-position:center 54%}
+.five-links-home {display:flex;gap:0 18px;flex-wrap:wrap;margin-top:12px}
+#studies .shelf-head {margin-top:10px}
+.study-room {display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,3fr);gap:4%;align-items:start}
+.study-picker {display:grid}
+.study-picker button {display:flex;align-items:center;gap:16px;min-height:60px;padding:8px 0;border-bottom:1px solid var(--line);font-weight:500;text-align:left}
+.study-picker button span {font:13px var(--font-mono);color:var(--muted)}
+.study-picker button:is(:hover,[aria-pressed=true]),.study-picker button[aria-pressed=true] span {color:var(--rust)}
+.study-picker button[aria-pressed=true] {border-color:var(--rust)}
+.study-images article {min-height:360px;display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);align-items:center;gap:5%;scroll-margin-top:100px}
+.study-image {display:block;background:var(--surface);border-radius:10px;overflow:hidden}
+.study-image img {width:100%;height:auto;max-height:420px;object-fit:contain}
+.study-images h3 {font-size:clamp(26px,2.3vw,35px);line-height:1.1}
+.study-images p {font-size:17px;margin:14px 0 12px;color:var(--muted)}
+.study-images .plain-link {margin-right:18px}
+.study-source {display:inline-block;font-size:15px;font-weight:500;color:var(--rust);margin-top:5px}
+.study-source:hover {text-decoration:underline}
+.study-room:has(.study-picker[hidden]) {display:block}
+.study-picker[hidden]+.study-images article {margin-bottom:28px}
+@media(max-width:1023px){
+  .study-room {display:block}
+  .study-picker {grid-template-columns:repeat(3,minmax(0,1fr));column-gap:18px;margin-bottom:24px}
+  .study-images article {grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px}
+  .study-picker button {gap:8px;min-height:48px;font-size:15px}
+}
+@media(max-width:639px){
+  .study-images article {min-height:0;grid-template-columns:1fr;gap:18px}
+  .study-image img {height:auto;max-height:360px}
+  .study-picker {grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+  .study-picker button {font-size:14px}
+  .study-picker button span {font-size:11px}
+  .study-images p {margin:6px 0 4px}
 }

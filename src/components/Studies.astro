@@ -1,0 +1,61 @@
+---
+import {getSite} from '../lib/content';
+import {numberWord} from '../lib/format';
+
+const site = getSite();
+// Only resolve records from the current build. A private project or withheld
+// study never contributes its thumbnail, name, copy, prompt or links.
+const picks = [
+  ['mea-crema-concept', 'Walnut and espresso', 'mea-vines-crema'],
+  ['mdl-flow-cloth-charcoal', 'The curtain test', 'mdl-flow-charcoal-compare'],
+  ['par-cloche-study', 'The missing pudding', 'par-cmp-cloche'],
+  ['golf-dawn', 'The first tee', 'golf-hero-phone'],
+  ['ka-konoba-study', 'The limestone cellar', 'ka-konoba-study-compare'],
+  ['mea-tonight-concept', 'A house under glass', 'mea-globe-study'],
+];
+const studies = picks.flatMap(([id,title,comparison]) => {
+  const image = site.media.get(id);
+  if (!image) return [];
+  const project = site.project(image.project)!;
+  const prompt = project.prompts.find(p => p.media.includes(id));
+  const pair = project.comparisons.find(c => c.id === comparison);
+  if (!prompt || !pair) return [];
+  return [{project, image, prompt, pair, title}];
+});
+---
+{studies.length > 0 && (
+  <section id="studies" class="shelf" aria-labelledby="study-heading">
+    <div class="wrap">
+      <p class="kicker">31 December 2026 · Google Flow · Nano Banana 3</p>
+      <div class="shelf-head">
+        <h2 id="study-heading">One model, {numberWord(studies.length)} image studies</h2>
+        <a class="plain-link" href="/prompts/?tool=google-flow">All Flow prompts →</a>
+      </div>
+      <div class="study-room">
+        <div class="study-picker" role="group" aria-label="Choose a study" hidden>
+          {studies.map(({image,title},i) => (
+            <button type="button" data-study={image.id} aria-controls={`study-${image.id}`} aria-pressed={i===0?'true':'false'}>
+              <span>{String(i+1).padStart(2,'0')}</span>{title}
+            </button>
+          ))}
+        </div>
+        <div class="study-images" aria-live="polite">
+          {studies.map(({image,project,prompt,pair,title}) => (
+            <article id={`study-${image.id}`}>
+              <a href={image.file} class="study-image" aria-label={`Open ${title} full size`}>
+                <img src={image.file} width={image.width} height={image.height} alt={image.title} loading="lazy" decoding="async"/>
+              </a>
+              <div>
+                <h3>{title}</h3>
+                <a class="study-source" href={`/projects/${project.slug}/`}>{project.title} ↗</a>
+                <p>{image.caption}</p>
+                <a class="plain-link" href={`/projects/${project.slug}/#prompt-${prompt.id}`}>Read the prompt →</a>
+                <a class="plain-link" href={`/compare/#${pair.id}`}>Compare →</a>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+)}

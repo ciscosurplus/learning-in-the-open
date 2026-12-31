@@ -1,0 +1,59 @@
+- id: cc-title-space
+  title: Will the greeting fit above the star?
+  kind: other
+  before: cc-look-1
+  after: cc-look-2
+  before_label: First study
+  after_label: Second study
+  note: Watch the star against the top edge. The second composition leaves a clear patch of sky for two lines
+    of type. Put the actual words on the still before buying a moving shot.
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-wood-compare
+  title: When did the forest change?
+  kind: other
+  before: cc-wood-2
+  after: cc-wood-3
+  before_label: Take two · 6 s
+  after_label: Take three · 6 s
+  note: Look at the branches above the dog. The second take starts dissolving into a different wood at about
+    5.5 seconds. The third stays on the path. Checking just the opening would miss it.
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-flake-scale
+  title: How big should one snowflake be?
+  kind: other
+  before: cc-flake-1
+  after: cc-flake-2
+  before_label: First take · 2 s
+  after_label: Second take · 2 s
+  note: Use the nose as a ruler. The second flake is smaller but still looks like a star. Two frames at the
+    same time make the remaining flaw easier to judge.
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-export-colour
+  title: Why did the snow look green?
+  kind: first-vs-final
+  before: cc-grade-1
+  after: cc-grade-2
+  before_label: First export
+  after_label: Corrected export
+  note: The first render encoded BT.601 colour but labelled it BT.709. The second uses BT.709 throughout.
+    Compare the snow around the paws before looking at the coat.
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
+
+- id: cc-tree-fallback
+  title: Can you still open a photograph without the 3D scene?
+  kind: other
+  before: cc-phone-tree
+  after: cc-still-tree
+  before_label: Interactive tree
+  after_label: Still fallback
+  note: Compare the numbered ornaments, the star and the bottom controls. The still version keeps the same
+    actions available even though the scene no longer moves. Both captures use painted substitutes.
+  approval: needed
+  approval_reason: Private card production. The review screens use painted stand-ins.
